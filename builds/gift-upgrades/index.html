@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reference photos, lettering and discount codes · The Gift Formula</title>
+<meta name="description" content="Buyers can upload photos for the AI to draw from, choose the lettering, and use a discount code at checkout.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Reference photos, lettering and discount codes</p>
+  <p class="eyebrow">Dec. 2, 2026 · Built by James and Matthew</p>
+  <h1>Reference photos, lettering and discount codes</h1>
+  <p class="lead">Buyers can upload photos for the AI to draw from, choose the lettering, and use a discount code at checkout.</p>
+  <p class="chips"><span class="chip">Product</span><span class="chip">Sales</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">OpenAI Images</span><span class="chip chip-quiet">sharp</span><span class="chip chip-quiet">Stripe</span><span class="chip chip-quiet">SQLite</span></p>
+  <p class="actions"><a class="btn" href="https://www.giftformula.shop/gifts/poster" target="_blank" rel="noopener">Try the lettering picker<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://www.giftformula.shop/gifts/poster" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/gift-upgrades.webp" alt="A gift product page with its optional sections folded, including lettering and print color, above the email field and the free preview button." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>Uploaded photos are checked by their bytes, stripped of location data, stored privately and deleted when the order is paid or canceled; Claude never sees them.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>Every gift takes up to three optional reference photos, with drag and drop, a phone camera option and a required permission box. The server re-encodes each photo with no metadata, shrinks it to 1024 px and stores it where no web address can open it; the photos go to the image service with the prompt, and Claude is told only that photos exist. Buyers also pick from ten open-license lettering faces in three sizes, drawn into the print file as outlines; changing lettering after the picture exists makes a new version without another paid image call. Separately, the team can make single-use discount codes (1 to 50% off items and shipping, with an expiry), and tax is calculated on the discounted amounts.</p></section>
+    <section><h2>What broke</h2><p>On record from the build:</p><ul class="bullets"><li>A failed picture attempt that was never billed still used up one of the buyer's new pictures.</li><li>The photo feature and the puzzle work both changed the gift prompt on the same day, so the reference-photo rules had to be re-versioned after the merge.</li><li>Discount codes are a stopgap: buyers can't yet put several gifts in one cart and share a shipping charge.</li></ul></section>
+    <section><h2>What changed</h2><p>Unbilled failed attempts no longer count against the buyer. The photo rules became gift prompt version 7 on top of main's version 6. A photo the image service declines asks the buyer for another, and a service that can't take photos falls back to the description and says so.</p><p><mark class="ph"><span class="ph-tag">Placeholder · James</span> whether a real order has used reference photos or a discount code yet</mark></p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/referencePhotos.test.ts</code>: location and camera data are removed; a file's name or claimed type doesn't matter, its bytes do; with no photos nothing changes.</li><li><code>tests/printFonts.test.ts</code>: every lettering style has its font file and license in the repo; the chosen lettering is what's drawn in the real print file; lettering stays inside the print and clear of the picture.</li><li><code>tests/merchDiscount.test.ts</code>: tax is calculated on the discounted amounts; bad, expired and disabled codes are refused before any Printful call; a code claimed by one order can't be used on another.</li><li>Not measured before launch: how well real photos turn into pictures, and how the image service treats children's photos. The feature was built with stand-in services.</li></ul></section>
+  </div>
+  <p class="muted small">Try the lettering picker: the poster's product page; photos and lettering are optional sections</p>
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/cefea4c" target="_blank" rel="noopener">cefea4c<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/4a10dae" target="_blank" rel="noopener">4a10dae<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/0d10900" target="_blank" rel="noopener">0d10900<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/15" target="_blank" rel="noopener">PR 15<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/big-puzzle/"><span class="muted">Previous</span>The 2,000-piece puzzle, and the crash it caused</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/holiday-2026/"><span class="muted">Next</span>Holiday 2026: a seasonal look that turns itself off</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

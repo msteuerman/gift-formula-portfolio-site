@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom gifts: from a description to Printful · The Gift Formula</title>
+<meta name="description" content="A buyer describes the picture; AI draws it, Printful renders the product, the buyer approves the exact version and pays.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Custom gifts: from a description to Printful</p>
+  <p class="eyebrow">Nov. 1 – 13, 2026 · Built by James</p>
+  <h1>Custom gifts: from a description to Printful</h1>
+  <p class="lead">A buyer describes the picture; AI draws it, Printful renders the product, the buyer approves the exact version and pays.</p>
+  <p class="chips"><span class="chip">Product</span><span class="chip">Delivery</span><span class="chip chip-quiet">Claude API</span><span class="chip chip-quiet">OpenAI Images</span><span class="chip chip-quiet">Printful API</span><span class="chip chip-quiet">Stripe</span><span class="chip chip-quiet">sharp</span></p>
+  <p class="actions"><a class="btn" href="https://www.giftformula.shop/gifts" target="_blank" rel="noopener">Design a gift<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://www.giftformula.shop/gifts" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/gift-pipeline.webp" alt="The custom gifts page: six products with prices and a direct action to design each one." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>The drawn picture now appears as soon as it exists, and print files are written about 35% faster with identical pixels.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>Each gift order goes from the buyer's description to a Claude-written image prompt, an OpenAI picture, a print file with the name set in a real font (never drawn by AI), Printful's own product mockups, revisions, approval of one exact version, and Stripe checkout. Every image call reserves its estimated cost first and is logged with what it actually cost. The catalog of six products comes from Printful's API data.</p></section>
+    <section><h2>What broke</h2><p>Two problems on record:</p><ul class="bullets"><li>After the site redesign merged on Nov. 1, the gift pages and dashboard still used color classes the new palette had removed.</li><li>Designs felt slow: the drawn picture waited until every Printful mockup was ready (the professor's feedback on Nov. 10 named the slow preview).</li></ul></section>
+    <section><h2>What changed</h2><p>James fixed both:</p><ul class="bullets"><li>Mapped the old classes to the new tokens and gave the gift pages the site header and footer (Nov. 1).</li><li>Show the artwork as soon as it's drawn, wake the worker exactly when the next stage is due, poll Printful's mockups quickly at first and then back off, and compress print files at level 6 instead of 9 (Nov. 13).</li></ul><p>Approval still needs a ready version with its print file and mockups.</p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/merchSpeed.test.ts</code>: early artwork shows while the product preview is made, is never approvable, and is gone once finished.</li><li><code>tests/merchSpeed.test.ts</code>: mockup checks start quick, back off, share about one check a second, and a Printful rate limit waits as asked without using up a retry.</li><li><code>tests/merchFulfillment.test.ts</code>: sandbox payments never start fulfillment, and with the switch off a live payment is recorded but nothing goes to Printful.</li></ul></section>
+  </div>
+  <p class="muted small">Design a gift: free preview; nothing is charged until approval</p>
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/a1ce6cd" target="_blank" rel="noopener">a1ce6cd<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/89edaf2" target="_blank" rel="noopener">89edaf2<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/41d6763" target="_blank" rel="noopener">41d6763<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/storefront/"><span class="muted">Previous</span>Storefront and design system</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/launch-safeguards/"><span class="muted">Next</span>Payments, refunds and launch safeguards</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ad tracking without leaking private links · The Gift Formula</title>
+<meta name="description" content="Google Ads can count requests and purchases, and no private link or child detail reaches Google.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Ad tracking without leaking private links</p>
+  <p class="eyebrow">Nov. 16 – 24, 2026 · Built by James</p>
+  <h1>Ad tracking without leaking private links</h1>
+  <p class="lead">Google Ads can count requests and purchases, and no private link or child detail reaches Google.</p>
+  <p class="chips"><span class="chip">Marketing</span><span class="chip">Management</span><span class="chip chip-quiet">Google Tag Manager</span><span class="chip chip-quiet">Google Ads</span><span class="chip chip-quiet">Next.js middleware</span></p>
+  <p class="actions"><a class="btn" href="https://www.giftformula.shop/policies" target="_blank" rel="noopener">See the privacy wording<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://www.giftformula.shop/policies" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/ad-tracking.webp" alt="The policies page's advertising and measurement section." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>A purchase is reported once per checkout, only after Stripe's verified confirmation, with no buyer or child details; test payments never send it.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>Google Tag Manager loads on the production store when ad tracking is switched on, and stays off the team dashboard and every private page. Each request form passes through a confirmation page with no private link in its address before the parent's own page, which counts a submitted request. After a verified payment the result page reports one purchase with the product, amount and Stripe session. The privacy policy gained an &quot;Advertising and measurement&quot; section.</p></section>
+    <section><h2>What broke</h2><p>Campaign #1 (Nov. 16 – 22) ran before requests and purchases were tracked, so its results couldn't be read past clicks.</p><p>It bought 199 clicks for $160.42. Of the 130 clicks with a visible search, 23 were clear gift shoppers. Its 0 requests and 0 purchases mean none were recorded, not that none happened.</p></section>
+    <section><h2>What changed</h2><p>Before Campaign #2 (Nov. 28 – Dec. 2):</p><ul class="bullets"><li>A request counts on a confirmation page with no private link in its address; the link is handed over once, never in the URL (Nov. 23).</li><li>Tracking turns on with its own setting, so campaigns can be measured while payments are in test mode (Nov. 23).</li><li>A purchase counts on the payment result page after Stripe's verified confirmation (Nov. 24).</li></ul><p>Campaign #2 then recorded 29 clicks, 0 requests and 0 purchases. <mark class="ph"><span class="ph-tag">Placeholder · Megan</span> result of the test request and test purchase that confirm tracking fired during Campaign #2</mark></p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/purchaseEvent.test.ts</code>: only live, well-formed purchases, with no personal fields; pushed once per checkout, not again on refresh.</li><li><code>tests/conversion.test.ts</code>: the form-start event carries only the event name and product type, and only when the tag is on the page.</li></ul></section>
+  </div>
+  <p class="muted small">See the privacy wording: &quot;Advertising and measurement&quot;</p>
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/1ff1b86" target="_blank" rel="noopener">1ff1b86<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/4dc6b00" target="_blank" rel="noopener">4dc6b00<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/f2555fc" target="_blank" rel="noopener">f2555fc<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/theo-release/"><span class="muted">Previous</span>Example games and the Theo release</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/launch-prices/"><span class="muted">Next</span>Launch prices from a Printful cost audit</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

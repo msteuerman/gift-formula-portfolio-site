@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storefront and design system · The Gift Formula</title>
+<meta name="description" content="The public site customers see, redesigned three times as the offer grew from one game to games plus six gifts.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Storefront and design system</p>
+  <p class="eyebrow">Oct. 20 – Dec. 5, 2026 · Built by Matthew</p>
+  <h1>Storefront and design system</h1>
+  <p class="lead">The public site customers see, redesigned three times as the offer grew from one game to games plus six gifts.</p>
+  <p class="chips"><span class="chip">Product</span><span class="chip">Marketing</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">Tailwind CSS</span><span class="chip chip-quiet">sharp</span><span class="chip chip-quiet">Headless Chrome</span></p>
+  <p class="actions"><a class="btn" href="https://www.giftformula.shop" target="_blank" rel="noopener">Open the store<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a><a class="btn btn-secondary" href="https://www.giftformula.shop/gifts" target="_blank" rel="noopener">Custom gifts<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://www.giftformula.shop" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/storefront.webp" alt="The Gift Formula's home page: the headline, a prompt box and the two ways in, games and gifts." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>One set of design tokens, a written design system (DESIGN.md) and browser journeys that check every public page at 360 to 1440 px.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>I moved the site's colors and type into design tokens, made the real Core example game the centerpiece of the games page, and rebuilt the pricing as a comparison of editions. When custom gifts launched I redesigned the store as a bright, product-led gift shop: Printful's own catalog photos with the artwork composited at its real print position, product pages per gift, and a written design system that says what every image really is, so nothing generated is passed off as a photo of a made sample.</p></section>
+    <section><h2>What broke</h2><p>A polish pass on Oct. 20 found four layout defects:</p><ul class="bullets"><li>The request form scrolled the page down to itself on load: its first-render guard broke under React's double-run effects.</li><li>The name field in the hero lost its height on phones.</li><li>The footer wordmark clipped at some widths.</li><li>The Premium button label overflowed its cell at 1280 px.</li></ul><p>And on Dec. 5 we learned that once a buyer was looking at their design, there was no way back to the home page: the private pages showed the logo as a picture, not a link, and had no menu.</p></section>
+    <section><h2>What changed</h2><p>Each was fixed in the same commit. Two days later the new look read as louder than the live site's, so I brought back its calmer feel (Fraunces, warm cream and navy) while keeping the new sections.</p><p>On Dec. 5 the logo on every private page (gift design, game concept, payment result) became a link to the home page, with a &quot;Shop home&quot; link beside it; the gift pages' footer also offers Find my order.</p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li>Browser journeys in headless Chrome open every public page at phone, tablet and desktop widths and fail on layout overflow.</li><li>A journey checks that the gameplay video doesn't autoplay when the visitor has asked for reduced motion.</li><li>A journey checks the gifts page leads with products: prices, a direct &quot;Design a ...&quot; action and &quot;Illustrated sample&quot; labels.</li><li>A journey makes a new gift design, checks that &quot;Shop home&quot; is visible at 1280 and 390 px, clicks it and lands on the home page without the private link.</li></ul></section>
+  </div>
+  <p class="muted small">Open the store: the home page alternates between a games and a gifts version per visit</p>
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/48d927d" target="_blank" rel="noopener">48d927d<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/bc09e34" target="_blank" rel="noopener">bc09e34<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/dfca0a5" target="_blank" rel="noopener">dfca0a5<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/d33dcc2" target="_blank" rel="noopener">d33dcc2<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/3" target="_blank" rel="noopener">PR 3<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/e09a318" target="_blank" rel="noopener">e09a318<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/18" target="_blank" rel="noopener">PR 18<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/concept-to-payment/"><span class="muted">Previous</span>Request, AI concept, approval and payment</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/gift-pipeline/"><span class="muted">Next</span>Custom gifts: from a description to Printful</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

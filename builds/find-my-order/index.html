@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find my order · The Gift Formula</title>
+<meta name="description" content="One page that sends a fresh private link to every game and gift order on an email address.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Find my order</p>
+  <p class="eyebrow">Nov. 9, 2026 · Built by Matthew</p>
+  <h1>Find my order</h1>
+  <p class="lead">One page that sends a fresh private link to every game and gift order on an email address.</p>
+  <p class="chips"><span class="chip">Support</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">SQLite</span><span class="chip chip-quiet">Gmail SMTP</span></p>
+  <p class="actions"><a class="btn" href="https://www.giftformula.shop/find-my-order" target="_blank" rel="noopener">Find an order<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://www.giftformula.shop/find-my-order" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/find-my-order.webp" alt="The Find my order page: one email field and a button to send private links." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>The answer is the same whether or not the address has orders, and every request counts against the rate limits, so the page can't be used to learn who has ordered.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>A parent enters an email and a fresh private link to each of their game and gift orders goes to that address. Game links go out as an outbox job that creates the link only when sending and cancels it if the send fails.</p></section>
+    <section><h2>What broke</h2><p>Before this page:</p><ul class="bullets"><li>&quot;Find my order&quot; only jumped to the bottom of the Help page, where gift orders had a form and game orders were told to email support.</li><li>The email box collapsed on phones.</li></ul></section>
+    <section><h2>What changed</h2><p>Its own page for both kinds of order, a working email box on phones, and a fresh-link offer on an expired proposal page. The old /faq#lost-link address still leads there.</p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/findOrder.test.ts</code>: a game order gets a working private link, sent only to the address on file; an address with several orders gets each one.</li><li><code>tests/findOrder.test.ts</code>: an unknown address gets the same answer and no email; the rate limit covers known and unknown addresses alike.</li><li><code>tests/findOrder.test.ts</code>: a failed send cancels the link it would have carried.</li></ul></section>
+  </div>
+  
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/053cc2f" target="_blank" rel="noopener">053cc2f<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/5" target="_blank" rel="noopener">PR 5<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/private-gift-form/"><span class="muted">Previous</span>A gift form that keeps names away from AI</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/honest-promises/"><span class="muted">Next</span>Promises that match the product</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

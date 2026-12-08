@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 2,000-piece puzzle, and the crash it caused · The Gift Formula</title>
+<meta name="description" content="A second puzzle size and pictures that fill the whole puzzle; the larger print files then took the live server down, and we fixed how it handles them.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / The 2,000-piece puzzle, and the crash it caused</p>
+  <p class="eyebrow">Dec. 2, 2026 · Built by Matthew</p>
+  <h1>The 2,000-piece puzzle, and the crash it caused</h1>
+  <p class="lead">A second puzzle size and pictures that fill the whole puzzle; the larger print files then took the live server down, and we fixed how it handles them.</p>
+  <p class="chips"><span class="chip">Product</span><span class="chip">Delivery</span><span class="chip">Operations</span><span class="chip chip-quiet">Printful API</span><span class="chip chip-quiet">sharp</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">OpenAI Images</span></p>
+  <p class="actions"><a class="btn" href="https://www.giftformula.shop/gifts/puzzle" target="_blank" rel="noopener">See the puzzle sizes<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://www.giftformula.shop/gifts/puzzle" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/big-puzzle.webp" alt="The puzzle product page with the 252-piece and 2,000-piece sizes and the layout preview." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>Serving a print file no longer holds it in memory twice, and one puzzle build's measured peak fell from +120 MB to +86 MB (252 pieces) and from +157 MB to +113 MB (2,000 pieces).</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>The puzzle page now offers two sizes: 252 pieces at $25.99 and 2,000 pieces (40×28 in, in a tin) at $63.99, the lowest price ending in .99 that keeps our 20% rule, with at most two per order so one order stays under the daily Printful spending cap. Both puzzles use a full-picture layout: the AI draws in the puzzle's own shape, edge to edge, and the name and message print over the lower part. A white border from the image model is trimmed, and a picture is reused on another gift only when it suits that gift's size and shape.</p></section>
+    <section><h2>What broke</h2><p>Three things, in order:</p><ul class="bullets"><li>The first puzzle used the poster's layout, which left a frame and blank space around the picture. Customers aren't paying for empty space, so the picture had to fill the puzzle.</li><li>Full pictures made print files three to four times larger (about 35 MB for a detailed 252-piece one). On the afternoon of Dec. 2 the live server, which has 512 MB, ran out of memory and restarted about 48 seconds into one live 252-piece test design.</li><li>Looking for the cause turned up a second defect: each HEAD request for a print file left the file open. 276 open files grew to 867 after 590 requests.</li></ul><p>The server's own logs didn't confirm the cause; the fix addresses what we could measure.</p></section>
+    <section><h2>What changed</h2><p>Merged the same day and live on the store by Dec. 3:</p><ul class="bullets"><li>Print files are streamed from disk. Before, each fetch of a 35 MB file used about 70 MB, and Printful and the browser can fetch at the same time.</li><li>Print builds read pictures top to bottom, keep no image cache between builds and use one worker thread.</li><li>The server starts with a memory setting the image library recommends on Linux, so freed image memory goes back to the system.</li><li>A HEAD handler answers without opening the file.</li></ul><p><mark class="ph"><span class="ph-tag">Placeholder · James</span> whether a puzzle design has run cleanly on the live server since the fix</mark></p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/puzzleSizes.test.ts</code>: the print file covers Printful's whole 40.25″×28.4″ area with picture to every edge; a white border from the image model is trimmed but a pale sky is not.</li><li><code>scripts/print-memory.ts</code> measures a build's peak memory; the before and after figures above come from it, on Windows.</li><li>Not yet done: a run on the server's Linux under 512 MB, a real AI picture at the large size, and a printed sample (the 2,000-piece prints at about 85 pixels per inch).</li></ul></section>
+  </div>
+  <p class="muted small">See the puzzle sizes: both sizes on one product page</p>
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/9a73bae" target="_blank" rel="noopener">9a73bae<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/aa526c9" target="_blank" rel="noopener">aa526c9<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/f4f49fb" target="_blank" rel="noopener">f4f49fb<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/14" target="_blank" rel="noopener">PR 14<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/16" target="_blank" rel="noopener">PR 16<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/launch-prices/"><span class="muted">Previous</span>Launch prices from a Printful cost audit</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/gift-upgrades/"><span class="muted">Next</span>Reference photos, lettering and discount codes</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it runs · The Gift Formula</title>
+<meta name="description" content="The Gift Formula makes a personalized video game for a child and sells personalized printed gifts beside it. Buyers read and approve the concept or design before they pay. It has been live since November 5 at giftformula.shop (as Birthday Quest until November 23), with real payments through Stripe and printing through Printful.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/">Builds</a><a href="/gift-formula-portfolio-site/operations/" aria-current="page">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero frame"><div class="sec-head"><p class="eyebrow">How it runs</p><h2>One app, one database, people where AI shouldn't decide</h2><p class="lead">One web app connects every function to one database, so an order is entered once and every later step reads it. AI drafts and makes; people release, build and handle exceptions.</p></div></section>
+<section class="frame band">
+  <div class="sec-head"><p class="eyebrow">01</p><h2>Business functions</h2></div>
+  <div class="table-wrap"><table class="wide">
+<thead><tr><th scope="col">Function</th><th scope="col">System</th><th scope="col">What AI does</th><th scope="col">What people do</th><th scope="col">Record</th></tr></thead>
+<tbody><tr><th scope="row">Research</th><td>Supplier checks (printful:catalog-check, printful:product-facts), research reports</td><td>Gathers and compares supplier facts and prices</td><td>Decide products and prices</td><td>Repo scripts, team docs · <mark class="ph"><span class="ph-tag">Placeholder · Team</span> link the Sept. 17 customer conversations and market comparison</mark></td></tr>
+<tr><th scope="row">Game product</th><td>Request form, concept drafting</td><td>Claude drafts the written concept</td><td>Release each concept; James builds each game with AI help</td><td>Database</td></tr>
+<tr><th scope="row">Gift product</th><td>Product pages, live preview, reference photos, lettering</td><td>Claude suggests picture ideas; an OpenAI image model draws the artwork, each call budgeted and logged. Reference photos go to the image model, never to Claude</td><td>Approve products; handle stuck designs</td><td>Database, with every image call and its cost</td></tr>
+<tr><th scope="row">Sales</th><td>Approvals, Stripe Checkout, Stripe Tax, discount codes</td><td>Claude suggests an edition and gifts on &quot;Let us help you choose&quot;</td><td>Set prices and terms; make discount codes</td><td>Database, Stripe</td></tr>
+<tr><th scope="row">Delivery</th><td>Game check and delivery scripts, Printful fulfillment worker</td><td>None in the normal path</td><td>James delivers games; the team clears held gift orders</td><td>Database, Printful</td></tr>
+<tr><th scope="row">Support</th><td>Find my order, support inbox, published policies</td><td>None</td><td>Answer the inbox, decide refunds</td><td>Database, email</td></tr>
+<tr><th scope="row">Finance</th><td>Financial model v10, contribution per edition on /admin/stats</td><td>Helped build and check the model</td><td>Report real costs and sales; read results</td><td>Model file (Actuals tab), database, Google Sheet</td></tr>
+<tr><th scope="row">Marketing</th><td>Google Ads, Google Tag Manager, request and purchase conversions</td><td>An AI marketing agent recommended the bid and keyword changes in Campaign #2 · <mark class="ph"><span class="ph-tag">Placeholder · Megan</span> how ad copy and images were made</mark></td><td>Megan ran both campaigns and read the results · <mark class="ph"><span class="ph-tag">Placeholder · Megan</span> review and approval steps</mark></td><td>Google Ads</td></tr>
+<tr><th scope="row">Management</th><td>/admin/stats funnel and contribution, model Actuals and Scenarios tabs</td><td>None</td><td>Read results and decide changes</td><td>Database, model file</td></tr></tbody>
+</table></div>
+</section>
+<section class="frame band two">
+  <div><div class="sec-head"><p class="eyebrow">02</p><h2>A game order</h2></div><ol class="steps"><li>A buyer fills the request on /games: the child's first name, age, interests, device, edition, and optionally how the child likes to play.</li><li>Claude drafts a written concept. The team previews it in the dashboard and releases it; the buyer gets an email with a private link.</li><li>The buyer approves or asks for changes. The approval is tied to that exact version and, for Core and Plus, shows the due date if paid today.</li><li>The buyer pays through Stripe Checkout, and Stripe's confirmation records the payment.</li><li>James builds the game with AI help and delivers it with the check and delivery scripts. The buyer gets the game link and a printable reveal card.</li><li>One round of changes and 14 days of bug fixes follow. Buyers recover lost links on Find my order.</li></ol></div>
+  <div><div class="sec-head"><p class="eyebrow">03</p><h2>A gift order</h2></div><ol class="steps"><li>A buyer designs on a product page: the name to print, what the picture should show, optional reference photos and lettering, a print color, beside a live layout preview.</li><li>AI draws the artwork and Printful renders product mockups. The buyer approves that exact version; any later edit needs a new approval.</li><li>The buyer pays for the item and shipping through Stripe, with Stripe Tax and any discount code.</li><li>The fulfillment worker sends the order to Printful, checks and confirms it, and emails tracking. Any problem stops the order and alerts the team.</li></ol></div>
+</section>
+<section class="frame band">
+  <div class="sec-head"><p class="eyebrow">04</p><h2>Customer obligations</h2><p class="lead">Every paid customer is owed what the checkout terms, gift policy and privacy policy promise, and some of it outlasts the class.</p></div>
+  <div class="table-wrap"><table>
+<thead><tr><th scope="col">Promise</th><th scope="col">Where it's stated</th><th scope="col">How long it lasts</th></tr></thead>
+<tbody><tr><th scope="row">Game delivered within one week of approval and payment, or the buyer chooses to wait or get a full refund (Core and Plus)</th><td>Checkout terms</td><td>Until delivery</td></tr>
+<tr><th scope="row">Full refund if the order is cancelled before development starts</th><td>Checkout terms</td><td>Until development starts</td></tr>
+<tr><th scope="row">One round of small personalization changes</th><td>Checkout terms</td><td>After delivery</td></tr>
+<tr><th scope="row">Reported bugs fixed without using the change round</th><td>Checkout terms</td><td>14 days after delivery</td></tr>
+<tr><th scope="row">Endless mode keeps making new levels; progress saved on the device</th><td>Checkout terms</td><td>As long as the game stays online</td></tr>
+<tr><th scope="row">Private order and game links work</th><td>Order emails</td><td>60 days per link</td></tr>
+<tr><th scope="row">Gift cancelled and refunded if production hasn't started</th><td>Gift policy</td><td>Until production starts</td></tr>
+<tr><th scope="row">Free replacement or refund for damaged, misprinted, wrong or lost gifts</th><td>Gift policy</td><td>30 days after delivery or estimated delivery</td></tr>
+<tr><th scope="row">Reference photos deleted when the order is paid or canceled, or after 30 days; unused uploads after 24 hours</th><td>Privacy policy</td><td>Per upload</td></tr>
+<tr><th scope="row">Customer data handled as described, including ad measurement</th><td>Privacy policy</td><td>As long as data is kept</td></tr></tbody>
+</table></div>
+  <p><strong>Who is responsible.</strong> <mark class="ph"><span class="ph-tag">Placeholder · Team</span> who answers the support inbox, who approves and pays refunds, and who keeps sold games online, now and after December</mark></p>
+  <p><strong>Open orders today.</strong> On December 2, two games and the poster James ordered were still in production. <mark class="ph"><span class="ph-tag">Placeholder · James</span> their due dates, and whether they've been delivered since</mark></p>
+</section>
+<section class="frame band">
+  <div class="sec-head"><p class="eyebrow">05</p><h2>Limitations</h2><p class="lead">The biggest limit is demand we haven't found yet; after that, human build time and how far we've tested on the real server and real devices.</p></div>
+  <dl class="defs"><div><dt>Demand</dt><dd>Six sales in four weeks, five of them to people we know and one our own. Ads brought 228 clicks and no recorded requests.</dd></div><div><dt>Capacity</dt><dd>A person builds every game with AI help: about 2 minutes for Core, 30 for Plus and 90 for Premium (James, Dec. 2), so volume is capped by James's time.</dd></div><div><dt>What buyers approve</dt><dd>A written concept, not a playable preview. The example games (Theo, Isla, Nadia, Milo, Noa and Brendan, all made-up children) show what they'll get.</dd></div><div><dt>Server memory</dt><dd>The live server has 512 MB and restarted on Dec. 2 during a puzzle design. The fix was measured on Windows, not on the server's Linux under 512 MB.</dd></div><div><dt>Gift pictures</dt><dd>Product images are Printful's renderings and mockups; we have no photos of a delivered sample. The 2,000-piece puzzle prints at about 85 pixels per inch and no printed sample has been checked.</dd></div><div><dt>Reference photos</dt><dd>Built and tested with stand-in services; how well real photos turn into pictures, and how the image service treats children's photos, wasn't measured before launch.</dd></div><div><dt>Device testing</dt><dd>Theo's play styles were tested by script on desktop and in phone emulation, not on real phones or tablets.</dd></div><div><dt>Measurement</dt><dd>Campaign #1 had no tracking after the click. Demo play counts include team visits and refreshes.</dd></div><div><dt>Operations</dt><dd>The team shares one dashboard login, so actions aren't recorded per person. The database runs on one server and needs persistent disk.</dd></div><div><dt>Durability</dt><dd>Endless mode depends on games staying online after delivery.</dd></div></dl>
+  <p><mark class="ph"><span class="ph-tag">Placeholder · Team</span> any limitation the results or the frontier experiment reveal</mark></p>
+</section>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

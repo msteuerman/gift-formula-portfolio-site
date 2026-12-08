@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A gift form that keeps names away from AI · The Gift Formula</title>
+<meta name="description" content="Buyers can add pets and family by name, and no listed name ever reaches Claude or the image model.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / A gift form that keeps names away from AI</p>
+  <p class="eyebrow">Nov. 9 – 23, 2026 · Built by Matthew and James</p>
+  <h1>A gift form that keeps names away from AI</h1>
+  <p class="lead">Buyers can add pets and family by name, and no listed name ever reaches Claude or the image model.</p>
+  <p class="chips"><span class="chip">Product</span><span class="chip">Sales</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">Claude API</span><span class="chip chip-quiet">SQLite</span></p>
+  <p class="actions"><a class="btn" href="https://www.giftformula.shop/gifts/mug" target="_blank" rel="noopener">Open a gift form<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://www.giftformula.shop/gifts/mug" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/private-gift-form.webp" alt="A gift product page with the order form: name to print, what the picture should show, and folded optional sections." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>Before any AI call, every name the buyer lists is swapped for a label such as PET_1, and the real names are put back only in what the buyer reads.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>I rebuilt the gift form so buyers can add pets and family members with a tap, answer guided questions, and get written picture ideas to use, add to or ignore. Claude writes the ideas when it's configured; otherwise templates do, and the page says which. AI ideas are capped per connection and per day. Names stay on our server, and the privacy policy says how they're handled.</p></section>
+    <section><h2>What broke</h2><p>The form was too long:</p><ul class="bullets"><li>Four steps, and only steps already passed could be opened again (Nov. 10).</li><li>Setting, mood and &quot;what they look like&quot; questions asked for detail the picture didn't need.</li></ul></section>
+    <section><h2>What changed</h2><p>It got shorter four times:</p><ul class="bullets"><li>Three tabs that open in any order; answers checked on send, opening the first tab with a gap (Matthew, Nov. 10).</li><li>Two tabs (James, Nov. 11), then the required fields first with optional extras in folded sections (Matthew, Nov. 12).</li><li>One screen with no review tab (James, Nov. 23).</li></ul></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/giftDetails.test.ts</code>: listed names become labels wherever they're typed; ordinary words that match a name are left alone; the longest name wins.</li><li><code>tests/giftDetails.test.ts</code>: no listed name reaches Claude or the image model, and the buyer sees the real names restored.</li></ul></section>
+  </div>
+  <p class="muted small">Open a gift form: the mug's product page; optional extras are folded</p>
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/31a1ef0" target="_blank" rel="noopener">31a1ef0<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/5ad01f6" target="_blank" rel="noopener">5ad01f6<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/2bd13e6" target="_blank" rel="noopener">2bd13e6<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/84bb3fa" target="_blank" rel="noopener">84bb3fa<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/6" target="_blank" rel="noopener">PR 6<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/8" target="_blank" rel="noopener">PR 8<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/live-preview/"><span class="muted">Previous</span>Live gift preview and print color</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/find-my-order/"><span class="muted">Next</span>Find my order</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

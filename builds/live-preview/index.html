@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live gift preview and print color · The Gift Formula</title>
+<meta name="description" content="The product page redraws the gift as the buyer types, from the same layout rules as the real print file.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Live gift preview and print color</p>
+  <p class="eyebrow">Nov. 8 – 10, 2026 · Built by Matthew</p>
+  <h1>Live gift preview and print color</h1>
+  <p class="lead">The product page redraws the gift as the buyer types, from the same layout rules as the real print file.</p>
+  <p class="chips"><span class="chip">Product</span><span class="chip">Sales</span><span class="chip chip-quiet">React</span><span class="chip chip-quiet">Canvas</span><span class="chip chip-quiet">SQLite</span></p>
+  <p class="actions"><a class="btn" href="https://www.giftformula.shop/gifts/poster" target="_blank" rel="noopener">Try the live preview<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a><a class="btn btn-secondary" href="https://www.giftformula.shop/gifts/mug" target="_blank" rel="noopener">Mug<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://www.giftformula.shop/gifts/poster" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/live-preview.webp" alt="The poster product page: the order form beside a layout preview that updates as the buyer types." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>The preview and the print file share one set of layout, color and text-fitting rules (<code>lib/printPlan.ts</code>), so what the buyer sees can't drift from what gets printed.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>As the buyer designs, the page draws the name and message at their real print positions: on the blank mug and pillow photos, the flat poster, and a shirt in the chosen fabric color. Buyers can pick one of seven print colors for the name and frame, and the background on posters and pillows. The choice is stored per design version and applied when the print file is built; changing only the color reuses the picture instead of paying for a new one.</p></section>
+    <section><h2>What broke</h2><p>Two problems on record:</p><ul class="bullets"><li>The preview shows an example picture, not one drawn from the buyer's own answers; the professor's feedback on Nov. 10 named the missing preview of the picture and selections.</li><li>Below 1024 px wide the form dropped under the preview, so the buyer lost sight of the gift while typing.</li></ul></section>
+    <section><h2>What changed</h2><p>What changed:</p><ul class="bullets"><li>The form and preview sit side by side from 768 px, with the preview pinned while the form scrolls; phones keep a small pinned preview (Nov. 10).</li><li>The real artwork now appears as soon as it's drawn (James, Nov. 13).</li><li>An instant sketch drawn from the buyer's own pets and interests is built on a branch (PR 9) but not merged.</li></ul><p>Every product page labels its preview &quot;Layout preview · example picture&quot; so no one mistakes it for their design.</p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/printColor.test.ts</code>: a color the page doesn't offer is refused; the chosen color reaches the mug's real print file and the poster's background.</li><li><code>tests/printColor.test.ts</code>: a dark shirt prints the chosen color only when it shows up, and white otherwise; changing only the color reuses the picture.</li></ul></section>
+  </div>
+  <p class="muted small">Try the live preview: the poster's product page</p>
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/c4a5b11" target="_blank" rel="noopener">c4a5b11<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/2195459" target="_blank" rel="noopener">2195459<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/3" target="_blank" rel="noopener">PR 3<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/9" target="_blank" rel="noopener">PR 9<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/launch-safeguards/"><span class="muted">Previous</span>Payments, refunds and launch safeguards</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/private-gift-form/"><span class="muted">Next</span>A gift form that keeps names away from AI</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

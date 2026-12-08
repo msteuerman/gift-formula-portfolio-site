@@ -1,0 +1,1224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Builds · The Gift Formula</title>
+<meta name="description" content="Every version of The Gift Formula's store, in order, with what broke, what changed and how each build is tested.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero frame">
+  <div class="sec-head"><h1>Every version of the store, in order</h1>
+  <p class="lead">This is the complete history of the team's shared GitHub repository: all 119 versions on the main branch, from the first prototype on Sept. 27 to Dec. 7. Each change shows who made it, how big it was and its full description. Our 15 write-ups and 14 captures of the home page sit at the dates they belong to.</p></div>
+  <dl class="stats stats-4">
+    <div class="stat"><dt>Versions on main</dt><dd>119<span class="stat-note">91 changes and 28 merges</span></dd></div>
+    <div class="stat"><dt>Pull requests</dt><dd>19<span class="stat-note">17 merged, 2 still open</span></dd></div>
+    <div class="stat"><dt>Days with changes</dt><dd>27<span class="stat-note">James 29, Matthew 62</span></dd></div>
+    <div class="stat"><dt>Test files today</dt><dd>48<span class="stat-note">451 unit tests and 49 browser journeys</span></dd></div>
+  </dl>
+  <p class="actions"><button class="btn btn-secondary" type="button" id="expand-all" aria-pressed="false">Open every description</button></p>
+  <nav class="jump" aria-label="Jump to a month"><a href="#m-2026-09">September</a><a href="#m-2026-10">October</a><a href="#m-2026-11">November</a><a href="#m-2026-12">December</a><a href="#write-ups">Write-ups</a><a href="#pull-requests">Pull requests</a></nav>
+</section>
+<section class="frame band" id="write-ups">
+  <div class="sec-head"><h2>The write-ups, oldest first</h2><p class="lead">What we built, what broke, what changed and how it's tested. Every claim is on record in a commit, a test or our own review documents.</p></div>
+  <ol class="cards"><li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/concept-to-payment/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/concept-to-payment.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Sept. 27 – Oct. 14, 2026 · James</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/concept-to-payment/">Request, AI concept, approval and payment</a></h3>
+    <p>The core loop: a parent describes the child, Claude drafts a concept, the parent approves it and pays.</p>
+    <p class="chips"><span class="chip">Product</span><span class="chip">Sales</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/storefront/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/storefront.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Oct. 20 – Dec. 5, 2026 · Matthew</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/storefront/">Storefront and design system</a></h3>
+    <p>The public site customers see, redesigned three times as the offer grew from one game to games plus six gifts.</p>
+    <p class="chips"><span class="chip">Product</span><span class="chip">Marketing</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/gift-pipeline/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/gift-pipeline.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Nov. 1 – 13, 2026 · James</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/gift-pipeline/">Custom gifts: from a description to Printful</a></h3>
+    <p>A buyer describes the picture; AI draws it, Printful renders the product, the buyer approves the exact version and pays.</p>
+    <p class="chips"><span class="chip">Product</span><span class="chip">Delivery</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/launch-safeguards/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/launch-safeguards.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Nov. 4 – 9, 2026 · James and Matthew</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/launch-safeguards/">Payments, refunds and launch safeguards</a></h3>
+    <p>The rules that keep real money safe: refund holds, a published gift policy, tax checks and Printful spending caps.</p>
+    <p class="chips"><span class="chip">Sales</span><span class="chip">Delivery</span><span class="chip">Support</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/live-preview/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/live-preview.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Nov. 8 – 10, 2026 · Matthew</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/live-preview/">Live gift preview and print color</a></h3>
+    <p>The product page redraws the gift as the buyer types, from the same layout rules as the real print file.</p>
+    <p class="chips"><span class="chip">Product</span><span class="chip">Sales</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/private-gift-form/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/private-gift-form.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Nov. 9 – 23, 2026 · Matthew and James</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/private-gift-form/">A gift form that keeps names away from AI</a></h3>
+    <p>Buyers can add pets and family by name, and no listed name ever reaches Claude or the image model.</p>
+    <p class="chips"><span class="chip">Product</span><span class="chip">Sales</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/find-my-order/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/find-my-order.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Nov. 9, 2026 · Matthew</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/find-my-order/">Find my order</a></h3>
+    <p>One page that sends a fresh private link to every game and gift order on an email address.</p>
+    <p class="chips"><span class="chip">Support</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/honest-promises/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/honest-promises.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Nov. 12, 2026 · Matthew</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/honest-promises/">Promises that match the product</a></h3>
+    <p>Every line about editions, timing, devices and shipping now comes from one file that a test checks against the real terms.</p>
+    <p class="chips"><span class="chip">Marketing</span><span class="chip">Sales</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/theo-release/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/theo-release.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Nov. 12 – 27, 2026 · Matthew</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/theo-release/">Example games and the Theo release</a></h3>
+    <p>Three playable example games for made-up children, the newest with three play styles, a printable reveal card and a funnel the team reads in dollars.</p>
+    <p class="chips"><span class="chip">Product</span><span class="chip">Delivery</span><span class="chip">Management</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/ad-tracking/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/ad-tracking.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Nov. 16 – 24, 2026 · James</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/ad-tracking/">Ad tracking without leaking private links</a></h3>
+    <p>Google Ads can count requests and purchases, and no private link or child detail reaches Google.</p>
+    <p class="chips"><span class="chip">Marketing</span><span class="chip">Management</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/launch-prices/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/launch-prices.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Nov. 27, 2026 · James</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/launch-prices/">Launch prices from a Printful cost audit</a></h3>
+    <p>Gift prices reset from Printful's real costs so every item keeps at least $4 and 20%, guarded by a test.</p>
+    <p class="chips"><span class="chip">Finance</span><span class="chip">Sales</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/big-puzzle/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/big-puzzle.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Dec. 2, 2026 · Matthew</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/big-puzzle/">The 2,000-piece puzzle, and the crash it caused</a></h3>
+    <p>A second puzzle size and pictures that fill the whole puzzle; the larger print files then took the live server down, and we fixed how it handles them.</p>
+    <p class="chips"><span class="chip">Product</span><span class="chip">Delivery</span><span class="chip">Operations</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/gift-upgrades/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/gift-upgrades.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Dec. 2, 2026 · James and Matthew</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/gift-upgrades/">Reference photos, lettering and discount codes</a></h3>
+    <p>Buyers can upload photos for the AI to draw from, choose the lettering, and use a discount code at checkout.</p>
+    <p class="chips"><span class="chip">Product</span><span class="chip">Sales</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/holiday-2026/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/holiday-2026.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Dec. 2, 2026 · Matthew</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/holiday-2026/">Holiday 2026: a seasonal look that turns itself off</a></h3>
+    <p>A Christmas and winter look for the whole store, two playable holiday games and a holiday example of every gift, all behind one switch.</p>
+    <p class="chips"><span class="chip">Marketing</span><span class="chip">Product</span></p>
+  </div>
+</li>
+<li class="card">
+  <a class="card-img" href="/gift-formula-portfolio-site/builds/financial-model/" tabindex="-1" aria-hidden="true"><img src="/gift-formula-portfolio-site/assets/img/builds/financial-model.webp" alt="" width="960" height="600" loading="lazy"></a>
+  <div class="card-body">
+    <p class="card-meta">Sept. 28 – Dec. 3, 2026 · Matthew</p>
+    <h3><a href="/gift-formula-portfolio-site/builds/financial-model/">Financial model, v2 to v10</a></h3>
+    <p>An editable three-year model where every input is labeled with its source, real results sit on their own tab, and every version is kept.</p>
+    <p class="chips"><span class="chip">Finance</span><span class="chip">Management</span></p>
+  </div>
+</li></ol>
+</section>
+<section class="frame band" id="m-2026-09"><div class="sec-head"><h2>September</h2></div><article class="vday" id="d-2026-09-27">
+  <header><h3><time datetime="2026-09-27">Sun, Sep 27</time></h3><p class="muted">3 changes by James</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-09-27-36b4b5b.webp" alt="The store's home page on Sept. 27, 2026: Their birthday. Their adventure." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">First prototype</p><p class="strip-note">One page: a request form, three steps and a single price. <span class="muted">Captured from version 36b4b5b.</span></p></div></div>
+    <ul class="vbuilds"><li><a href="/gift-formula-portfolio-site/builds/concept-to-payment/"><img src="/gift-formula-portfolio-site/assets/img/builds/concept-to-payment.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Request, AI concept, approval and payment</strong><em>Sept. 27 – Oct. 14, 2026 · James</em>The core loop: a parent describes the child, Claude drafts a concept, the parent approves it and pays.</span></a></li></ul>
+    <ol class="vlist"><li class="v" id="v-212a488"><span class="v-n">1</span><span class="v-time">13:51</span><span class="who">James</span><div class="v-main"><p class="v-subject">Birthday Quest prototype: site, team dashboard, proposals, AI drafting, Stripe sandbox, Render deployment prep <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/212a488" target="_blank" rel="noopener">212a488</a></p><p class="v-meta"><span class="v-size" title="127 files changed">+21,278 −0 · 127 files</span></p></div></li>
+<li class="v" id="v-e4172c1"><span class="v-n">2</span><span class="v-time">14:07</span><span class="who">James</span><div class="v-main"><p class="v-subject">Regenerate package-lock.json for npm 12 (Render's Node 24 toolchain) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/e4172c1" target="_blank" rel="noopener">e4172c1</a></p><p class="v-meta"><span class="v-size" title="1 file changed">+29 −15 · 1 file</span></p><details><summary>Full description</summary><pre>npm 12 requires the optional @emnapi/core and @emnapi/runtime entries; no dependency versions changed.</pre></details></div></li>
+<li class="v" id="v-36b4b5b"><span class="v-n">3</span><span class="v-time">15:28</span><span class="who">James</span><div class="v-main"><p class="v-subject">Security: Next.js 14.2.35, disable unused image optimizer; add secret-rotation helpers <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/36b4b5b" target="_blank" rel="noopener">36b4b5b</a></p><p class="v-meta"><span class="v-size" title="6 files changed">+135 −65 · 6 files</span></p><details><summary>Full description</summary><pre>- next / eslint-config-next 14.2.15 -&gt; 14.2.35 (latest 14.2 patch)
+- images.unoptimized: the app doesn't use next/image; this removes the /_next/image
+  endpoint where Next 14's remaining critical advisories live
+- package-lock refreshed with npm 12 (Render's toolchain)
+- scripts: env:set (hidden prompt), env:copy (clipboard, no display), google:import-key</pre></details></div></li></ol>
+  </div>
+</article></section>
+<section class="frame band" id="m-2026-10"><div class="sec-head"><h2>October</h2></div><article class="vday" id="d-2026-10-04">
+  <header><h3><time datetime="2026-10-04">Sun, Oct 4</time></h3><p class="muted">1 change by James</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-10-04-ab2df13.webp" alt="The store's home page on Oct. 4, 2026: Their birthday. Their adventure." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">Three editions</p><p class="strip-note">Self-serve concepts and Core, Plus and Premium. <span class="muted">Captured from version ab2df13.</span></p></div></div>
+    
+    <ol class="vlist"><li class="v" id="v-ab2df13"><span class="v-n">4</span><span class="v-time">01:21</span><span class="who">James</span><div class="v-main"><p class="v-subject">Self-serve proposals, three packages, Premium design discussion, landing page updates <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/ab2df13" target="_blank" rel="noopener">ab2df13</a></p><p class="v-meta"><span class="v-size" title="67 files changed">+4,772 −334 · 67 files</span></p><details><summary>Full description</summary><pre>- Self-serve flow for new orders: automatic Claude proposal on the parent's page,
+  clarification questions, unsuitable-request handling, revisions, approve and pay
+  (prompt proposal-v8); server blocks approval/checkout until a ready proposal exists
+- Packages: Birthday Core $19.99, Plus $49.99, Premium $99.99 (lib/tiers.ts);
+  approvals, checkouts and payments bound to version, package, amount and terms;
+  package changes before payment expire open checkouts first; legacy orders keep $29.99
+- Premium: &quot;Paid — design discussion next&quot;, dashboard task, versioned amendments the
+  parent confirms, completion gate
+- Landing page: package cards, compact form picker, playable Core demo section,
+  removed example concepts, tighter spacing
+- Additive DB migrations only; no new env vars or Stripe setup</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-10-14">
+  <header><h3><time datetime="2026-10-14">Wed, Oct 14</time></h3><p class="muted">1 change by James</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-10-14-69f4e1a.webp" alt="The store's home page on Oct. 14, 2026: Their birthday. Their own video game." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">&quot;Their own video game&quot;</p><p class="strip-note">Rewritten after a parent thought we sold physical games. <span class="muted">Captured from version 69f4e1a.</span></p></div></div>
+    
+    <ol class="vlist"><li class="v" id="v-69f4e1a"><span class="v-n">5</span><span class="v-time">20:01</span><span class="who">James</span><div class="v-main"><p class="v-subject">Landing page: make clear we sell a personalized video game <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/69f4e1a" target="_blank" rel="noopener">69f4e1a</a></p><p class="v-meta"><span class="v-size" title="7 files changed">+35 −25 · 7 files</span></p><details><summary>Full description</summary><pre>Outside user test: a parent didn't realize BirthdayQuest sells video games
+rather than physical games.
+
+- Hero: &quot;Their birthday. Their own video game.&quot;, supporting text explains a
+  personalized video game played in a web browser, new &quot;A digital gift,
+  delivered by link. No download required.&quot; line, CTA &quot;Plan their video game&quot;
+- Hero layout: text before illustration on mobile, one sentence per headline
+  line, responsive headline size/column width so desktop is two lines,
+  tighter gap above the CTA
+- Form heading &quot;Let's plan their video game&quot;; interests question and helper
+  describe a video game
+- How it works / pricing / demo / FAQ copy: browser link delivery, &quot;Is this a
+  physical game or an app?&quot; FAQ; page title and description</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-10-20">
+  <header><h3><time datetime="2026-10-20">Tue, Oct 20</time></h3><p class="muted">5 changes by Matthew</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-10-20-bc09e34.webp" alt="The store's home page on Oct. 20, 2026: A video game with their name on it." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">Collector's Edition redesign</p><p class="strip-note">Design tokens, real gameplay captures, a boxed-game hero. <span class="muted">Captured from version bc09e34.</span></p></div></div>
+    <ul class="vbuilds"><li><a href="/gift-formula-portfolio-site/builds/storefront/"><img src="/gift-formula-portfolio-site/assets/img/builds/storefront.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Storefront and design system</strong><em>Oct. 20 – Dec. 5, 2026 · Matthew</em>The public site customers see, redesigned three times as the offer grew from one game to games plus six gifts.</span></a></li></ul>
+    <ol class="vlist"><li class="v" id="v-48d927d"><span class="v-n">6</span><span class="v-time">14:44</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Design tokens: chalk/ink/cobalt palette and Bricolage + Instrument Sans <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/48d927d" target="_blank" rel="noopener">48d927d</a></p><p class="v-meta"><span class="v-size" title="39 files changed">+654 −568 · 39 files</span></p><details><summary>Full description</summary><pre>Colors move to CSS variables (RGB channels) consumed by Tailwind, renamed
+site-wide: navy-&gt;ink, cream-&gt;paper, gold-&gt;sticker, coral-&gt;cobalt (accent)
+or signal (errors/warnings). Adds a five-step type scale, one page frame,
+themed selection/caret/focus, and drops the decorative keyframes.</pre></details></div></li>
+<li class="v" id="v-208b689"><span class="v-n">7</span><span class="v-time">17:31</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Show the game: real Core demo captures and gameplay showcase <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/208b689" target="_blank" rel="noopener">208b689</a></p><p class="v-meta"><span class="v-size" title="9 files changed">+171 −215 · 9 files</span></p><details><summary>Full description</summary><pre>Adds a 13s canvas recording and four stills captured from the live Core
+demo, and rebuilds the demo section as the page's centerpiece: muted loop
+with a pause control (no autoplay under reduced motion), captioned stills,
+and the play link.</pre></details></div></li>
+<li class="v" id="v-f5f5698"><span class="v-n">8</span><span class="v-time">17:31</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Landing page: Collector's Edition layout and copy <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/f5f5698" target="_blank" rel="noopener">f5f5698</a></p><p class="v-meta"><span class="v-size" title="13 files changed">+577 −174 · 13 files</span></p><details><summary>Full description</summary><pre>Hero shows the gift as a boxed game whose title screen takes the child's
+name live (handed to the form). How it works pairs each step with what the
+parent sees; pricing becomes a comparison table with a recommended edition;
+FAQ is an open two-column list; footer closes with a call to action. Copy
+drops em dashes and matched taglines; facts, prices and terms unchanged.
+Removes the clipart illustration.</pre></details></div></li>
+<li class="v" id="v-1d17b25"><span class="v-n">9</span><span class="v-time">17:31</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Restyle the form and parent pages to the new system <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/1d17b25" target="_blank" rel="noopener">1d17b25</a></p><p class="v-meta"><span class="v-size" title="13 files changed">+105 −102 · 13 files</span></p><details><summary>Full description</summary><pre>One radius, no resting shadows, solid notices, white form slip, 44px+
+controls. The form's package picker becomes a compact name-and-price choice
+that links to the editions table instead of repeating it.</pre></details></div></li>
+<li class="v" id="v-bc09e34"><span class="v-n">10</span><span class="v-time">18:40</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Polish pass: fix page jump on load, mobile field, overflow and wrapping <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/bc09e34" target="_blank" rel="noopener">bc09e34</a></p><p class="v-meta"><span class="v-size" title="9 files changed">+29 −25 · 9 files</span></p><details><summary>Full description</summary><pre>- Request form no longer scrolls the page to itself on load (the
+  first-render guard broke under React's double-run effects in dev)
+- Hero name field kept full height on phones; sticker kept on screen
+- Footer wordmark fills the frame at every width without clipping
+- Shorter Premium button label (overflowed its cell at 1280px)
+- text-wrap: pretty on running text; chalk ground nudged neutral
+- Pricing header aligned when names or the pick label wrap
+- Remaining em dashes removed from visible form copy</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-10-22">
+  <header><h3><time datetime="2026-10-22">Thu, Oct 22</time></h3><p class="muted">1 change by Matthew</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-10-22-dfca0a5.webp" alt="The store's home page on Oct. 22, 2026: A video game with their name on it." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">Quieter, warmer look</p><p class="strip-note">Fraunces, cream and navy. <span class="muted">Captured from version dfca0a5.</span></p></div></div>
+    
+    <ol class="vlist"><li class="v" id="v-dfca0a5"><span class="v-n">11</span><span class="v-time">14:37</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Quieter, warmer look: Fraunces, cream and navy <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/dfca0a5" target="_blank" rel="noopener">dfca0a5</a></p><p class="v-meta"><span class="v-size" title="34 files changed">+139 −138 · 34 files</span></p><details><summary>Full description</summary><pre>Bring back the calm feel of the live site while keeping the new sections.
+Display type is Fraunces at medium weights; the ground is warm cream, ink
+and the single accent are navy, and the price sticker is gold. The cobalt
+token is renamed to accent. The hero loses its saturated field, banners are
+softened, and the footer wordmark and pricing names are refit for the serif.</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-10-27">
+  <header><h3><time datetime="2026-10-27">Tue, Oct 27</time></h3><p class="muted">3 changes by Matthew</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-10-27-753c57f.webp" alt="The store's home page on Oct. 27, 2026: A video game with their name on it." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">Logo and product tabs</p><p class="strip-note">Navy header, a title-screen hero, Custom Gifts as a placeholder. <span class="muted">Captured from version 753c57f.</span></p></div></div>
+    
+    <ol class="vlist"><li class="v" id="v-3630457"><span class="v-n">12</span><span class="v-time">13:07</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Logo, product tabs, Custom Gifts placeholder, new hero and footer <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/3630457" target="_blank" rel="noopener">3630457</a></p><p class="v-meta"><span class="v-size" title="12 files changed">+416 −188 · 12 files</span></p><details><summary>Full description</summary><pre>- Add the gift-box logo to the header and footer, and as the site icon.
+- Header tabs for Video Games and Custom Gifts; Custom Gifts is a
+  coming-soon page (/gifts) laid out for the physical products launch.
+- Hero is now the game's title screen at full size: night sky, the
+  child's name as the title (typed sample names until the parent types),
+  side by side from tablet width up.
+- Footer rebuilt: closing call to action, brand and link columns, and a
+  fine-print row; the oversized wordmark is gone.
+- How it works now comes before the sample game. GameBox removed.</pre></details></div></li>
+<li class="v" id="v-753c57f"><span class="v-n">13</span><span class="v-time">13:22</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Navy header, matching Custom Gifts tab, and a game gallery <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/753c57f" target="_blank" rel="noopener">753c57f</a></p><p class="v-meta"><span class="v-size" title="11 files changed">+208 −73 · 11 files</span></p><details><summary>Full description</summary><pre>- Header is navy like the footer; the logo's navy ribbon is recolored
+  cream (logo-on-dark.png) and the footer logo loses its white tile.
+- The header button follows the tab: &quot;Plan their game&quot; or &quot;Make their gift&quot;.
+- The game demo moves back to right after the hero, on navy.
+- Custom Gifts gets the same night-sky hero as Video Games, with the
+  interests field and button shown disabled until gifts launch.
+- New &quot;Games we've made&quot; gallery between How it works and pricing,
+  driven by lib/gallery.ts; empty slots show as coming soon.</pre></details></div></li>
+<li class="v" id="v-2ebbb25"><span class="v-n">14</span><span class="v-time">13:23</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Custom Gifts: physical products only, no video games <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/2ebbb25" target="_blank" rel="noopener">2ebbb25</a></p><p class="v-meta"><span class="v-size" title="1 file changed">+13 −30 · 1 file</span></p></div></li></ol>
+  </div>
+</article></section>
+<section class="frame band" id="m-2026-11"><div class="sec-head"><h2>November</h2></div><article class="vday" id="d-2026-11-01">
+  <header><h3><time datetime="2026-11-01">Sun, Nov 1</time></h3><p class="muted">3 changes by James, 1 merge</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-11-01-fe88926.webp" alt="The store's home page on Nov. 1, 2026: A video game with their name on it." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">Gifts go on sale</p><p class="strip-note">Mug, poster, pillow and tee with Printful. <span class="muted">Captured from version fe88926.</span></p></div></div>
+    <ul class="vbuilds"><li><a href="/gift-formula-portfolio-site/builds/gift-pipeline/"><img src="/gift-formula-portfolio-site/assets/img/builds/gift-pipeline.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Custom gifts: from a description to Printful</strong><em>Nov. 1 – 13, 2026 · James</em>A buyer describes the picture; AI draws it, Printful renders the product, the buyer approves the exact version and pays.</span></a></li></ul>
+    <ol class="vlist"><li class="v" id="v-a1ce6cd"><span class="v-n">15</span><span class="v-time">21:21</span><span class="who">James</span><div class="v-main"><p class="v-subject">Physical gifts: mug, poster, pillow, youth tee; Next.js 15.5 security upgrade <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/a1ce6cd" target="_blank" rel="noopener">a1ce6cd</a></p><p class="v-meta"><span class="v-size" title="83 files changed">+10,124 −661 · 83 files</span></p><details><summary>Full description</summary><pre>- Personalized physical gifts (separate from game orders): description → Claude
+  image prompt → OpenAI picture → print file with exact font-rendered text →
+  real Printful mockups → revisions → per-version approval → Stripe checkout.
+- Shared catalog (lib/server/merch/product.ts) from Printful API data: 11 oz mug,
+  8x10 poster, 16x16 pillow with insert (printed both sides), Bella+Canvas 3001Y
+  youth tee (S-XL; White/Black/Navy/Pink). Prices approved: $19.99 / $16.99 /
+  $34.99 / $24.99 + shipping. Entry point /gift; /mug links keep working.
+- Per-product image sizes and layouts; effective resolution from the actual
+  resize, low-resolution art refused recoverably; shirt badge is a circle only
+  when nothing important would be cut.
+- Approvals lock product, variant, print file (id + SHA-256), placement and
+  version; any change needs a new approval; nothing changes after payment.
+- Spending caps and attempt limits for image generation; image and Claude
+  costs recorded separately.
+- Sandbox checkout with server-side quotes (Printful shipping, optional Stripe
+  Tax), verified webhooks, duplicate/outdated-session protection, confirmation
+  emails, team dashboard (/admin/mugs).
+- Live gift payments and automatic Printful fulfillment are built but OFF
+  (MERCH_LIVE_PAYMENTS, MERCH_FULFILLMENT); separate live Stripe keys and
+  webhook; game stays sandbox-only. Refunds, disputes and cancellations
+  permanently block manufacturing (webhooks + direct Stripe checks).
+- Migrations are additive or copy existing rows unchanged (verified against a
+  copy of the hosted database).
+- Next.js 14.2 → 15.5.28, React 19; non-breaking dependency security fixes.</pre></details></div></li>
+<li class="v v-merge" id="v-c755d9d"><span class="v-n">16</span><span class="v-time">21:22</span><span class="who">James</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge remote-tracking branch 'origin/main' <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/c755d9d" target="_blank" rel="noopener">c755d9d</a></p></div></li>
+<li class="v" id="v-89edaf2"><span class="v-n">17</span><span class="v-time">21:24</span><span class="who">James</span><div class="v-main"><p class="v-subject">Gift pages: adopt the new design tokens and site header/footer <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/89edaf2" target="_blank" rel="noopener">89edaf2</a></p><p class="v-meta"><span class="v-size" title="7 files changed">+149 −143 · 7 files</span></p><details><summary>Full description</summary><pre>After merging the site redesign: the physical-gift pages and dashboard used the
+old cream/navy/coral/gold classes, which the new palette removed. Map them to
+paper/ink/accent/sticker (errors to signal), use the new control radius, and add
+the site header and footer to /gift. The public /gifts page stays &quot;Coming soon&quot;;
+the sandbox shop is reachable at /gift (unlisted, noindex) for testing.</pre></details></div></li>
+<li class="v" id="v-fe88926"><span class="v-n">18</span><span class="v-time">21:40</span><span class="who">James</span><div class="v-main"><p class="v-subject">Custom Gifts: open the shop on /gifts (Stripe test mode, like games) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/fe88926" target="_blank" rel="noopener">fe88926</a></p><p class="v-meta"><span class="v-size" title="8 files changed">+83 −101 · 8 files</span></p><details><summary>Full description</summary><pre>- /gifts is now the live shop: real products and prices, how it works, and the
+  order form; the &quot;Coming soon&quot; badge, disabled form and placeholder range are gone.
+- Header tab loses its &quot;Soon&quot; tag; &quot;Make their gift&quot; goes to the order form;
+  footer and home hero link to the gifts instead of &quot;coming soon&quot;.
+- Same Stripe test-mode banner as the game pages; checkout keeps its TEST labels.
+- /gift and /mug redirect to the order form (product kept); private design
+  pages stay at /gift/design.</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-02">
+  <header><h3><time datetime="2026-11-02">Mon, Nov 2</time></h3><p class="muted">1 change by Matthew</p></header>
+  <div class="vday-body">
+    
+    
+    <ol class="vlist"><li class="v" id="v-99a5d77"><span class="v-n">19</span><span class="v-time">22:52</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Custom Gifts polish: bring the shop back in line with the redesign <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/99a5d77" target="_blank" rel="noopener">99a5d77</a></p><p class="v-meta"><span class="v-size" title="21 files changed">+346 −55 · 21 files</span></p><details><summary>Full description</summary><pre>- Parents see plain product names (Birthday Mug, Poster, Pillow, T-Shirt).
+  The exact catalog names stay on the team dashboard.
+- &quot;The gifts&quot; gets the redesign's image tiles back, with drawn products until
+  photos exist, and the order form no longer repeats the product descriptions.
+- The gifts hero has a working field again, matching the games hero. It fills
+  in the picture description on the order form.
+- Shorter hero and footer links restore the home hero's original height.
+- Private gift and payment pages use the same branded frame as the game ones.
+- Tab titles fixed, plus a branded 404 page.
+- The gift button matches the game form's. The order form appears without a
+  loading state, the age field keeps digits only, and a failed submit goes to
+  the first problem.</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-03">
+  <header><h3><time datetime="2026-11-03">Tue, Nov 3</time></h3><p class="muted">0 changes, 1 merge</p></header>
+  <div class="vday-body">
+    
+    
+    <ol class="vlist"><li class="v v-merge" id="v-2084bf4"><span class="v-n">20</span><span class="v-time">14:18</span><span class="who">James</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/1" target="_blank" rel="noopener">Pull request 1</a>: Custom Gifts polish: bring the shop back in line with the redesign <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/2084bf4" target="_blank" rel="noopener">2084bf4</a></p><p class="v-note">Custom Gifts polish: bring the shop back in line with the redesign</p></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-04">
+  <header><h3><time datetime="2026-11-04">Wed, Nov 4</time></h3><p class="muted">5 changes by James, 1 merge</p></header>
+  <div class="vday-body">
+    
+    <ul class="vbuilds"><li><a href="/gift-formula-portfolio-site/builds/launch-safeguards/"><img src="/gift-formula-portfolio-site/assets/img/builds/launch-safeguards.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Payments, refunds and launch safeguards</strong><em>Nov. 4 – 9, 2026 · James and Matthew</em>The rules that keep real money safe: refund holds, a published gift policy, tax checks and Printful spending caps.</span></a></li></ul>
+    <ol class="vlist"><li class="v" id="v-9d34349"><span class="v-n">21</span><span class="v-time">15:21</span><span class="who">James</span><div class="v-main"><p class="v-subject">WIP checkpoint: live payments for games + private test code (before merging origin/main) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/9d34349" target="_blank" rel="noopener">9d34349</a></p><p class="v-meta"><span class="v-size" title="48 files changed">+1,566 −368 · 48 files</span></p><details><summary>Full description</summary><pre>Local checkpoint only; work in progress, not for deploy.</pre></details></div></li>
+<li class="v v-merge" id="v-f3e446c"><span class="v-n">22</span><span class="v-time">15:21</span><span class="who">James</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/1" target="_blank" rel="noopener">Pull request 1</a>: Custom Gifts polish: bring the shop back in line with the redesign <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/f3e446c" target="_blank" rel="noopener">f3e446c</a></p><p class="v-note">Conflict in components/mug/MugPurchase.tsx (imports only): kept both the
+redesign's useFocusFirstError and the new TestCodeField.</p></div></li>
+<li class="v" id="v-44797d8"><span class="v-n">23</span><span class="v-time">15:41</span><span class="who">James</span><div class="v-main"><p class="v-subject">Test code setup script, docs, game-table migration tests, trigger-safe payment-table rebuild <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/44797d8" target="_blank" rel="noopener">44797d8</a></p><p class="v-meta"><span class="v-size" title="10 files changed">+650 −15 · 10 files</span></p></div></li>
+<li class="v" id="v-daafae9"><span class="v-n">24</span><span class="v-time">15:46</span><span class="who">James</span><div class="v-main"><p class="v-subject">Game refund/dispute holds; mode-aware customer wording for live payments <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/daafae9" target="_blank" rel="noopener">daafae9</a></p><p class="v-meta"><span class="v-size" title="18 files changed">+285 −20 · 18 files</span></p><details><summary>Full description</summary><pre>- Refunds and disputes on game payments create holds that flag the order
+  (dashboard, Sheet, next action, team email) and block delivery, design
+  completion and amendments until the team resolves them with a note.
+- Site banner/footer and payment result pages only mention Stripe test mode
+  for sandbox payments.</pre></details></div></li>
+<li class="v" id="v-c2df5d8"><span class="v-n">25</span><span class="v-time">16:06</span><span class="who">James</span><div class="v-main"><p class="v-subject">Test the staged launch configuration (live games, gifts refused until Stripe Tax) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/c2df5d8" target="_blank" rel="noopener">c2df5d8</a></p><p class="v-meta"><span class="v-size" title="1 file changed">+24 −0 · 1 file</span></p></div></li>
+<li class="v" id="v-a6ba628"><span class="v-n">26</span><span class="v-time">16:18</span><span class="who">James</span><div class="v-main"><p class="v-subject">Launch prep: policies page, support contact, package terms v2, development start, gift notice <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/a6ba628" target="_blank" rel="noopener">a6ba628</a></p><p class="v-meta"><span class="v-size" title="19 files changed">+307 −20 · 19 files</span></p><details><summary>Full description</summary><pre>- /policies (ordering, delivery, changes and bug fixes, cancellations and
+  refunds, gifts, information use) from the owner's decisions; footer links and
+  public support contact birthdayquestteam@gmail.com.
+- Package terms v2: bug fixes within 14 days, full refund before development
+  starts, remedy for a missed delivery window. Existing approvals keep theirs.
+- &quot;Mark development started&quot; (dashboard; shown to the parent).
+- /gifts says up front when paid gift orders aren't open.</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-06">
+  <header><h3><time datetime="2026-11-06">Fri, Nov 6</time></h3><p class="muted">7 changes by Matthew</p></header>
+  <div class="vday-body">
+    
+    
+    <ol class="vlist"><li class="v" id="v-d854699"><span class="v-n">27</span><span class="v-time">12:18</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Round 2 structure: games at /games, FAQs page, gift order page, editions pop-up <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/d854699" target="_blank" rel="noopener">d854699</a></p><p class="v-meta"><span class="v-size" title="19 files changed">+384 −141 · 19 files</span></p><details><summary>Full description</summary><pre>- Video Games moves to /games; the header gets a middle &quot;BirthdayQuest&quot; tab
+  for the new home page at / (built next).
+- Games page is now hero, one short gallery row, then the order form. The
+  &quot;Brendan's game&quot;, &quot;From a few sentences&quot; and editions sections are gone;
+  editions are chosen in the form, with &quot;Learn more&quot; opening the comparison.
+- FAQs get their own page (/faq) for games and gifts; the footer links to it.
+- Gift ordering moves to /gifts/order (from a gift or the interests box).
+- Footer social icons are wired to lib/config.ts and stay hidden until a
+  link is filled in.</pre></details></div></li>
+<li class="v" id="v-b775826"><span class="v-n">28</span><span class="v-time">12:31</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">BirthdayQuest home page with AI gift picks; one-question-at-a-time game form <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/b775826" target="_blank" rel="noopener">b775826</a></p><p class="v-meta"><span class="v-size" title="23 files changed">+958 −584 · 23 files</span></p><details><summary>Full description</summary><pre>- New home page (/): three quick questions (name, age, what they love),
+  then suggestions from /api/recommend: one game edition and two or three
+  gifts, each linking to its order page with the answers filled in.
+  Claude picks when configured (it sees only age and interests); matching
+  rules answer when it isn't, fails, or the daily cap is reached. Picks are
+  checked against the real catalog. Old &quot;/#...&quot; links forward to /games or /faq.
+- Game order form: six short screens (name, age, what it's about, how
+  they'll play, edition with &quot;Learn more&quot;, your details), bigger fields and
+  buttons, and a step counter. Each screen checks only its own answers; the
+  final submit re-checks everything.
+- The closing &quot;Put their name on the title screen&quot; band is removed.</pre></details></div></li>
+<li class="v" id="v-65aeb82"><span class="v-n">29</span><span class="v-time">12:36</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Custom Gifts in the daylight-shop look; gift order page with a live preview <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/65aeb82" target="_blank" rel="noopener">65aeb82</a></p><p class="v-meta"><span class="v-size" title="10 files changed">+239 −190 · 10 files</span></p><details><summary>Full description</summary><pre>- /gifts is now a bright page with the logo's ribbon red as its accent:
+  the gifts shown where they're used (scene tiles), &quot;Theo's gifts&quot; with
+  prices, colors and a &quot;Choose this ...&quot; link to the order page.
+  The scenes use the product drawings until Printful's lifestyle photos
+  are added (GiftScene takes a photo when they are).
+- /gifts/order shows questions beside a live preview: the chosen gift
+  with the typed name, message and shirt color.
+- The home page uses the same scene tiles.</pre></details></div></li>
+<li class="v" id="v-2418a22"><span class="v-n">30</span><span class="v-time">12:38</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Youth tee: four more colors (Red, True Royal, Kelly, Heather Dust) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/2418a22" target="_blank" rel="noopener">2418a22</a></p><p class="v-meta"><span class="v-size" title="2 files changed">+17 −1 · 2 files</span></p><details><summary>Full description</summary><pre>Same Printful product (307), price, print file and mockup styles as the existing colors; variant ids read from Printful's catalog on 2026-11-06, all in stock for the USA. The order page preview uses white text on dark shirts, as the print does.</pre></details></div></li>
+<li class="v" id="v-ca44166"><span class="v-n">31</span><span class="v-time">12:41</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Home page: equal-height browse cards; scene drawings scale to fit <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/ca44166" target="_blank" rel="noopener">ca44166</a></p><p class="v-meta"><span class="v-size" title="2 files changed">+4 −4 · 2 files</span></p></div></li>
+<li class="v" id="v-3649571"><span class="v-n">32</span><span class="v-time">13:44</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Personalized previews: interest drawings, navy theme, gifts finder <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/3649571" target="_blank" rel="noopener">3649571</a></p><p class="v-meta"><span class="v-size" title="90 files changed">+1,408 −227 · 90 files</span></p><details><summary>Full description</summary><pre>- Interest drawing library (components/art/motifs): 72 flat drawings, each
+  drawn to one spec and independently reviewed, plus a matcher that turns
+  &quot;basketball, turtles and rocket ships&quot; into drawings (plurals, longer
+  phrases first, shows and games mapped to generic drawings).
+- Previews show the child's name and drawings: product pictures, a sample
+  game title screen, and the order page preview (live from the description).
+- Recommender returns the drawings and a game title (Claude's when valid,
+  else from the keywords) and has a gifts-only mode.
+- Custom Gifts gets the same step-by-step finder as the home page.
+- Home, Custom Gifts, the order page and FAQs share the navy night sky;
+  gift scenes are re-lit for navy.</pre></details></div></li>
+<li class="v" id="v-60844a9"><span class="v-n">33</span><span class="v-time">13:48</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">One palette on every public page; birthday shapes on the home page <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/60844a9" target="_blank" rel="noopener">60844a9</a></p><p class="v-meta"><span class="v-size" title="8 files changed">+93 −28 · 8 files</span></p><details><summary>Full description</summary><pre>Navy grounds, white cards and gold primary buttons on the games order form, gift order page, FAQs, Policies and 404 (the gifts finder drops its red). The home page's night sky gets gift boxes, balloons, party hats and confetti in the game page's mountain purples.</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-07">
+  <header><h3><time datetime="2026-11-07">Sat, Nov 7</time></h3><p class="muted">13 changes by Matthew</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-11-07-6dae716.webp" alt="The store's home page on Nov. 7, 2026: A birthday gift made from what they love." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">Night-sky home</p><p class="strip-note">A new home page with AI gift picks; games move to /games. <span class="muted">Captured from version 6dae716.</span></p></div></div>
+    
+    <ol class="vlist"><li class="v" id="v-6dae716"><span class="v-n">34</span><span class="v-time">11:49</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">One look on every page: night-sky tops with purple scenes, starry footer <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/6dae716" target="_blank" rel="noopener">6dae716</a></p><p class="v-meta"><span class="v-size" title="9 files changed">+119 −75 · 9 files</span></p><details><summary>Full description</summary><pre>Every public page opens on the night sky with a purple scene along the bottom at the game mountains' low strength: party shapes (home, FAQs, Policies, 404, now quieter) and gift silhouettes (Custom Gifts and the order page). The footer's main area gets the night sky; the fine-print bar stays as it was.</pre></details></div></li>
+<li class="v" id="v-d8393f0"><span class="v-n">35</span><span class="v-time">11:57</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Gift order page as its own checkout-style step <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/d8393f0" target="_blank" rel="noopener">d8393f0</a></p><p class="v-meta"><span class="v-size" title="2 files changed">+266 −105 · 2 files</span></p><details><summary>Full description</summary><pre>Slim title strip with breadcrumb instead of the big night-sky band; the form walks
+through Gift -&gt; Design -&gt; Your details with a progress bar; a 'Your gift' summary
+shows the live preview and price (compact row on phones) or what happens next.
+Fixes the age prefill regex (/D/g -&gt; /\D/g).</pre></details></div></li>
+<li class="v" id="v-c44c298"><span class="v-n">36</span><span class="v-time">12:14</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Gift finder: bounded wait, retry, honest labels; child details out of URLs <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/c44c298" target="_blank" rel="noopener">c44c298</a></p><p class="v-meta"><span class="v-size" title="6 files changed">+183 −37 · 6 files</span></p><details><summary>Full description</summary><pre>- 30 s client timeout with a 'still working' note after 5 s; clear timeout,
+  network and server messages; the button becomes 'Try again'; answers kept
+  across refreshes (sessionStorage draft).
+- The server's AI call gives up after 12 s (was 20) and falls back to rules.
+- Results say whether they were AI-suggested or matched by rules.
+- The child's name/age/interests go to the order forms through this tab's
+  sessionStorage (lib/handoff.ts) instead of the query string; old links are
+  read once and stripped from the address bar.</pre></details></div></li>
+<li class="v" id="v-d81ece4"><span class="v-n">37</span><span class="v-time">12:28</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Games page: real example game, editions before the form; site-wide foundations <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/d81ece4" target="_blank" rel="noopener">d81ece4</a></p><p class="v-meta"><span class="v-size" title="32 files changed">+524 −186 · 32 files</span></p><details><summary>Full description</summary><pre>Games page
+- Replace the one-game gallery and its two 'coming soon' slots with the real
+  Core demo: gameplay recording (loads in view, pause/play, no autoplay under
+  reduced motion), three captioned stills, device note, play link.
+- 'Choose an edition' section before the form: prices and concrete
+  differences per edition, from each package's build scope (lib/tiers.ts
+  compare); vague 'richer/deeper' descriptions rewritten.
+- Hero lists Core/Plus/Premium prices; form intro says six questions;
+  delivery and parent/guardian requirement shown before the form; the date
+  warning names the earliest realistic date instead of promising a review.
+
+Site-wide
+- Nav tab 'Home' instead of the brand name; help pages mark no tab current;
+  header fits at 360px; skip link on every page.
+- One anchor offset (scroll-padding), dark focus ring on white cards.
+- Branded error and global-error pages.
+- Search engines kept off every host unless SITE_INDEXABLE=true (robots,
+  meta robots); sitemap of public pages; metadataBase, canonical links,
+  generated Open Graph image with prices from the product data.</pre></details></div></li>
+<li class="v" id="v-41c07bf"><span class="v-n">38</span><span class="v-time">12:48</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Gift journey hardening; home and gifts heroes; product facts; FAQ, policy and form fixes <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/41c07bf" target="_blank" rel="noopener">41c07bf</a></p><p class="v-meta"><span class="v-size" title="36 files changed">+2,446 −227 · 36 files</span></p><details><summary>Full description</summary><pre>Gift journey (lib/server/merch, /api/mug, private gift pages, admin)
+- Canceled orders can't be quoted, paid, approved or changed; open checkouts
+  are expired at Stripe; the parent sees 'canceled' (not 'delayed').
+- One team alert per order per reason: failed payment verification, second
+  payment, non-retryable design failure, live payment while fulfillment is
+  off, payment after cancel. The parent is never told 'confirmed' wrongly.
+- Intake email with the private link (once per order); rate-limited
+  'lost your link?' resend with an identical answer for unknown emails;
+  'design ready' email after slow runs.
+- Design page keeps the last good view and retries with backoff on poll
+  errors; 20 s request timeouts.
+- /gift and /mug redirect to /gifts/order; private pages show the order
+  reference, support email and policies link; admin can retry shipped
+  emails/alerts, sees parent contact and paid address; test drafts refused
+  on live orders; address prefilled when changing shipping.
+- Product facts (specs) built only from the catalog; care shown as not
+  listed where the catalog doesn't state it.
+
+Public pages
+- Home and Custom Gifts heroes lead with what you get, a real example or a
+  labelled illustration, starting prices and the process, then the finder.
+- Gifts page lists each product's size, colors, print area, printing, care
+  and limits, the tee size guide, US shipping and how previews work.
+- FAQ: what you approve, editions, devices, included changes, who can
+  request; gift approval, sizes/colors, shipping cost. Policies list the
+  services actually used (incl. gift suggestions and Cloudflare game
+  hosting); gift policy behind one owner switch (lib/config.ts giftPolicy).
+- Game form: first error gets focus; 30 s submit timeout (submission id
+  prevents duplicates); resume link expires with the private link and can
+  be forgotten; gift dates must exist and not be in the past (shared
+  validator, so the server enforces it too).
+
+Tests
+- tests/giftJourney.test.ts (17), tests/giftDate.test.ts (3).
+- Browser journeys: npm run test:e2e (tests/e2e, installed Chrome via CDP).</pre></details></div></li>
+<li class="v" id="v-f93a471"><span class="v-n">39</span><span class="v-time">12:51</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Live gift checkout needs the published gift policy; public 'lost your link?' <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/f93a471" target="_blank" rel="noopener">f93a471</a></p><p class="v-meta"><span class="v-size" title="8 files changed">+142 −3 · 8 files</span></p><details><summary>Full description</summary><pre>- giftPaymentsOpen and purchaseUnavailableReason refuse live (real-money)
+  gift orders until lib/config.ts giftPolicy is published (owner decision);
+  sandbox checkout is unaffected. Live-payment tests opt in explicitly;
+  tests/giftPolicyGate.test.ts covers the gate and the unpublished default.
+- FAQ 'Lost your private link?': gift orders re-send by email (same answer
+  whether or not the email has an order); game proposals point to the
+  request email and support. Footer links to it.</pre></details></div></li>
+<li class="v" id="v-0812664"><span class="v-n">40</span><span class="v-time">12:53</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Game journey: delivered state, due dates, cancel, alerts, timeouts; docs <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/0812664" target="_blank" rel="noopener">0812664</a></p><p class="v-meta"><span class="v-size" title="36 files changed">+2,207 −169 · 36 files</span></p><details><summary>Full description</summary><pre>Game journey (lib/server, proposal pages, admin, emails)
+- Delivery due dates derived from the rules (Core/Plus: 7 days after
+  settlement; Premium: 7 days after the design discussion is marked
+  complete), shown to the team (next action, list, detail) and the parent.
+- Needed-by date earlier than the earliest delivery: flagged for the team
+  and explained to the parent before paying (not blocked).
+- update_delivery refused for unpaid orders, before development starts, or
+  after cancel. New 'Delivered' status: the parent page shows the game link,
+  14-day bug window and support; team-triggered delivery email through the
+  outbox (once; resend only after an accepted send).
+- Premium: scope-confirmed email with the expected date when the team marks
+  the discussion complete.
+- Failed payment verification or a second paid session: team email; the
+  parent sees 'we're checking your payment' and no pay button.
+- Team 'Cancel order' (refunds stay in Stripe): blocks build, delivery and
+  parent actions; open checkouts expired first.
+- Proposal pages: 20 s request timeouts, last good view kept on poll errors,
+  backoff retries; change-request counter shows the smaller remaining limit;
+  wording fixed for self-serve orders and Premium; 'Test payments only' only
+  for sandbox sessions; payment email quotes the agreed refund, bug and
+  change-round terms with a policies link; guardian confirmation stored.
+- Test-code redemption refused on canceled orders (games and gifts).
+- tests/gameJourney.test.ts (14) + tests/gameHelpers.ts.
+
+Also: compressed icon/apple-icon/logo PNGs (119/24/65 KB -&gt; 31/8/14 KB);
+.env.example documents PAYMENTS_MODE, STRIPE_LIVE_*, SITE_INDEXABLE, gift
+finder, test-code and image-cost settings (stale MERCH_*_LIVE_* removed);
+DEPLOY.md: auto-deploy is off, new settings and migrations for this round.</pre></details></div></li>
+<li class="v" id="v-6075a9b"><span class="v-n">41</span><span class="v-time">13:04</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Help pages show the test-mode banner; footer email wraps; completion journeys <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/6075a9b" target="_blank" rel="noopener">6075a9b</a></p><p class="v-meta"><span class="v-size" title="5 files changed">+54 −2 · 5 files</span></p><details><summary>Full description</summary><pre>- FAQ, Policies and 404 show the same preview/maintenance banner as the
+  other pages; Policies renders per request so it follows the environment.
+- Footer links wrap instead of clipping the support email at ~1024 px.
+- Browser journeys: a complete game request is confirmed with a reference;
+  a complete gift order opens its private design page. Honeypot check
+  matches how each form hides its field. All 17 journeys pass against the
+  production build.</pre></details></div></li>
+<li class="v" id="v-8e03b73"><span class="v-n">42</span><span class="v-time">13:06</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Safe error logging; LAUNCH.md; CLAUDE.md notes for this round <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/8e03b73" target="_blank" rel="noopener">8e03b73</a></p><p class="v-meta"><span class="v-size" title="9 files changed">+159 −9 · 9 files</span></p><details><summary>Full description</summary><pre>- lib/server/logSafe.ts: server logs strip email addresses, private link
+  tokens and credentials from third-party error text (submission, workers,
+  webhooks, unhandled errors). tests/logSafe.test.ts.
+- LAUNCH.md: verified vs unverified, blockers with the owner action each
+  needs, launch checklist, draft gift policy for review.
+- CLAUDE.md: notes for the finish-the-site round; stale gifts-page notes fixed.</pre></details></div></li>
+<li class="v" id="v-8ad283d"><span class="v-n">43</span><span class="v-time">13:40</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Gifts storefront: artwork-led hero, compact process, comparable products; verified supplier facts <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/8ad283d" target="_blank" rel="noopener">8ad283d</a></p><p class="v-meta"><span class="v-size" title="13 files changed">+276 −122 · 13 files</span></p><details><summary>Full description</summary><pre>- Gifts hero: pitch, price, 'Choose a gift' (primary) and 'Help me choose'
+  (secondary) beside four illustrated samples for different made-up
+  children (lib/samples.ts) instead of Theo's design everywhere. The four
+  steps sit in one full-width strip; products in four comparable cards with
+  price, summary, three key facts, swatches, 'All details' and a direct
+  'Design a ...' action; the finder moves to its own section lower down.
+- Supplier facts from Printful's public catalog (checked 2026-11-07):
+  material, mug dimensions, care where Printful states it (mug, pillow);
+  care rows are left out where it doesn't. Summaries describe what's
+  personalized. npm run printful:catalog-check verifies every product and
+  variant id, size, color and stock against the live catalog (all 35 match).
+- Labels: 'Illustrated sample' (made-up children), 'illustrated preview'
+  (sketches of your answers), 'Your design on the &lt;product&gt;' (print-partner
+  previews after ordering). Plainer copy on the order page, FAQ, finder and
+  design page; footer Help column wide enough for the support address.</pre></details></div></li>
+<li class="v" id="v-1d5fa4a"><span class="v-n">44</span><span class="v-time">14:16</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Local journey check: real app and database up to each provider boundary <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/1d5fa4a" target="_blank" rel="noopener">1d5fa4a</a></p><p class="v-meta"><span class="v-size" title="1 file changed">+119 −0 · 1 file</span></p><details><summary>Full description</summary><pre>scripts/local-journey-check.mjs drives a running server over HTTP: game
+request accepted once (retry = same order), guardian confirmation stored,
+confirmation email outcome reported; made-up and tampered private links
+refused; gift order created, pipeline stops at the provider boundary with
+one team alert and the intake email outcome stored; lost-link resend gives
+the same answer; webhook refusal; finder source label; 'after-restart' mode
+re-checks the same orders after a server restart.</pre></details></div></li>
+<li class="v" id="v-cdfb1be"><span class="v-n">45</span><span class="v-time">14:18</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Say 'edition' everywhere parents see it; browser checks for gifts page and reduced motion <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/cdfb1be" target="_blank" rel="noopener">cdfb1be</a></p><p class="v-meta"><span class="v-size" title="7 files changed">+36 −15 · 7 files</span></p><details><summary>Full description</summary><pre>- Proposal page, parent-facing errors and the confirmation email used
+  'package' while the public pages say 'edition'. Internal codes and team
+  text are unchanged.
+- Browser journeys: gifts page leads with products (prices, direct
+  'Design a ...' actions, 'Illustrated sample' labels, different sample
+  children, no unknown or technical facts); the gameplay video doesn't
+  autoplay under reduced motion and offers a play control.</pre></details></div></li>
+<li class="v" id="v-6555f1f"><span class="v-n">46</span><span class="v-time">14:40</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">LAUNCH.md and DEPLOY.md reflect the verified state; support email no longer breaks mid-word <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/6555f1f" target="_blank" rel="noopener">6555f1f</a></p><p class="v-meta"><span class="v-size" title="3 files changed">+109 −70 · 3 files</span></p><details><summary>Full description</summary><pre>- LAUNCH.md: answers visually finished / locally tested / integration
+  verified / ready for real orders separately; integration table with the
+  exact evidence (only Printful's public catalog verified with the real
+  service; persistence, access control, duplicates and provider-down
+  behavior verified against the real app locally; AI, email, Stripe and
+  Printful's authenticated services blocked by missing credentials);
+  sandbox runbook with costs; blockers; owner decisions with a recommended
+  choice and its consequence; draft gift policy.
+- DEPLOY.md: verifying integrations on a staging copy.
+- Home: the support address wraps as a whole word on phones.</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-08">
+  <header><h3><time datetime="2026-11-08">Sun, Nov 8</time></h3><p class="muted">5 changes by Matthew, 1 merge</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-11-08-ced61cf.webp" alt="The store's home page on Nov. 8, 2026: Birthday gifts made for exactly one kid." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">Bright gift shop</p><p class="strip-note">Storefront redesign with supplier photos and a live gift preview. <span class="muted">Captured from version ced61cf.</span></p></div></div>
+    <ul class="vbuilds"><li><a href="/gift-formula-portfolio-site/builds/live-preview/"><img src="/gift-formula-portfolio-site/assets/img/builds/live-preview.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Live gift preview and print color</strong><em>Nov. 8 – 10, 2026 · Matthew</em>The product page redraws the gift as the buyer types, from the same layout rules as the real print file.</span></a></li></ul>
+    <ol class="vlist"><li class="v" id="v-1cf1382"><span class="v-n">47</span><span class="v-time">15:20</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Sample illustration collection and product image pipeline (work in progress) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/1cf1382" target="_blank" rel="noopener">1cf1382</a></p><p class="v-meta"><span class="v-size" title="11 files changed">+573 −0 · 11 files</span></p></div></li>
+<li class="v" id="v-6a2052c"><span class="v-n">48</span><span class="v-time">15:47</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Storefront redesign: new design system, shop, product pages, sample artwork <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/6a2052c" target="_blank" rel="noopener">6a2052c</a></p><p class="v-meta"><span class="v-size" title="68 files changed">+1,245 −2,038 · 68 files</span></p></div></li>
+<li class="v" id="v-d33dcc2"><span class="v-n">49</span><span class="v-time">16:12</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Storefront redesign: supplier product photos, final images and docs <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/d33dcc2" target="_blank" rel="noopener">d33dcc2</a></p><p class="v-meta"><span class="v-size" title="14 files changed">+135 −50 · 14 files</span></p><details><summary>Full description</summary><pre>- Mug and pillow images composited onto official Printful catalog photos
+  (assets/mockups): artwork at the real print position, wrapped to the mug's
+  cylinder, the photo's light kept. Poster shown as the flat print it is;
+  the T-shirt stays an illustrated rendering and is labelled as such.
+- New site icon and sharing image from the wordmark's flame.
+- DESIGN.md records tokens, type and imagery rules; LAUNCH.md and CLAUDE.md
+  updated for what the imagery really is and the remaining asset gaps.
+- Browser journeys updated to the redesigned shop and product pages.</pre></details></div></li>
+<li class="v" id="v-c4a5b11"><span class="v-n">50</span><span class="v-time">17:24</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Live gift preview and print color on all four gifts <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/c4a5b11" target="_blank" rel="noopener">c4a5b11</a></p><p class="v-meta"><span class="v-size" title="22 files changed">+886 −219 · 22 files</span></p><details><summary>Full description</summary><pre>The product page now redraws the gift as the parent designs it: the name
+and message at their real print positions, on the blank mug and pillow
+photos, the flat poster, and a shirt in the chosen fabric color. Only the
+picture is an example, because the real one is drawn after the order
+starts, and the page says so. On a phone a small preview stays in view
+while typing.
+
+Parents can pick one of seven colors for the name and frame, and the
+background on posters and pillows, or match the picture as before. The
+choice is stored per design version (new nullable column
+merch_designs.print_color, added at startup) and applied when the print
+file is built. Changing only the color reuses the picture. On dark shirts
+the color is used only when it stands out against the fabric.
+
+Layout, color and text-fitting rules moved to lib/printPlan.ts so the
+preview and the print file share them. Print files are unchanged when no
+color is chosen.</pre></details></div></li>
+<li class="v v-merge" id="v-ced61cf"><span class="v-n">51</span><span class="v-time">21:47</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/3" target="_blank" rel="noopener">Pull request 3</a>: Storefront redesign and live gift preview (not deployed) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/ced61cf" target="_blank" rel="noopener">ced61cf</a></p><p class="v-note">Includes everything from PR 2.</p></div></li>
+<li class="v" id="v-9a722b0"><span class="v-n">52</span><span class="v-time">22:04</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Games page: replace &quot;Nothing to pay today&quot; with &quot;Love it before you pay&quot; <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/9a722b0" target="_blank" rel="noopener">9a722b0</a></p><p class="v-meta"><span class="v-size" title="1 file changed">+1 −1 · 1 file</span></p></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-09">
+  <header><h3><time datetime="2026-11-09">Mon, Nov 9</time></h3><p class="muted">5 changes by Matthew and James, 3 merges</p></header>
+  <div class="vday-body">
+    
+    <ul class="vbuilds"><li><a href="/gift-formula-portfolio-site/builds/private-gift-form/"><img src="/gift-formula-portfolio-site/assets/img/builds/private-gift-form.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>A gift form that keeps names away from AI</strong><em>Nov. 9 – 23, 2026 · Matthew and James</em>Buyers can add pets and family by name, and no listed name ever reaches Claude or the image model.</span></a></li><li><a href="/gift-formula-portfolio-site/builds/find-my-order/"><img src="/gift-formula-portfolio-site/assets/img/builds/find-my-order.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Find my order</strong><em>Nov. 9, 2026 · Matthew</em>One page that sends a fresh private link to every game and gift order on an email address.</span></a></li></ul>
+    <ol class="vlist"><li class="v v-merge" id="v-31c7f78"><span class="v-n">53</span><span class="v-time">14:03</span><span class="who">James</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge copy/love-it-before-you-pay (teammate PR) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/31c7f78" target="_blank" rel="noopener">31c7f78</a></p></div></li>
+<li class="v" id="v-053cc2f"><span class="v-n">54</span><span class="v-time">12:05</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Find my order: one page that finds game and gift orders <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/053cc2f" target="_blank" rel="noopener">053cc2f</a></p><p class="v-meta"><span class="v-size" title="17 files changed">+415 −103 · 17 files</span></p><details><summary>Full description</summary><pre>&quot;Find my order&quot; only jumped to the bottom of the Help page, where gift
+orders had a form and game orders were told to email support. It now has
+its own page: enter an email and a fresh private link to each game and
+gift order goes to that address.
+
+The answer is the same whether or not the address has orders, and every
+request counts against the existing rate limits (per connection, per
+email, overall). Game links go out as a new outbox job, order_links_email,
+which mints tokens only when sending and revokes them if the send fails.
+
+Also shows the link in the phone header, fixes the email box collapsing
+on phones, and offers a fresh link from an expired game proposal page.
+The old /faq#lost-link address still leads to the new page.</pre></details></div></li>
+<li class="v v-merge" id="v-d6cda68"><span class="v-n">55</span><span class="v-time">14:03</span><span class="who">James</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge feature/find-my-order (teammate PR) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/d6cda68" target="_blank" rel="noopener">d6cda68</a></p></div></li>
+<li class="v" id="v-31a1ef0"><span class="v-n">56</span><span class="v-time">12:32</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Gift form: pets, family, guided questions and picture ideas <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/31a1ef0" target="_blank" rel="noopener">31a1ef0</a></p><p class="v-meta"><span class="v-size" title="20 files changed">+1,179 −77 · 20 files</span></p><details><summary>Full description</summary><pre>The gift order form is now four steps beside the live preview: about
+them, the picture, details and review. Buyers can add pets and family
+members with a tap, answer guided questions (what they're into, where
+it happens, the mood, a family story), and get written picture ideas to
+use, add to or ignore. Only the name and picture description are
+required.
+
+Names the buyer lists stay on our server. Before any AI call they are
+swapped for labels such as PET_1, and the real names are put back in
+what the buyer reads. Claude writes the ideas when it's configured;
+otherwise templates do, and the page says which. AI ideas are capped per
+connection and per day.
+
+Stored in a new nullable column, merch_orders.details_json, added at
+startup. The policy page describes the new information and how names
+are handled.</pre></details></div></li>
+<li class="v" id="v-1a4ea07"><span class="v-n">57</span><span class="v-time">12:32</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">LAUNCH.md: gift ideas get their own row <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/1a4ea07" target="_blank" rel="noopener">1a4ea07</a></p><p class="v-meta"><span class="v-size" title="1 file changed">+2 −1 · 1 file</span></p></div></li>
+<li class="v v-merge" id="v-14774ae"><span class="v-n">58</span><span class="v-time">14:03</span><span class="who">James</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge feature/gift-form-overhaul (teammate PR) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/14774ae" target="_blank" rel="noopener">14774ae</a></p></div></li>
+<li class="v" id="v-3d22a9e"><span class="v-n">59</span><span class="v-time">17:03</span><span class="who">James</span><div class="v-main"><p class="v-subject">Game delivery scripts, gift tax hardening, Printful spending limits, lead tracking <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/3d22a9e" target="_blank" rel="noopener">3d22a9e</a></p><p class="v-meta"><span class="v-size" title="53 files changed">+3,548 −40 · 53 files</span></p><details><summary>Full description</summary><pre>- Game delivery: deterministic check/deliver scripts (validate, Cloudflare static Worker per order,
+  byte-for-byte hosted check, versioned releases, existing delivery email), build brief export.
+- Gift sales tax: Stripe Tax readiness check before any calculation (no silent $0), explicit tax
+  codes on every Stripe line (games txcd_10201000, never tangible goods), refund tax reversals,
+  read-only `npm run merch:tax-check`; masked Stripe key IDs in logs.
+- Printful spending limits: MERCH_PRINTFUL_DAILY_CAP_USD (120, rolling 24 h) and
+  MERCH_PRINTFUL_WEEKLY_CAP_USD (500, rolling 7 days) on the full supplier cost, checked and reserved
+  atomically; paid orders over a limit wait (&quot;waiting to enter production&quot;), team alert once,
+  dashboard line, automatic retry, delay email if the estimate is at risk; oversize orders need review.
+- Lead tracking: admin-only /admin/leads, consent evidence, dedupe by email, unsubscribe
+  suppression, opted-in CSV export, 12-month retention for abandoned requests, privacy wording.
+
+Fulfillment stays off (MERCH_FULFILLMENT unchanged).</pre></details></div></li>
+<li class="v" id="v-ecb0f7d"><span class="v-n">60</span><span class="v-time">17:21</span><span class="who">James</span><div class="v-main"><p class="v-subject">Publish the approved gift policy (opens live gift checkout once Stripe Tax is on) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/ecb0f7d" target="_blank" rel="noopener">ecb0f7d</a></p><p class="v-meta"><span class="v-size" title="4 files changed">+27 −11 · 4 files</span></p><details><summary>Full description</summary><pre>Cancellation is best-effort before production; damaged, misprinted, wrong and lost items get a
+replacement or refund when reported within 30 days (matching Printful's claim window); not covered:
+change of mind, chosen size, wrong address entered, approved details.</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-10">
+  <header><h3><time datetime="2026-11-10">Tue, Nov 10</time></h3><p class="muted">4 changes by Matthew, 2 merges</p></header>
+  <div class="vday-body">
+    
+    
+    <ol class="vlist"><li class="v" id="v-35db59e"><span class="v-n">61</span><span class="v-time">14:24</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Games page: remove screenshot captions, restore the original plan wording <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/35db59e" target="_blank" rel="noopener">35db59e</a></p><p class="v-meta"><span class="v-size" title="4 files changed">+7 −32 · 4 files</span></p><details><summary>Full description</summary><pre>The three captions under the example game's screenshots are removed (one
+wasn't accurate). The Core, Plus and Premium descriptions are back to the
+original wording, and the &quot;The game&quot; and &quot;What's personal&quot; comparison rows
+added in the redesign are removed.</pre></details></div></li>
+<li class="v v-merge" id="v-00f78c6"><span class="v-n">62</span><span class="v-time">14:41</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/7" target="_blank" rel="noopener">Pull request 7</a>: Games page: remove screenshot captions, restore original plan wording (not deployed) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/00f78c6" target="_blank" rel="noopener">00f78c6</a></p></div></li>
+<li class="v" id="v-caaafd4"><span class="v-n">63</span><span class="v-time">13:02</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Skip link shows for keyboard focus only <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/caaafd4" target="_blank" rel="noopener">caaafd4</a></p><p class="v-meta"><span class="v-size" title="1 file changed">+1 −1 · 1 file</span></p><details><summary>Full description</summary><pre>After a click on the logo, the page moved focus to the &quot;Skip to content&quot;
+link and it popped up. It now appears only when reached by keyboard.</pre></details></div></li>
+<li class="v" id="v-5ad01f6"><span class="v-n">64</span><span class="v-time">13:02</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Order forms: three tabs that open in any order, shorter questions <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/5ad01f6" target="_blank" rel="noopener">5ad01f6</a></p><p class="v-meta"><span class="v-size" title="11 files changed">+229 −302 · 11 files</span></p><details><summary>Full description</summary><pre>Gift form and game form each have three tabs now, and every tab can be
+opened at any time. Before, only earlier steps could be clicked. Answers
+are checked when the order is sent, and the first tab with a gap opens.
+
+Gift form: Picture and Details are one tab. Removed the setting and mood
+questions and the &quot;what they look like&quot; boxes; the family story is behind
+an optional link. Game form: six one-question screens became three tabs.
+No server changes; the removed answers were already optional.</pre></details></div></li>
+<li class="v" id="v-2195459"><span class="v-n">65</span><span class="v-time">13:25</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Gift form sits beside the live preview from tablet width <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/2195459" target="_blank" rel="noopener">2195459</a></p><p class="v-meta"><span class="v-size" title="2 files changed">+9 −9 · 2 files</span></p><details><summary>Full description</summary><pre>The preview and form were side by side only at 1024px and wider; in
+narrower windows the form dropped below the image. They are now two
+columns from 768px, with the preview pinned while the form scrolls.
+Phones keep the small pinned preview above the form.</pre></details></div></li>
+<li class="v v-merge" id="v-ebb6ff4"><span class="v-n">66</span><span class="v-time">14:41</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/8" target="_blank" rel="noopener">Pull request 8</a>: Simpler order forms: tabs open in any order, shorter gift form (not deployed) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/ebb6ff4" target="_blank" rel="noopener">ebb6ff4</a></p></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-11">
+  <header><h3><time datetime="2026-11-11">Wed, Nov 11</time></h3><p class="muted">1 change by James</p></header>
+  <div class="vday-body">
+    
+    
+    <ol class="vlist"><li class="v" id="v-2bd13e6"><span class="v-n">67</span><span class="v-time">22:32</span><span class="who">James</span><div class="v-main"><p class="v-subject">Admin stats page; simpler two-tab gift order form <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/2bd13e6" target="_blank" rel="noopener">2bd13e6</a></p><p class="v-meta"><span class="v-size" title="11 files changed">+1,010 −141 · 11 files</span></p><details><summary>Full description</summary><pre>- /admin/stats (first admin tab): live revenue hero, KPIs, needs-attention
+  list, game pipeline, stacked revenue chart with Daily/Weekly/Monthly/Yearly
+  picker, hover and table view, funnels, package/product mix, Printful limit
+  meters, audience, quick links. Live payments only; admin login required.
+- Gift form: two tabs (About them, Review); interests are one text box;
+  &quot;Need ideas? Click here for suggestions&quot; sits under the picture box;
+  pets/people ask &quot;Do you want ... in the picture?&quot;. Old drafts still load.</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-12">
+  <header><h3><time datetime="2026-11-12">Thu, Nov 12</time></h3><p class="muted">5 changes by Matthew, 3 merges</p></header>
+  <div class="vday-body">
+    
+    <ul class="vbuilds"><li><a href="/gift-formula-portfolio-site/builds/honest-promises/"><img src="/gift-formula-portfolio-site/assets/img/builds/honest-promises.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Promises that match the product</strong><em>Nov. 12, 2026 · Matthew</em>Every line about editions, timing, devices and shipping now comes from one file that a test checks against the real terms.</span></a></li><li><a href="/gift-formula-portfolio-site/builds/theo-release/"><img src="/gift-formula-portfolio-site/assets/img/builds/theo-release.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Example games and the Theo release</strong><em>Nov. 12 – 27, 2026 · Matthew</em>Three playable example games for made-up children, the newest with three play styles, a printable reveal card and a funnel the team reads in dollars.</span></a></li></ul>
+    <ol class="vlist"><li class="v" id="v-b1106fd"><span class="v-n">68</span><span class="v-time">19:33</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Birthday Plus example game: Isla and the Great Reef Rescue, shown on /games <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/b1106fd" target="_blank" rel="noopener">b1106fd</a></p><p class="v-meta"><span class="v-size" title="12 files changed">+2,099 −1 · 12 files</span></p><details><summary>Full description</summary><pre>- An original browser game for a made-up child, Isla, in one self-contained file on this site
+  (public/demos/plus-reef/index.html; no libraries or downloads). She pilots a sub in her favorite
+  color, with her dog Biscuit, to free sea creatures from old fishing nets across three areas
+  (Sunny Shallows, Kelp Forest with currents, dark Midnight Trench), spends pearls on upgrades at a
+  dock between areas, and frees lantern fish that light the trench before leading a whale calf home
+  to her parents' birthday message. Keyboard (arrows/WASD), mouse or touch; pause, sound toggle,
+  no game over (out of air returns you to the last bubble column).
+- /games shows it under the Core example (components/ExampleGame.tsx renders every DEMO_GAMES entry
+  after the first): real gameplay loop, three stills, what Plus adds, and a play link.
+- scripts/capture-sample-game.mjs plays the game to the finale in headless Chrome with real key,
+  touch and mouse input (capture-mode autopilot for the long swims), fails on any page error, and
+  saved the stills and 14 s loop used here.
+- Browser test: the Plus section's media load and the game starts from the keyboard.</pre></details></div></li>
+<li class="v v-merge" id="v-354580a"><span class="v-n">69</span><span class="v-time">19:52</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge feature/plus-sample-game: Birthday Plus example game (Isla) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/354580a" target="_blank" rel="noopener">354580a</a></p></div></li>
+<li class="v" id="v-38f6fcd"><span class="v-n">70</span><span class="v-time">19:10</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Youth hoodie and 252-piece puzzle, coming soon until Printful's print details are read <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/38f6fcd" target="_blank" rel="noopener">38f6fcd</a></p><p class="v-meta"><span class="v-size" title="25 files changed">+608 −35 · 25 files</span></p><details><summary>Full description</summary><pre>- Two new Printful products built like the existing four: the hoodie (product 689, Gildan 18500B,
+  XS-XL x 8 colors, $39.99 proposed) prints with the tee's tee-front rules on its own front area;
+  the puzzle (534, 252 pieces, $29.99 proposed) uses the poster's layout at its own size. Variant ids,
+  sizes, colors, stock and the hoodie size guide come from Printful's public catalog (2026-11-12).
+- The print-file sizes and mockup styles need a Printful key, so both list awaitingPrintfulCheck:
+  their pages show the live preview with &quot;Coming soon&quot;, the server refuses to start a design
+  (no paid picture, no mockups), and a test stops either going on sale. npm run
+  printful:product-facts reads the missing facts with a key; LAUNCH.md blocker 9 has the steps.
+- Live preview draws a hoodie and a puzzle (with its cut lines); shop images built the same way as
+  the poster and tee (build-shop-images.ts hoodie puzzle). The tee's print layout is unchanged.
+- Gifts grid shows six products in threes with a Coming soon tag; the home page keeps the four that
+  can be designed; header link spacing tightened from 1024 to 1279 px so eight links fit.
+- Tests: tests/hoodiePuzzle.test.ts (7) and a coming-soon browser journey; layout check covers the
+  two new pages.</pre></details></div></li>
+<li class="v v-merge" id="v-5bed1a9"><span class="v-n">71</span><span class="v-time">19:52</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge feature/hoodie-and-puzzle: youth hoodie and puzzle, coming soon <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/5bed1a9" target="_blank" rel="noopener">5bed1a9</a></p></div></li>
+<li class="v" id="v-84bb3fa"><span class="v-n">72</span><span class="v-time">19:52</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Storefront clarity: editions, timing, devices, folded gift form, honest preview labels <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/84bb3fa" target="_blank" rel="noopener">84bb3fa</a></p><p class="v-meta"><span class="v-size" title="29 files changed">+898 −267 · 29 files</span></p><details><summary>Full description</summary><pre>Work from the &quot;Birthday Quest website improvements&quot; session (worktree bq-clarity,
+branch improve/storefront-clarity), committed here as one change.
+
+- lib/offer.ts: one source for edition differences, shared terms, delivery start,
+  devices, link lifetimes and gift shipping, with a drift test (tests/offer.test.ts)
+- Editions comparison shows only what differs; shared terms listed once
+- Games price line explains when the 7-day window starts; demo needs a keyboard
+- Gift pages state US-only shipping, shipping added at checkout, estimated dates
+- Gift form: name, picture and required variants first; pets/people, story,
+  message and print color in folded sections (components/gifts/OptionalSection.tsx)
+- Preview labels: layout preview with example picture / your design vN / approved
+- Homepage hero more compact; game is the primary path
+- Order links last 60 days, separate from the finished game's link
+- Regression test for edits after approval (tests/approvalVersion.test.ts)</pre></details></div></li>
+<li class="v v-merge" id="v-0a7f876"><span class="v-n">73</span><span class="v-time">19:55</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge storefront clarity work <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/0a7f876" target="_blank" rel="noopener">0a7f876</a></p><p class="v-note">Conflicts resolved with the hoodie and puzzle branch:
+- LivePreview: neutral view labels for the new products too (&quot;Whole hoodie&quot;, &quot;Whole puzzle&quot;)
+- ProductPersonalizer: coming-soon products show the coming-soon note instead of the
+  shipping and payment list; other products show the list
+- Browser tests: kept both sides' new tests; layout sweep covers all 13 pages at all 7 widths
+- Hoodie and puzzle summaries use the new &quot;original picture of what they love&quot; wording</p></div></li>
+<li class="v" id="v-2c57112"><span class="v-n">74</span><span class="v-time">19:55</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Promise fixes from the strategy review; device wording for two example games <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/2c57112" target="_blank" rel="noopener">2c57112</a></p><p class="v-meta"><span class="v-size" title="5 files changed">+5 −5 · 5 files</span></p><details><summary>Full description</summary><pre>- Home: &quot;you see it before you pay&quot; now says gifts show a design and games a
+  written concept before payment
+- Game request: helper under &quot;Games they already enjoy&quot; says games are original,
+  without characters or names from other games
+- Devices: the Core demo needs a keyboard; the FAQ adds that the Plus example
+  also plays by touch on a tablet or phone
+- LAUNCH.md: Brendan is a made-up child (confirmed 2026-11-12); moving the demo
+  off the personal workers.dev address is still open</pre></details></div></li>
+<li class="v" id="v-d16d483"><span class="v-n">75</span><span class="v-time">20:10</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Shop test and launch checklist cover the coming-soon products and the Plus example <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/d16d483" target="_blank" rel="noopener">d16d483</a></p><p class="v-meta"><span class="v-size" title="2 files changed">+9 −5 · 2 files</span></p><details><summary>Full description</summary><pre>- Browser test: the gifts page has four products on sale (&quot;Make it theirs&quot;) and two
+  coming soon (&quot;Try the preview&quot;); it still expected exactly four tiles
+- LAUNCH.md storefront checklist: the Core demo needs a keyboard while the Plus example
+  also plays by touch; the Plus example is served by the site itself</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-13">
+  <header><h3><time datetime="2026-11-13">Fri, Nov 13</time></h3><p class="muted">3 changes by James and Matthew, 2 merges</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-11-13-a788caa.webp" alt="The store's home page on Nov. 13, 2026: Birthday gifts made for exactly one kid." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">Clearer storefront</p><p class="strip-note">Editions, timing and devices beside prices; a Plus example game. <span class="muted">Captured from version a788caa.</span></p></div></div>
+    
+    <ol class="vlist"><li class="v" id="v-41d6763"><span class="v-n">76</span><span class="v-time">10:55</span><span class="who">James</span><div class="v-main"><p class="v-subject">Faster gift designs: early artwork, prompt wake-ups, adaptive mockup polling <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/41d6763" target="_blank" rel="noopener">41d6763</a></p><p class="v-meta"><span class="v-size" title="11 files changed">+229 −13 · 11 files</span></p><details><summary>Full description</summary><pre>- Show the drawn picture as soon as it exists (&quot;Your artwork - product
+  preview loading&quot;); approval still requires status ready, print file and
+  mockups (approveMugDesign now also checks mockups_json).
+- Wake the merch worker when design work is queued and exactly when the next
+  stage is due, instead of waiting for the 5 s tick. Jobs stay durable and
+  atomically claimed; no extra paid calls.
+- Printful mockup checks: 3 s, then 2 s, backing off to 5 s and 10 s, with a
+  shared ~1 check/s budget; a 429 waits Retry-After without using a retry.
+- Design page polls every 2.5 s for the first 3 minutes.
+- Print PNG compression 9 -&gt; 6 (lossless, identical pixels, ~35% faster).</pre></details></div></li>
+<li class="v" id="v-e7613aa"><span class="v-n">77</span><span class="v-time">11:13</span><span class="who">James</span><div class="v-main"><p class="v-subject">Gift approval: remove the spelling-confirmation checkbox <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/e7613aa" target="_blank" rel="noopener">e7613aa</a></p><p class="v-meta"><span class="v-size" title="13 files changed">+29 −45 · 13 files</span></p><details><summary>Full description</summary><pre>The &quot;I have checked that &lt;name&gt; and the message are spelled exactly right&quot;
+box is gone from the design page, and approveMugDesign no longer requires
+confirmSpelling. Approval still needs a ready version with print file and
+mockups, and still locks that exact design.</pre></details></div></li>
+<li class="v v-merge" id="v-bf15eb4"><span class="v-n">78</span><span class="v-time">11:05</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge main (41d6763: faster gift designs) into the consolidated branch <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/bf15eb4" target="_blank" rel="noopener">bf15eb4</a></p></div></li>
+<li class="v v-merge" id="v-c718783"><span class="v-n">79</span><span class="v-time">11:33</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge remote-tracking branch 'origin/main' into integrate/nov-12-site-round <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/c718783" target="_blank" rel="noopener">c718783</a></p></div></li>
+<li class="v" id="v-a788caa"><span class="v-n">80</span><span class="v-time">12:28</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Home: Shop gifts is a primary button; hoodie redrawn; Open Ocean dives in Isla's game <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/a788caa" target="_blank" rel="noopener">a788caa</a></p><p class="v-meta"><span class="v-size" title="13 files changed">+249 −38 · 13 files</span></p><details><summary>Full description</summary><pre>- Home: See the games and Shop gifts are both primary (red) buttons.
+- Hoodie preview and shop pictures redrawn: hood with lining, ribbed cuffs and hem, pouch pocket.
+  The near-white Sport Grey shop example is replaced by Light Pink.
+- Isla's game: after the story, the Open Ocean builds a new place for every dive (seeded, no AI or
+  server calls), gets harder for twelve dives, eases off after a rough dive, and saves progress in
+  the browser. Spare pearls plant corals at the dock. scripts/check-open-ocean.mjs playtests it.
+- Tests: approveMugDesign calls match main's three-argument signature (e7613aa).</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-16">
+  <header><h3><time datetime="2026-11-16">Mon, Nov 16</time></h3><p class="muted">1 change by James</p></header>
+  <div class="vday-body">
+    
+    <ul class="vbuilds"><li><a href="/gift-formula-portfolio-site/builds/ad-tracking/"><img src="/gift-formula-portfolio-site/assets/img/builds/ad-tracking.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Ad tracking without leaking private links</strong><em>Nov. 16 – 24, 2026 · James</em>Google Ads can count requests and purchases, and no private link or child detail reaches Google.</span></a></li></ul>
+    <ol class="vlist"><li class="v" id="v-1ff1b86"><span class="v-n">81</span><span class="v-time">19:33</span><span class="who">James</span><div class="v-main"><p class="v-subject">Ad tracking: Google Tag Manager on the live store; privacy policy update <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/1ff1b86" target="_blank" rel="noopener">1ff1b86</a></p><p class="v-meta"><span class="v-size" title="7 files changed">+107 −3 · 7 files</span></p><details><summary>Full description</summary><pre>- GTM container GTM-TG6PRLTG (Google's standard head snippet + noscript frame) in the root layout,
+  loaded only on a production build with live payments set up.
+- middleware.ts keeps it off the team dashboard and the private token pages (/proposal,
+  /gift/design, /mug/design); payment result pages keep it so purchases can be measured.
+- Privacy policy: &quot;Advertising and measurement&quot; paragraph (Google Tag Manager, Google Ads/Analytics,
+  cookies, opt-out links); updated date November 16, 2026.</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-23">
+  <header><h3><time datetime="2026-11-23">Mon, Nov 23</time></h3><p class="muted">5 changes by James, 2 merges</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-11-23-ba62d7e.webp" alt="The store's home page on Nov. 23, 2026: Personalized games and gifts, made from what they love." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">The Gift Formula</p><p class="strip-note">Rebrand from Birthday Quest; one-screen forms. <span class="muted">Captured from version ba62d7e.</span></p></div></div>
+    
+    <ol class="vlist"><li class="v" id="v-4dc6b00"><span class="v-n">82</span><span class="v-time">15:02</span><span class="who">James</span><div class="v-main"><p class="v-subject">Ad tracking: count submitted requests on a token-free confirmation page <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/4dc6b00" target="_blank" rel="noopener">4dc6b00</a></p><p class="v-meta"><span class="v-size" title="10 files changed">+215 −13 · 10 files</span></p><details><summary>Full description</summary><pre>- Every request form (game, mug, poster, pillow, tee) passes through
+  /proposal/received?product=... before the private page; the private link is
+  handed over in sessionStorage (read once), never in the URL.
+- With tracking on, the page pushes a single dataLayer event
+  { event: &quot;proposal_submitted&quot;, product } and then forwards.
+- GTM now loads only with ADS_TRACKING=on in a production build, no longer
+  tied to live payments, so campaigns can be measured while payments are in sandbox.
+- Docs: DEPLOY.md &quot;Ad campaign tracking&quot; (Render setting + GTM trigger).</pre></details></div></li>
+<li class="v" id="v-e373f86"><span class="v-n">83</span><span class="v-time">15:14</span><span class="who">James</span><div class="v-main"><p class="v-subject">Docs: hosted payments are live; deploys need ADS_TRACKING=on <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/e373f86" target="_blank" rel="noopener">e373f86</a></p><p class="v-meta"><span class="v-size" title="2 files changed">+11 −10 · 2 files</span></p></div></li>
+<li class="v v-merge" id="v-5f23cde"><span class="v-n">84</span><span class="v-time">14:12</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge main (1ff1b86: ad tracking) into the consolidated branch <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/5f23cde" target="_blank" rel="noopener">5f23cde</a></p><p class="v-note">CLAUDE.md conflict: both new sections kept (Storefront clarity, then Ad tracking).
+The privacy policy, layout and middleware changes merged without conflicts; this
+branch adds no new private pages for the middleware to cover.</p></div></li>
+<li class="v v-merge" id="v-ec1760c"><span class="v-n">85</span><span class="v-time">15:15</span><span class="who">James</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge remote-tracking branch 'origin/integrate/nov-12-site-round' into rebrand/gift-formula <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/ec1760c" target="_blank" rel="noopener">ec1760c</a></p><p class="v-note"># Conflicts:
+#	components/gifts/ProductPersonalizer.tsx</p></div></li>
+<li class="v" id="v-bf3f7a7"><span class="v-n">86</span><span class="v-time">15:21</span><span class="who">James</span><div class="v-main"><p class="v-subject">Tracking names for the hoodie and puzzle <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/bf3f7a7" target="_blank" rel="noopener">bf3f7a7</a></p><p class="v-meta"><span class="v-size" title="1 file changed">+3 −1 · 1 file</span></p></div></li>
+<li class="v" id="v-0d00fba"><span class="v-n">87</span><span class="v-time">16:12</span><span class="who">James</span><div class="v-main"><p class="v-subject">Rebrand to The Gift Formula; simpler game and gift forms; accurate free offer <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/0d00fba" target="_blank" rel="noopener">0d00fba</a></p><p class="v-meta"><span class="v-size" title="113 files changed">+1,368 −1,052 · 113 files</span></p><details><summary>Full description</summary><pre>Brand
+- Customer-facing name The Gift Formula everywhere (header, footer, titles, metadata,
+  sharing image, icon, emails, sender display name, policies, FAQ, dashboard labels,
+  docs). New wordmark with a sparkle dot. &quot;Formerly Birthday Quest&quot; shown in the footer,
+  policies and confirmation email; support address, Render domain, repo, DB file, order
+  prefixes and env vars unchanged.
+- Packages renamed Core / Plus / Premium (tiers v3, prices unchanged; unpaid v2
+  approvals must re-approve). Gift products renamed &quot;Personalized ...&quot;.
+- Marketing consent wording v2 (brand name changed).
+
+Year-round, any occasion
+- Homepage: &quot;Personalized games and gifts, made from what they love.&quot; with
+  &quot;Get my free game concept&quot; / &quot;Create my free gift preview&quot; and a small holiday
+  section (no arrival promise).
+- Optional occasion on game requests (orders.occasion, default not specified).
+  Proposal prompt proposal-v9: occasion-neutral unless an occasion is given.
+  Gift picture prompts gift-prompt-v5 / gift-ideas-v2: no birthday imagery unless asked;
+  child label GIFT_KID (BIRTHDAY_KID still resolves).
+- &quot;Gift message&quot; and &quot;Age&quot; labels; neutral sample messages and shop images.
+
+Game request (one screen)
+- First name, age, game idea, device (Computer/Tablet/Phone, required, with supported
+  devices stated), email, adult box. Occasion, gift message, games, pets/people and
+  experience behind &quot;Add optional details&quot;. Starts on Core with its price shown;
+  &quot;Change edition&quot;, ?edition= and &quot;Choose Plus&quot; keep an explicit choice. Form now comes
+  before the editions comparison.
+- Buyer name and needed-by date (or &quot;No particular date&quot;) on the proposal page before
+  approval; approval refused until saved; the date is checked against the delivery
+  window and flagged before payment.
+
+Gift form (one screen, no review tab)
+- Variant, name to print, picture, email, adult box, then &quot;Create my free gift
+  preview&quot; with the free/approval/price note beside it; extras stay folded.
+
+Adult buyers
+- Required box: 18 or older and allowed to share the recipient's first name, age and
+  interests (version stored on game and gift orders). Policies get a &quot;Who can order&quot;
+  section and recipient-neutral privacy wording.
+
+Tests: tests/rebrand.test.ts; updated expectations and browser journeys.</pre></details></div></li>
+<li class="v" id="v-ba62d7e"><span class="v-n">88</span><span class="v-time">20:13</span><span class="who">James</span><div class="v-main"><p class="v-subject">Conversion round: example concept, fewer repeated caveats, form higher on phones <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/ba62d7e" target="_blank" rel="noopener">ba62d7e</a></p><p class="v-meta"><span class="v-size" title="17 files changed">+285 −32 · 17 files</span></p><details><summary>Full description</summary><pre>- /games shows a folded, clearly labelled fictional example of the free concept in the real proposal
+  layout (Core price and terms), right above the request form; the Plus example moves below the form.
+- &quot;Free concept. No payment required.&quot; under the home game buttons at every width and in the games hero.
+- Repeated caveats said once each; free / paid / delivery terms kept beside prices and in the form.
+- Truthful process wording: concepts written with AI; games built with AI-assisted tools and tested.
+- form_start dataLayer event (product type only); /admin/stats counts failed concept and design generations.</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-24">
+  <header><h3><time datetime="2026-11-24">Tue, Nov 24</time></h3><p class="muted">1 change by James</p></header>
+  <div class="vday-body">
+    
+    
+    <ol class="vlist"><li class="v" id="v-f2555fc"><span class="v-n">89</span><span class="v-time">18:22</span><span class="who">James</span><div class="v-main"><p class="v-subject">Google Ads purchase conversion on the payment result pages <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/f2555fc" target="_blank" rel="noopener">f2555fc</a></p><p class="v-meta"><span class="v-size" title="7 files changed">+163 −3 · 7 files</span></p><details><summary>Full description</summary><pre>- After payment_status reports &quot;paid&quot; (verified webhook), push one dataLayer event
+  { event: &quot;purchase&quot;, product, value, currency, transaction_id } per checkout.
+- Games: amount paid; gifts: item subtotal before shipping and tax; transaction_id is the paying
+  Stripe Checkout session. Stripe test-mode payments never send it. No buyer or child details.
+- payment_status responses include the purchase data; tests in tests/purchaseEvent.test.ts; DEPLOY.md.</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-25">
+  <header><h3><time datetime="2026-11-25">Wed, Nov 25</time></h3><p class="muted">2 changes by Matthew</p></header>
+  <div class="vday-body">
+    
+    
+    <ol class="vlist"><li class="v" id="v-c2e1f85"><span class="v-n">90</span><span class="v-time">17:10</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Nov 25 round: truer product images, less text, games that never run out, two more example games <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/c2e1f85" target="_blank" rel="noopener">c2e1f85</a></p><p class="v-meta"><span class="v-size" title="53 files changed">+4,676 −320 · 53 files</span></p><details><summary>Full description</summary><pre>- Tee and hoodie drawn as flat-lay garments (lib/art/garments.ts), shared by the shop images and the live preview
+- Poster framed on a wall and puzzle finished on a table (lib/art/scenes.ts): shop images, live preview views,
+  and close-up + room scene on the private design page once the real print exists
+- Copy cut on home, /games, /gifts, product pages, the example concept and the form notes
+- Every edition keeps going after its story: tiers v4 term, scope, proposal-v10 rule, offer line, FAQ,
+  policies and the build brief
+- Core example &quot;Theo and the Midnight Express&quot; and Premium example &quot;Nadia and the Painted Sky&quot; (made-up
+  children), each with a capture script and real captures; /games shows the extra examples in one gallery</pre></details></div></li>
+<li class="v" id="v-78ef94a"><span class="v-n">91</span><span class="v-time">22:16</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Fit the round to the live site: real-photo close-ups, prompt box, shorter menu <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/78ef94a" target="_blank" rel="noopener">78ef94a</a></p><p class="v-meta"><span class="v-size" title="28 files changed">+790 −430 · 28 files</span></p><details><summary>Full description</summary><pre>Checked against the live site (same code as main) and a live test design (MG-2026-355995A9).
+
+- After a design renders: &quot;A closer look&quot; zooms into the print partner's real room photo and lays the
+  print over it sharp, plus a close-up of the print (replaces the drawn wall on the design page)
+- Poster product page: &quot;On the wall&quot; is the real room photo of a design made on the live site; the live
+  layout view lays the buyer's name over the poster in that photo
+- Home opens with a prompt box (&quot;Tell us about them&quot;): reads a first name and age when clear, keeps the
+  name out of the suggestions request, and carries the details into the order form; also on Custom Gifts
+- Header cut to Video Games, Custom Gifts, Help and Find my order; two tabs on phones, no sideways scroll
+- Games page jump links; home loses its bottom quiz and holiday box</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-11-27">
+  <header><h3><time datetime="2026-11-27">Fri, Nov 27</time></h3><p class="muted">5 changes by Matthew and James, 2 merges</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-11-27-0418dd9.webp" alt="The store's home page on Nov. 27, 2026: Personalized games and gifts, made from what they love." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">Prompt box</p><p class="strip-note">&quot;Tell us about them&quot; leads the home page; a shorter menu. <span class="muted">Captured from version 0418dd9.</span></p></div><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-11-27-92a8528.webp" alt="The store's home page on Nov. 27, 2026: Give them a birthday game only you could dream up." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">Theo leads, launch prices</p><p class="strip-note">Theo's playable game on the home page; games from $4.99. <span class="muted">Captured from version 92a8528.</span></p></div></div>
+    <ul class="vbuilds"><li><a href="/gift-formula-portfolio-site/builds/launch-prices/"><img src="/gift-formula-portfolio-site/assets/img/builds/launch-prices.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Launch prices from a Printful cost audit</strong><em>Nov. 27, 2026 · James</em>Gift prices reset from Printful's real costs so every item keeps at least $4 and 20%, guarded by a test.</span></a></li></ul>
+    <ol class="vlist"><li class="v v-merge" id="v-0418dd9"><span class="v-n">92</span><span class="v-time">16:10</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/12" target="_blank" rel="noopener">Pull request 12</a>: Prompt box and shorter menu, real-photo gift pictures, games that never run out, two more example games (not deployed) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/0418dd9" target="_blank" rel="noopener">0418dd9</a></p><p class="v-note">Prompt box and shorter menu, real-photo gift pictures, games that never run out, two more example games (not deployed)</p></div></li>
+<li class="v" id="v-25b42c7"><span class="v-n">93</span><span class="v-time">17:31</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Theo flagship release: Theo's game on the home page, play styles, reveal card, funnel and economics <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/25b42c7" target="_blank" rel="noopener">25b42c7</a></p><p class="v-meta"><span class="v-size" title="58 files changed">+2,651 −179 · 58 files</span></p><details><summary>Full description</summary><pre>- Home leads with Theo's game (headline, real gameplay still, &quot;Games from $19.99&quot;, Play Theo's game,
+  Get my free game concept); the gift recommender moves below. New /games/theo demo page with a way
+  back to the request form and anonymous demo counts by entry point (demo_events).
+- Theo's game: Relaxed / Classic / Challenge play styles, switchable mid-story; old saves load in
+  Classic. scripts/playtest-play-styles.mjs drives all three to the ending by keyboard and touch.
+- Games page: compact edition comparison beside the first demo; choosing one fills the form.
+- Optional &quot;How do they like to play?&quot; on the request form, carried to the concept prompt
+  (proposal-v11, pacing only) and the build brief (orders.play_preference).
+- One gift availability state across home, catalog, product pages and FAQ.
+- Delivery date at the approve/pay step (no date for Premium until scope is confirmed).
+- Printable reveal card for paid orders (/reveal-card), with a fictional Theo example.
+- /admin/stats: concept-to-delivery funnel and contribution per edition, production vs tests,
+  per-order costs (order_costs) and an assumed hourly rate.
+
+Base: origin/main 0418dd9 (deployed commit not verified). Tests: 371 unit, 39 browser journeys.</pre></details></div></li>
+<li class="v" id="v-55a6a04"><span class="v-n">94</span><span class="v-time">20:53</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Home page alternates between a games and a gifts version; restore the home caveats; &quot;Let us help you choose&quot; <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/55a6a04" target="_blank" rel="noopener">55a6a04</a></p><p class="v-meta"><span class="v-size" title="9 files changed">+315 −104 · 9 files</span></p><details><summary>Full description</summary><pre>- Each visit flips the top of the home page (cookie bq_home_last in middleware.ts, lib/homeVariant.ts; first visit
+  games, ?home=games|gifts forces one, prefetches don't count). Games version: Theo hero + prompt box. Gifts
+  version: a product gallery with the prompt box, then a Theo band (demo source home_band). A home_variant
+  dataLayer push says which one a visit saw.
+- Back on the home page (cut in PR 12): Premium's later build week, shipping cost and an estimated date before
+  paying, &quot;estimates, not guarantees&quot;, &quot;nothing is made before that&quot;, the full holiday box, &quot;Prices are before
+  shipping&quot;, and the fuller door wording.
+- /gifts: &quot;Help me choose&quot; is now &quot;Let us help you choose&quot;.
+
+Tests: 372 unit, 40 browser journeys (new: the alternation journey).</pre></details></div></li>
+<li class="v" id="v-4674820"><span class="v-n">95</span><span class="v-time">20:41</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Open the hoodie and puzzle for sale with Printful's real print details <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/4674820" target="_blank" rel="noopener">4674820</a></p><p class="v-meta"><span class="v-size" title="9 files changed">+138 −101 · 9 files</span></p><details><summary>Full description</summary><pre>Read with the Printful key (npm run printful:product-facts, 2026-11-27):
+- Hoodie (689): front print file 1725x1380 at 150 DPI (11.5&quot;x9.2&quot;), mockup
+  styles 8424 / 8409 / 8416. The tee-front layout gives a 5.2&quot; badge above
+  the name; the live preview draws the print at its real width.
+- Puzzle (534): print file 4200x3300 at 300 DPI, used upright (3300x4200,
+  11&quot;x14&quot;); 0.19&quot; (57 px) is cut off every side to the finished
+  10.62&quot;x13.62&quot;. New bleedPx keeps the poster layout 1/2&quot; inside the cut
+  edge and crops the cut strip from previews and specs. Mockup styles
+  12006 / 12015 / 12020 (the 11&quot;x14&quot; set).
+
+awaitingPrintfulCheck is empty on both, and the team approved $39.99 and
+$29.99 (saleApproved: true, price version unchanged). LAUNCH.md: blocker 9
+done, new integration row. Tests updated: unit files all pass one by one,
+browser journeys 36/36.</pre></details></div></li>
+<li class="v v-merge" id="v-d300998"><span class="v-n">96</span><span class="v-time">20:54</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge feature/open-hoodie-puzzle-sales: hoodie and puzzle on sale with Printful's real print details <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/d300998" target="_blank" rel="noopener">d300998</a></p><p class="v-note">Conflict in tests/e2e/journeys.e2e.mjs: all six gifts on sale, with the tile and form button labels following the
+gift availability state (&quot;Make it theirs&quot; / &quot;Create my free gift preview&quot; when ordering is open, &quot;Preview a
+custom gift&quot; while only previews are).</p></div></li>
+<li class="v" id="v-85563bd"><span class="v-n">97</span><span class="v-time">21:31</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">&quot;Make another from this&quot;: start a gift or game from any earlier order <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/85563bd" target="_blank" rel="noopener">85563bd</a></p><p class="v-meta"><span class="v-size" title="23 files changed">+657 −13 · 23 files</span></p><details><summary>Full description</summary><pre>- Gift design pages (ready/approved) and game concept pages get a &quot;Make another from this&quot; panel. Op carry_over
+  (/api/mug, /api/proposal, behind the private link) returns the safe details (first name, age, picture idea, game
+  idea, pets and people, message; never the buyer's name or email) and a short-lived ticket (carry_tickets: hash
+  only, 24 h, up to 5 new requests). The page links to every gift on sale and to the game form, which fill
+  themselves in, show where they came from, and send the ticket. New orders record carried_from.
+- Gift to gift: the same kind of picture (scene or badge) and big enough reuses the finished picture (a copy owned by
+  the new order, no new image); too small draws it again from the same prompt; a different kind starts fresh from
+  the same idea. Every new gift still gets its own preview, approval and price.
+- Gift to game: the build brief links the gift's artwork as a visual reference. Game to gift: the concept becomes
+  the picture idea. Game to game: a follow-up that names the earlier game.
+- Not built: printing a delivered game's own screenshot on a gift (needs a capture step from the hosted game).
+
+Tests: 377 unit (5 new in tests/carryOver.test.ts), 40 browser journeys.</pre></details></div></li>
+<li class="v" id="v-92a8528"><span class="v-n">98</span><span class="v-time">22:29</span><span class="who">James</span><div class="v-main"><p class="v-subject">Launch prices: Core $4.99 / Plus $19.99 / Premium $49.99; lower gift prices from a Printful cost audit <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/92a8528" target="_blank" rel="noopener">92a8528</a></p><p class="v-meta"><span class="v-size" title="19 files changed">+151 −83 · 19 files</span></p><details><summary>Full description</summary><pre>Games (tiers v5): scope, delivery and revisions unchanged. Paid orders keep their snapshot; unpaid v4
+approvals re-approve at the new price through the existing approvalPayableProblem path.
+
+Gifts (pricing version 2): mug $13.99, poster $13.99, pillow $27.99, tee $23.99, hoodie $33.99, puzzle
+$25.99, shipping still charged separately at Printful's STANDARD rate. Chosen from read-only Printful
+shipping rates and order estimates (priciest variant, nine US destinations, qty 1 to max) so each keeps
+&gt;= 20% contribution on items + shipping and &gt;= $4 on a single item after Printful's item, shipping and
+sales tax to us, Stripe fees, Stripe Tax where registered and an AI allowance. New quotes use the new
+prices; existing quotes keep theirs. tests/launchPrices.test.ts guards the floor.</pre></details></div></li></ol>
+  </div>
+</article></section>
+<section class="frame band" id="m-2026-12"><div class="sec-head"><h2>December</h2></div><article class="vday" id="d-2026-12-02">
+  <header><h3><time datetime="2026-12-02">Wed, Dec 2</time></h3><p class="muted">8 changes by James and Matthew, 8 merges</p></header>
+  <div class="vday-body">
+    
+    <ul class="vbuilds"><li><a href="/gift-formula-portfolio-site/builds/big-puzzle/"><img src="/gift-formula-portfolio-site/assets/img/builds/big-puzzle.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>The 2,000-piece puzzle, and the crash it caused</strong><em>Dec. 2, 2026 · Matthew</em>A second puzzle size and pictures that fill the whole puzzle; the larger print files then took the live server down, and we fixed how it handles them.</span></a></li><li><a href="/gift-formula-portfolio-site/builds/gift-upgrades/"><img src="/gift-formula-portfolio-site/assets/img/builds/gift-upgrades.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Reference photos, lettering and discount codes</strong><em>Dec. 2, 2026 · James and Matthew</em>Buyers can upload photos for the AI to draw from, choose the lettering, and use a discount code at checkout.</span></a></li><li><a href="/gift-formula-portfolio-site/builds/holiday-2026/"><img src="/gift-formula-portfolio-site/assets/img/builds/holiday-2026.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Holiday 2026: a seasonal look that turns itself off</strong><em>Dec. 2, 2026 · Matthew</em>A Christmas and winter look for the whole store, two playable holiday games and a holiday example of every gift, all behind one switch.</span></a></li></ul>
+    <ol class="vlist"><li class="v" id="v-cefea4c"><span class="v-n">99</span><span class="v-time">14:47</span><span class="who">James</span><div class="v-main"><p class="v-subject">Gifts: reference photos to draw from, and a choice of lettering <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/cefea4c" target="_blank" rel="noopener">cefea4c</a></p><p class="v-meta"><span class="v-size" title="52 files changed">+3,948 −167 · 52 files</span></p><details><summary>Full description</summary><pre>Reference photos (optional, up to 3 per gift, all six gift products):
+- Upload box with drag and drop, file picker and phone library/camera, thumbnails, per-photo progress,
+  replace, remove and retry, a note about the photos, and a required permission box.
+- Server checks each upload by its bytes, re-encodes it with no metadata (no location), shrinks it to
+  1024 px and stores it privately (table merch_photos, ARTWORK_DIR/photos). No URL can open a photo.
+- The photos go to the image service with the prompt (OpenAI images/edits, image[] parts). Claude is told
+  only that photos exist and the buyer's note, never the photos.
+- Deleted when the order is paid or canceled, by the buyer from the design page, or after 30 days; unused
+  uploads after 24 hours. REFERENCE_PHOTOS=off turns the feature off.
+- Declined photos ask the buyer for others; a service that can't take photos falls back to the description
+  and says so. Unbilled failed attempts no longer use up a buyer's new pictures.
+- Privacy policy describes all of it.
+
+Lettering:
+- Ten open-license faces and three sizes, drawn into the print file as outlines as names always were.
+  Default unchanged (Lilita One, full size; NULL in the database).
+- Picker shows the buyer's own words in each face; the live preview uses the chosen face and size.
+- Changing lettering after the picture exists makes a new version from the print-file step: no image or
+  prompt call. The design page previews the change on the buyer's own picture first.
+- Drawn outlines are kept inside the print, clear of the picture, with name and message apart.
+
+Also: local demo providers (MERCH_DEMO_PROVIDERS=on, localhost and sandbox only) so the gift flow can be
+tested with no paid service; scripts/font-samples.ts; docs/reference-photos-and-lettering.md.
+
+No new packages, no price changes. Database changes are additive.</pre></details></div></li>
+<li class="v" id="v-9a73bae"><span class="v-n">100</span><span class="v-time">14:17</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Puzzles: add the 2,000-piece size, and fill the whole puzzle with the picture <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/9a73bae" target="_blank" rel="noopener">9a73bae</a></p><p class="v-meta"><span class="v-size" title="42 files changed">+824 −156 · 42 files</span></p><details><summary>Full description</summary><pre>- 2,000 pieces, 40x28 in, in a tin (Printful 906/23250), $63.99, at most two per order; chosen on the puzzle page
+- full-picture layout for both puzzles: the AI draws in the puzzle's own shape, edge to edge, and the name and
+  message print over the lower part; a white border from the image model is trimmed
+- pictures are reused on another gift only when they suit its size and shape
+- artwork limits raised for the larger files</pre></details></div></li>
+<li class="v v-merge" id="v-9a08e5c"><span class="v-n">101</span><span class="v-time">14:17</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/14" target="_blank" rel="noopener">Pull request 14</a>: Puzzles: 2,000-piece size, and the picture fills the whole puzzle <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/9a08e5c" target="_blank" rel="noopener">9a08e5c</a></p><p class="v-note">Puzzles: 2,000-piece size, and the picture fills the whole puzzle</p></div></li>
+<li class="v v-merge" id="v-8e21924"><span class="v-n">102</span><span class="v-time">14:59</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge main (2,000-piece puzzle, full-picture layout) into reference photos and lettering <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/8e21924" target="_blank" rel="noopener">8e21924</a></p><p class="v-note">Lettering and reference photos now cover the puzzles' full-picture layout too: the chosen face and size are
+drawn over the picture with the outline, the lettering preview shows the buyer's own picture edge to edge,
+and reference photos go with the tall and wide picture requests.</p></div></li>
+<li class="v" id="v-0d10900"><span class="v-n">103</span><span class="v-time">15:03</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Gift prompt version v7: the reference-photo rules came after main's v6 <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/0d10900" target="_blank" rel="noopener">0d10900</a></p><p class="v-meta"><span class="v-size" title="2 files changed">+2 −2 · 2 files</span></p></div></li>
+<li class="v" id="v-38af939"><span class="v-n">104</span><span class="v-time">15:32</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Holiday 2026 seasonal theme, switched by SEASONAL_THEME <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/38af939" target="_blank" rel="noopener">38af939</a></p><p class="v-meta"><span class="v-size" title="70 files changed">+2,173 −143 · 70 files</span></p><details><summary>Full description</summary><pre>The site wears a Christmas and winter holidays look from Dec 1, 2026 to
+Jan 3, 2027, then turns it off by itself. SEASONAL_THEME=off ends it
+sooner; with it off the markup is identical to main.
+
+- lib/season, components/season, app/seasons: one config object, token
+  overrides and decoration slots per season (docs/SEASONAL-THEMES.md)
+- Home, games and gifts pages, help, missing page, loading and success
+  screens, and the reveal card
+- Theo's game has a playable winter look (?look=winter), with real captures
+- A holiday example design for every gift, and tap-to-use holiday ideas in
+  the game and gift forms
+- Browser tests pass with the theme on or off; three stale prices fixed</pre></details></div></li>
+<li class="v v-merge" id="v-7cc04d6"><span class="v-n">105</span><span class="v-time">15:36</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge feature/holiday-2026: holiday theme on top of the puzzle sizes, reference photos and lettering <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/7cc04d6" target="_blank" rel="noopener">7cc04d6</a></p><p class="v-note">Holiday scenes now fill the full-picture puzzle (holidayFill), and the holiday puzzle image is built with the current puzzle builder.</p></div></li>
+<li class="v" id="v-b76a4e3"><span class="v-n">106</span><span class="v-time">13:56</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Holiday 2026 example products: two playable games, one of every gift, and a holiday page <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/b76a4e3" target="_blank" rel="noopener">b76a4e3</a></p><p class="v-meta"><span class="v-size" title="43 files changed">+3,310 −78 · 43 files</span></p><details><summary>Full description</summary><pre>- /holiday shows two Core example games (Milo and the Runaway Reindeer, Noa and the Eight Lights) and one
+  holiday example of each of the six gifts, at the catalog's own prices. Sections on Video Games and Custom
+  Gifts, an extra picture on each product page, and a link in the home page's holiday note.
+- /gifts/&lt;slug&gt;?idea=&lt;id&gt; starts a gift from an example without replacing anything the buyer wrote.
+- SEASONAL_THEME turns it all on or off; unset follows Dec 1, 2026 to Jan 3, 2027 (US Eastern).
+- Six new scenes in the sample illustration style, and a playtest and capture script for both games.
+- Browser tests: expected game prices updated to the launch prices ($4.99 / $19.99).</pre></details></div></li>
+<li class="v v-merge" id="v-e6c7448"><span class="v-n">107</span><span class="v-time">15:41</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge feature/holiday-examples: holiday example gifts, /holiday and two holiday games <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/e6c7448" target="_blank" rel="noopener">e6c7448</a></p><p class="v-note">The seasonal theme's pictures lead (tiles, home, first product picture); the examples are on /holiday and last in each product's pictures. /gifts links to /holiday instead of repeating the six gifts, and the home page links there from the season's gift tags. One season resolver for both. Holiday puzzle pictures rebuilt as full-picture prints.</p></div></li>
+<li class="v" id="v-4a10dae"><span class="v-n">108</span><span class="v-time">15:15</span><span class="who">James</span><div class="v-main"><p class="v-subject">Gift discount codes: percent off items and shipping, single use, with an expiry <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/4a10dae" target="_blank" rel="noopener">4a10dae</a></p><p class="v-meta"><span class="v-size" title="15 files changed">+546 −27 · 15 files</span></p><details><summary>Full description</summary><pre>- Team makes codes on /admin/mugs (or npm run merch:discount-code); 1-50%, 1-90 days, not tied to an email
+- Buyer enters the code before &quot;Show my total&quot;; tax is calculated on the discounted amounts
+- Quote, Stripe checkout, payment verification and receipt all use the discounted total
+- Stopgap until a cart lets several gifts share one shipping charge</pre></details></div></li>
+<li class="v" id="v-aa526c9"><span class="v-n">109</span><span class="v-time">15:52</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Gift print files: use far less memory building and serving them <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/aa526c9" target="_blank" rel="noopener">aa526c9</a></p><p class="v-meta"><span class="v-size" title="5 files changed">+60 −9 · 5 files</span></p><details><summary>Full description</summary><pre>The server has 512 MB and restarted after a puzzle print build (2026-12-02). Since the puzzles became full-picture,
+their print files are 3 to 4 times larger (a detailed 252-piece one is about 35 MB).
+
+- /api/files streams a file from disk. It used to read the whole file and then copy it, about 70 MB of memory per
+  fetch of a 35 MB print file, and Printful and the browser can fetch at the same time.
+- Print builds read pictures top to bottom, keep no image cache between builds and use one worker thread.
+  Measured peak for one build: 252-piece puzzle +120 MB to +86 MB, 2,000-piece +157 MB to +113 MB (Windows).
+- npm start sets MALLOC_ARENA_MAX=2, which sharp recommends on Linux so freed image memory goes back to the system.
+- scripts/print-memory.ts measures a build's peak memory.</pre></details></div></li>
+<li class="v v-merge" id="v-410dcf7"><span class="v-n">110</span><span class="v-time">15:57</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge fix/puzzle-print-memory (and main's gift discount codes) into the holiday release <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/410dcf7" target="_blank" rel="noopener">410dcf7</a></p></div></li>
+<li class="v" id="v-f4f49fb"><span class="v-n">111</span><span class="v-time">16:28</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">/api/files: answer HEAD without opening the file <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/f4f49fb" target="_blank" rel="noopener">f4f49fb</a></p><p class="v-meta"><span class="v-size" title="1 file changed">+8 −2 · 1 file</span></p><details><summary>Full description</summary><pre>Without a HEAD handler Next ran GET for it, and the read stream made for a body nobody reads left the file open: one
+handle per HEAD request (measured: 276 open handles to 867 after 590 HEADs).</pre></details></div></li>
+<li class="v v-merge" id="v-7a4f14d"><span class="v-n">112</span><span class="v-time">16:00</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/16" target="_blank" rel="noopener">Pull request 16</a>: Fix: gift print files use far less memory (site restarted on Render, 2026-12-02) <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/7a4f14d" target="_blank" rel="noopener">7a4f14d</a></p><p class="v-note">Fix: gift print files use far less memory (site restarted on Render, 2026-12-02)</p></div></li>
+<li class="v v-merge" id="v-75a71b6"><span class="v-n">113</span><span class="v-time">16:30</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> Merge remote-tracking branch 'origin/main' into integrate/holiday-2026-release <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/75a71b6" target="_blank" rel="noopener">75a71b6</a></p></div></li>
+<li class="v v-merge" id="v-c7b60fe"><span class="v-n">114</span><span class="v-time">16:34</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/17" target="_blank" rel="noopener">Pull request 17</a>: Holiday 2026 release: holiday theme, holiday examples, reference photos and lettering <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/c7b60fe" target="_blank" rel="noopener">c7b60fe</a></p><p class="v-note">Holiday 2026 release: holiday theme, holiday examples, reference photos and lettering</p></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-12-03">
+  <header><h3><time datetime="2026-12-03">Thu, Dec 3</time></h3></header>
+  <div class="vday-body">
+    
+    <ul class="vbuilds"><li><a href="/gift-formula-portfolio-site/builds/financial-model/"><img src="/gift-formula-portfolio-site/assets/img/builds/financial-model.webp" alt="" width="960" height="600" loading="lazy"><span><span class="tag tag-test">Write-up</span><strong>Financial model, v2 to v10</strong><em>Sept. 28 – Dec. 3, 2026 · Matthew</em>An editable three-year model where every input is labeled with its source, real results sit on their own tab, and every version is kept.</span></a></li></ul>
+    
+  </div>
+</article>
+<article class="vday" id="d-2026-12-04">
+  <header><h3><time datetime="2026-12-04">Fri, Dec 4</time></h3><p class="muted">1 change by James</p></header>
+  <div class="vday-body">
+    
+    
+    <ol class="vlist"><li class="v" id="v-ff9c8a0"><span class="v-n">115</span><span class="v-time">01:02</span><span class="who">James</span><div class="v-main"><p class="v-subject">Review fixes: photo upload memory cap, rate-limit cleanup, clearer photo option, occasion-neutral copy <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/ff9c8a0" target="_blank" rel="noopener">ff9c8a0</a></p><p class="v-meta"><span class="v-size" title="15 files changed">+60 −15 · 15 files</span></p><details><summary>Full description</summary><pre>- Reference photos: at most 40 MP and cleaned one at a time, so an upload that skips the form can't exhaust the 512 MB server
+- Every in-memory per-IP rate limiter now drops addresses whose window has passed (pruneHits)
+- Gift form: &quot;Add a photo of them&quot;; /gifts says the photo is optional when it's on; six thumbnails fit one row
+- Year-round headlines say &quot;video game&quot; rather than &quot;birthday game&quot;; reveal card and Theo demo wording to match
+- /gifts description lists hoodies and puzzles</pre></details></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-12-05">
+  <header><h3><time datetime="2026-12-05">Sat, Dec 5</time></h3><p class="muted">1 change by Matthew, 1 merge</p></header>
+  <div class="vday-body">
+    <div class="vshots"><div><figure class="frame-shot ">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="/gift-formula-portfolio-site/assets/img/history/2026-12-05-14fd15e.webp" alt="The store's home page on Dec. 5, 2026: This Christmas, give them a game only you could dream up." width="1440" height="900" loading="lazy">
+</figure><p class="strip-label">Holiday look</p><p class="strip-note">A seasonal theme that turns itself off on Jan. 3. <span class="muted">Captured from version 14fd15e.</span></p></div></div>
+    
+    <ol class="vlist"><li class="v" id="v-e09a318"><span class="v-n">116</span><span class="v-time">11:56</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Private pages: the wordmark and a &quot;Shop home&quot; link lead back to the home page <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/e09a318" target="_blank" rel="noopener">e09a318</a></p><p class="v-meta"><span class="v-size" title="6 files changed">+75 −11 · 6 files</span></p><details><summary>Full description</summary><pre>Once a buyer had made a design and was looking at it, there was no way back
+to the shop: the private gift pages, the game concept page and the payment
+result page showed the wordmark as a picture, not a link, and had no menu.
+
+- components/HomeLogoLink.tsx: the wordmark as a link to &quot;/&quot;, plus a small
+  &quot;Shop home&quot; text link, used by all four private page headers
+- Gift pages' footer also offers Find my order and Shop home
+- The private link is safe: it lives in the URL fragment and these pages
+  send no referrer
+- Browser journey: from a new gift design, the wordmark is a home link,
+  &quot;Shop home&quot; is visible at 1280 and 390 px, and it lands on the home page
+  without the private link</pre></details></div></li>
+<li class="v v-merge" id="v-14fd15e"><span class="v-n">117</span><span class="v-time">12:05</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/18" target="_blank" rel="noopener">Pull request 18</a>: Private pages: a way back to the home page <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/14fd15e" target="_blank" rel="noopener">14fd15e</a></p><p class="v-note">Private pages: a way back to the home page</p></div></li></ol>
+  </div>
+</article>
+<article class="vday" id="d-2026-12-07">
+  <header><h3><time datetime="2026-12-07">Mon, Dec 7</time></h3><p class="muted">1 change by Matthew, 1 merge</p></header>
+  <div class="vday-body">
+    
+    
+    <ol class="vlist"><li class="v" id="v-b4595d5"><span class="v-n">118</span><span class="v-time">11:00</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject">Theo's example concept says &quot;About 5 to 8 minutes&quot;, like the game page <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/b4595d5" target="_blank" rel="noopener">b4595d5</a></p><p class="v-meta"><span class="v-size" title="2 files changed">+5 −1 · 2 files</span></p><details><summary>Full description</summary><pre>The written example concept still promised &quot;About 8 minutes per playthrough&quot;.
+Scripted playtests drove the story in 4.4 to 6.5 minutes, and the game page
+already says &quot;About 5 to 8 minutes&quot;. The concept now matches, and a test
+keeps the two in step.</pre></details></div></li>
+<li class="v v-merge" id="v-848cff9"><span class="v-n">119</span><span class="v-time">11:39</span><span class="who">Matthew</span><div class="v-main"><p class="v-subject"><span class="tag">Merge</span> <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/19" target="_blank" rel="noopener">Pull request 19</a>: Theo's example concept: &quot;About 5 to 8 minutes&quot;, matching the game page <a class="sha" href="https://github.com/jamesrcoding5/birthday-quest/commit/848cff9" target="_blank" rel="noopener">848cff9</a></p><p class="v-note">Theo's example concept: &quot;About 5 to 8 minutes&quot;, matching the game page</p></div></li></ol>
+  </div>
+</article></section>
+<section class="frame band" id="pull-requests">
+  <div class="sec-head"><h2>Every pull request</h2><p class="lead">Most changes reached main through a pull request. Two are still open: work that was built and reviewed but not merged.</p></div>
+  <div class="table-wrap"><table class="wide"><thead><tr><th scope="col">#</th><th scope="col">Title</th><th scope="col">Branch</th><th scope="col">Opened</th><th scope="col">Merged</th><th scope="col">Size</th></tr></thead><tbody><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/1" target="_blank" rel="noopener">#1</a></th><td>Custom Gifts polish: bring the shop back in line with the redesign</td><td><code>polish/redesign-fixes</code></td><td>Nov. 3</td><td>Nov. 3</td><td>+346 −55</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/2" target="_blank" rel="noopener">#2</a></th><td>Redesign round 2 and finish-the-site pass (not deployed)</td><td><code>redesign/round-2</code></td><td>Nov. 8</td><td>Nov. 9</td><td>+8,980 −1,432</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/3" target="_blank" rel="noopener">#3</a></th><td>Storefront redesign and live gift preview (not deployed)</td><td><code>redesign/storefront</code></td><td>Nov. 8</td><td>Nov. 9</td><td>+10,327 −2,247</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/4" target="_blank" rel="noopener">#4</a></th><td>Games page: &quot;Love it before you pay&quot; (not deployed)</td><td><code>copy/love-it-before-you-pay</code></td><td>Nov. 9</td><td>Nov. 9</td><td>+1 −1</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/5" target="_blank" rel="noopener">#5</a></th><td>Find my order: one page for game and gift orders (not deployed)</td><td><code>feature/find-my-order</code></td><td>Nov. 9</td><td>Nov. 9</td><td>+415 −103</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/6" target="_blank" rel="noopener">#6</a></th><td>Gift form: pets, family, guided questions and picture ideas (not deployed)</td><td><code>feature/gift-form-overhaul</code></td><td>Nov. 9</td><td>Nov. 9</td><td>+1,179 −76</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/7" target="_blank" rel="noopener">#7</a></th><td>Games page: remove screenshot captions, restore original plan wording (not deployed)</td><td><code>copy/captions-and-plan-wording</code></td><td>Nov. 10</td><td>Nov. 10</td><td>+7 −32</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/8" target="_blank" rel="noopener">#8</a></th><td>Simpler order forms: tabs open in any order, shorter gift form (not deployed)</td><td><code>fix/gift-form-tabs</code></td><td>Nov. 10</td><td>Nov. 10</td><td>+238 −311</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/9" target="_blank" rel="noopener">#9</a></th><td>Live gift preview: the buyer's picks drawn instantly, finished print before mockups (not deployed)</td><td><code>feature/live-preview</code></td><td>Nov. 10</td><td><span class="tag">open</span></td><td>+451 −17</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/10" target="_blank" rel="noopener">#10</a></th><td>Gift photo option: print a photo as is, or draw a cartoon from it (not deployed)</td><td><code>feature/gift-photo</code></td><td>Nov. 10</td><td><span class="tag">open</span></td><td>+613 −87</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/11" target="_blank" rel="noopener">#11</a></th><td>Clearer storefront, Plus example game, hoodie and puzzle coming soon (not deployed)</td><td><code>integrate/nov-12-site-round</code></td><td>Nov. 13</td><td>Nov. 23</td><td>+3,827 −309</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/12" target="_blank" rel="noopener">#12</a></th><td>Prompt box and shorter menu, real-photo gift pictures, games that never run out, two more example games (not deployed)</td><td><code>feature/nov-25-action-items</code></td><td>Nov. 26</td><td>Nov. 27</td><td>+5,327 −611</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/13" target="_blank" rel="noopener">#13</a></th><td>Theo flagship release, alternating home page, hoodie and puzzle on sale, Make another from this</td><td><code>feature/theo-flagship-release</code></td><td>Nov. 28</td><td>Nov. 28</td><td>+3,699 −334</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/14" target="_blank" rel="noopener">#14</a></th><td>Puzzles: 2,000-piece size, and the picture fills the whole puzzle</td><td><code>feature/puzzle-2000</code></td><td>Dec. 2</td><td>Dec. 2</td><td>+824 −156</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/15" target="_blank" rel="noopener">#15</a></th><td>Gifts: reference photos to draw from, and a choice of lettering (not deployed)</td><td><code>feature/reference-photos-and-fonts</code></td><td>Dec. 2</td><td>Dec. 2</td><td>+3,956 −167</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/16" target="_blank" rel="noopener">#16</a></th><td>Fix: gift print files use far less memory (site restarted on Render, 2026-12-02)</td><td><code>fix/puzzle-print-memory</code></td><td>Dec. 2</td><td>Dec. 2</td><td>+60 −9</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/17" target="_blank" rel="noopener">#17</a></th><td>Holiday 2026 release: holiday theme, holiday examples, reference photos and lettering</td><td><code>integrate/holiday-2026-release</code></td><td>Dec. 2</td><td>Dec. 2</td><td>+9,431 −334</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/18" target="_blank" rel="noopener">#18</a></th><td>Private pages: a way back to the home page</td><td><code>fix/private-pages-home-link</code></td><td>Dec. 5</td><td>Dec. 5</td><td>+75 −11</td></tr><tr><th scope="row"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/19" target="_blank" rel="noopener">#19</a></th><td>Theo's example concept: &quot;About 5 to 8 minutes&quot;, matching the game page</td><td><code>fix/theo-concept-playtime</code></td><td>Dec. 7</td><td>Dec. 7</td><td>+5 −1</td></tr></tbody></table></div>
+  <script>
+    (function () {
+      var b = document.getElementById("expand-all");
+      if (!b) return;
+      b.addEventListener("click", function () {
+        var open = b.getAttribute("aria-pressed") !== "true";
+        document.querySelectorAll(".v details").forEach(function (d) { d.open = open; });
+        b.setAttribute("aria-pressed", String(open));
+        b.textContent = open ? "Close every description" : "Open every description";
+      });
+    })();
+  </script>
+  <p class="note">Sizes are lines added and removed, counting generated files such as the dependency lock file and the single-file example games. Source: <code>jamesrcoding5/birthday-quest</code>, main at <code>848cff9</code>; a shareable copy is at <code>msteuerman/gift-formula-store</code>.</p>
+</section>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

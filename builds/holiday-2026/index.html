@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holiday 2026: a seasonal look that turns itself off · The Gift Formula</title>
+<meta name="description" content="A Christmas and winter look for the whole store, two playable holiday games and a holiday example of every gift, all behind one switch.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Holiday 2026: a seasonal look that turns itself off</p>
+  <p class="eyebrow">Dec. 2, 2026 · Built by Matthew</p>
+  <h1>Holiday 2026: a seasonal look that turns itself off</h1>
+  <p class="lead">A Christmas and winter look for the whole store, two playable holiday games and a holiday example of every gift, all behind one switch.</p>
+  <p class="chips"><span class="chip">Marketing</span><span class="chip">Product</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">Tailwind CSS</span><span class="chip chip-quiet">HTML canvas</span><span class="chip chip-quiet">Headless Chrome</span></p>
+  <p class="actions"><a class="btn" href="https://www.giftformula.shop/holiday" target="_blank" rel="noopener">Open the holiday page<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a><a class="btn btn-secondary" href="https://www.giftformula.shop" target="_blank" rel="noopener">Store home in its holiday look<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://www.giftformula.shop/holiday" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/holiday-2026.webp" alt="The holiday page: holiday games and gifts with the child's name on them." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>One setting turns the season on or off; left alone it runs Dec. 1, 2026 to Jan. 3, 2027 and then ends by itself, and with it off the pages are identical to before.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>The home, games and gifts pages, help pages, loading and success screens and the reveal card take a holiday look from one config file. The holiday page shows two Core example games for made-up children (Milo and the Runaway Reindeer, Noa and the Eight Lights) and one holiday example of each gift at the catalog's own prices. Theo's game has a playable winter look, and tapping an example starts a gift from it without replacing anything the buyer already wrote.</p></section>
+    <section><h2>What broke</h2><p>Two sessions built holiday work on the same day without seeing each other's:</p><ul class="bullets"><li>Each drew its own holiday picture for every gift, so there were two sets of examples.</li><li>A trial merge conflicted in eight files, everywhere both had added lines in the same place.</li></ul></section>
+    <section><h2>What changed</h2><p>The two were combined into one release with the puzzle, photo and memory work (PR 17), on one switch and one set of dates so they turn off together. The same release corrected the three browser journeys that still expected the old game prices.</p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/season.test.ts</code>: the setting decides (unset follows the dates, off turns every season off); the first and last days are counted in US Eastern time; with no season on, products, example games and previews are untouched.</li><li><code>tests/holidayExamples.test.ts</code>: every product on sale has exactly one holiday example in colors it really comes in; the copy makes no price, discount or delivery-date promise.</li><li>A playtest and capture script plays both holiday games.</li></ul></section>
+  </div>
+  
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/38af939" target="_blank" rel="noopener">38af939<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/b76a4e3" target="_blank" rel="noopener">b76a4e3<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/17" target="_blank" rel="noopener">PR 17<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/gift-upgrades/"><span class="muted">Previous</span>Reference photos, lettering and discount codes</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/financial-model/"><span class="muted">Next</span>Financial model, v2 to v10</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

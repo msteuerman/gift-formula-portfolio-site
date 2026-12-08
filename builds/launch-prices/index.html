@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch prices from a Printful cost audit · The Gift Formula</title>
+<meta name="description" content="Gift prices reset from Printful's real costs so every item keeps at least $4 and 20%, guarded by a test.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Launch prices from a Printful cost audit</p>
+  <p class="eyebrow">Nov. 27, 2026 · Built by James</p>
+  <h1>Launch prices from a Printful cost audit</h1>
+  <p class="lead">Gift prices reset from Printful's real costs so every item keeps at least $4 and 20%, guarded by a test.</p>
+  <p class="chips"><span class="chip">Finance</span><span class="chip">Sales</span><span class="chip chip-quiet">Printful API</span><span class="chip chip-quiet">TypeScript</span><span class="chip chip-quiet">Node test runner</span></p>
+  <p class="actions"><a class="btn" href="https://www.giftformula.shop/gifts" target="_blank" rel="noopener">See the gift prices<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://www.giftformula.shop/gifts" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/launch-prices.webp" alt="The gifts page with the launch prices: mug and poster $13.99, tee $23.99, puzzle $25.99, pillow $27.99, hoodie $33.99." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>An average gift order now earns $9.73 after costs in model v10, up from $0.73 under the earlier $4 markup.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>James pulled read-only Printful shipping rates and order estimates for the most expensive variant of each product, across nine US destinations and every allowed quantity, and set prices so each item keeps at least 20% and $4 after Printful's item, shipping and sales tax to us, Stripe fees, Stripe Tax and a $0.30 AI allowance. Games moved to Core $4.99, Plus $19.99, Premium $49.99; unpaid approvals at the old price must re-approve.</p></section>
+    <section><h2>What broke</h2><p>Two problems on record:</p><ul class="bullets"><li>The team's Nov. 25 decision priced each gift at Printful's item cost plus $4. Model v6 showed that shipping, Printful's tax to us, Stripe and the AI artwork all came out of that $4, leaving about $0.73 per gift order.</li><li>The price change left three browser journeys expecting the old Core $19.99 and Plus $49.99, so they fail on main although the site shows the right prices (found in our Nov. 30 test run).</li></ul></section>
+    <section><h2>What changed</h2><p>New prices from the audit (mug $13.99, poster $13.99, pillow $27.99, tee $23.99, hoodie $33.99, puzzle $25.99), shipping charged on top.</p><p>The journeys' expected prices were corrected on main on Dec. 2, with the holiday work; all 48 journeys pass on Dec. 3.</p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/launchPrices.test.ts</code> holds the worst-case costs (Seattle, where Printful's tax to us is highest) and fails if any gift drops below $4 or 20% on a single item.</li><li>The same test fails if Core stops being the cheapest edition or a tier's terms don't state its price.</li></ul></section>
+  </div>
+  
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/92a8528" target="_blank" rel="noopener">92a8528<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/b76a4e3" target="_blank" rel="noopener">b76a4e3<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/ad-tracking/"><span class="muted">Previous</span>Ad tracking without leaking private links</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/big-puzzle/"><span class="muted">Next</span>The 2,000-piece puzzle, and the crash it caused</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

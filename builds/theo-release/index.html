@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example games and the Theo release · The Gift Formula</title>
+<meta name="description" content="Three playable example games for made-up children, the newest with three play styles, a printable reveal card and a funnel the team reads in dollars.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Example games and the Theo release</p>
+  <p class="eyebrow">Nov. 12 – 27, 2026 · Built by Matthew</p>
+  <h1>Example games and the Theo release</h1>
+  <p class="lead">Three playable example games for made-up children, the newest with three play styles, a printable reveal card and a funnel the team reads in dollars.</p>
+  <p class="chips"><span class="chip">Product</span><span class="chip">Delivery</span><span class="chip">Management</span><span class="chip chip-quiet">HTML canvas</span><span class="chip chip-quiet">JavaScript</span><span class="chip chip-quiet">Headless Chrome</span><span class="chip chip-quiet">Next.js</span></p>
+  <p class="actions"><a class="btn" href="https://www.giftformula.shop/games/theo" target="_blank" rel="noopener">Play Theo's game<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a><a class="btn btn-secondary" href="https://www.giftformula.shop/games/reveal-card-example" target="_blank" rel="noopener">Reveal card example<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a><a class="btn btn-secondary" href="https://www.giftformula.shop/games" target="_blank" rel="noopener">All example games<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://www.giftformula.shop/games/theo" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/theo-release.webp" alt="Theo's game on the store: the train at the first stop with the clue about Pickle." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>All three play styles of Theo's game reached the ending by keyboard and by touch in scripted playtests: Relaxed in 6.5 minutes, Classic in 4.4.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>Each example game is one self-contained file served by the store: Isla's Plus game (Nov. 12) with an endless Open Ocean after the story, then Theo's Core game and Nadia's Premium game (Nov. 25). The Theo release (Nov. 27) put Theo's game on the home page, added Relaxed, Classic and Challenge play styles that switch without losing the story, an optional &quot;How do they like to play?&quot; question that reaches the concept prompt as pacing only, a printable reveal card for paid orders, and a concept-to-delivery funnel with contribution per edition on the team dashboard.</p></section>
+    <section><h2>What broke</h2><p>Found in the release's own checks:</p><ul class="bullets"><li>The written example concept says Theo's game takes &quot;About 8 minutes&quot;; the playtest bot drove it in 4.4 to 6.5 minutes.</li><li>Taking every ticket loop in Challenge made all three stops late, which is the intended tradeoff, so the test checks for it.</li></ul></section>
+    <section><h2>What changed</h2><p>The game page now says &quot;About 5 to 8 minutes&quot; from the measured driving time plus reading. The written example concept was corrected to say the same on Dec. 7 (pull request 19), with a test that keeps the two in step.</p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li><code>scripts/playtest-play-styles.mjs</code> plays all three styles to the ending by keyboard at 1280×720 and by touch on an 844×390 phone.</li><li>A save from before play styles loads, offers &quot;Continue: route 4&quot; and plays in Classic; changing style mid-stop keeps the stop, position and tickets.</li><li><code>tests/theoRelease.test.ts</code> (9 tests): the play preference is optional and reaches the prompt only when answered; the reveal card shows only recipient-safe contents; a live payment counts once in the economics and tests stay out of revenue.</li><li>Not tested on a real phone or tablet, or a real printer; browser emulation only.</li></ul></section>
+  </div>
+  <p class="muted small">Play Theo's game: touch, mouse or keyboard</p>
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/b1106fd" target="_blank" rel="noopener">b1106fd<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/a788caa" target="_blank" rel="noopener">a788caa<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/c2e1f85" target="_blank" rel="noopener">c2e1f85<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/25b42c7" target="_blank" rel="noopener">25b42c7<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/12" target="_blank" rel="noopener">PR 12<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/13" target="_blank" rel="noopener">PR 13<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/19" target="_blank" rel="noopener">PR 19<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/honest-promises/"><span class="muted">Previous</span>Promises that match the product</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/ad-tracking/"><span class="muted">Next</span>Ad tracking without leaking private links</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>
