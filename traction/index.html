@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traction · The Gift Formula</title>
+<meta name="description" content="The Gift Formula makes a personalized video game for a child and sells personalized printed gifts beside it. Buyers read and approve the concept or design before they pay. It has been live since November 5 at giftformula.shop (as Birthday Quest until November 23), with real payments through Stripe and printing through Printful.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/traction/" aria-current="page">Traction</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero frame"><div class="sec-head"><p class="eyebrow">Traction</p><h2>Every request, order and campaign, on record</h2><p class="lead">Every request and order a real customer made, one row each, with no names: buyers are B-01, B-02 and so on, in the order they first asked. Team tests are left out by the same rule the store's dashboard uses, so the counts here match it.</p></div></section>
+<section class="frame band" id="summary">
+  <div class="sec-head"><p class="eyebrow">01</p><h2>Totals from the dashboard</h2><p class="lead">We report each stage separately, counting only real customers from launch on November 5 to December 2. Team tests are excluded. Source: the store's admin dashboard on December 2, as shown in the final slides.</p></div>
+  <div class="table-wrap"><table>
+<thead><tr><th scope="col">Stage</th><th scope="col">Games</th><th scope="col">Gifts</th><th scope="col">Total</th></tr></thead>
+<tbody><tr><th scope="row">Real requests (asked for a concept or design)</th><td>Not split</td><td>Not split</td><td>11</td></tr>
+<tr><th scope="row">Unpaid pilots (concept approved, not paid)</th><td><mark class="ph"><span class="ph-tag">Placeholder · James</span></mark></td><td>Not applicable</td><td><mark class="ph"><span class="ph-tag">Placeholder · James</span></mark></td></tr>
+<tr><th scope="row">Sales</th><td>3</td><td>3 posters</td><td>6</td></tr>
+<tr><th scope="row">Revenue</th><td>$29.97</td><td>$56.31</td><td>$86.28</td></tr>
+<tr><th scope="row">Fulfilled (game delivered, gift shipped)</th><td>1</td><td>2</td><td>3</td></tr></tbody>
+</table></div>
+</section>
+<section class="frame band" id="funnel">
+  <div class="sec-head"><p class="eyebrow">02</p><h2>Conversion at each stage</h2><p class="lead">How many requests reached each step, games and gifts counted apart.</p></div>
+  <p><mark class="ph"><span class="ph-tag">Placeholder · James</span> run `npm run traction:export` where the live database is (pull request 20) and send requests.csv and funnel.csv; they go in files/traction/ and this page fills in on the next build</mark></p>
+</section>
+<section class="frame band" id="log">
+  <div class="sec-head"><p class="eyebrow">03</p><h2>Request and order log</h2><p class="lead">One row per real request, anonymized.</p></div>
+  <p><mark class="ph"><span class="ph-tag">Placeholder · James</span> run `npm run traction:export` where the live database is (pull request 20) and send requests.csv and funnel.csv; they go in files/traction/ and this page fills in on the next build</mark></p>
+  <p>When it arrives, each row will have these columns, among others:</p>
+  <dl class="defs"><div><dt>Ref</dt><dd>The order's random reference. It opens nothing, but lets the team find the row in the dashboard or Stripe.</dd></div><div><dt>Buyer</dt><dd>B-01, B-02...: the same buyer keeps the same code, so repeat buyers show.</dd></div><div><dt>Stage reached</dt><dd>How far the request got: requested, ready to read or see, approved, checkout started, paid, delivered or shipped.</dd></div><div><dt>Paid</dt><dd>Live payments only, in dollars. Sandbox and test-code payments are not counted.</dd></div><div><dt>Fulfilled</dt><dd>Game link delivered, or gift shipped or in production at Printful.</dd></div><div><dt>Repeat of</dt><dd>For a buyer's later requests, the ref of their first one.</dd></div></dl>
+</section>
+<section class="frame band" id="campaigns">
+  <div class="sec-head"><p class="eyebrow">04</p><h2>Campaign data</h2><p class="lead">Two Google Ads campaigns: $205.92, 228 clicks, no recorded requests, no purchases.</p></div>
+  <div class="table-wrap"><table class="num">
+<thead><tr><th scope="col">Measure</th><th scope="col">Campaign #1</th><th scope="col">Campaign #2</th><th scope="col">Both</th></tr></thead>
+<tbody><tr><th scope="row">Dates</th><td>Nov. 16 to 22</td><td>Nov. 28 to Dec. 2</td><td></td></tr>
+<tr><th scope="row">Spend</th><td>$160.42</td><td>$45.50</td><td>$205.92</td></tr>
+<tr><th scope="row">Times shown</th><td>3,087</td><td>752</td><td>3,839</td></tr>
+<tr><th scope="row">Clicks</th><td>199</td><td>29</td><td>228</td></tr>
+<tr><th scope="row">Click rate</th><td>6.45%</td><td>3.86%</td><td>5.94%</td></tr>
+<tr><th scope="row">Cost per click</th><td>$0.81</td><td>$1.57</td><td>$0.90</td></tr>
+<tr><th scope="row">Gift requests</th><td>0 recorded (no tracking after the click)</td><td>0</td><td>0</td></tr>
+<tr><th scope="row">Purchases</th><td>0</td><td>0</td><td>0</td></tr></tbody>
+</table></div>
+  <p><mark class="ph"><span class="ph-tag">Placeholder · Megan</span> Google Ads exports for both campaigns (keywords, search terms, clicks and cost by day), saved as CSV in files/traction/</mark></p>
+  <p class="muted">What that means for the cost of a customer: <a class="link" href="/gift-formula-portfolio-site/economics/#cac">Economics, What a customer cost to win</a>.</p>
+</section>
+<section class="frame band" id="method">
+  <div class="sec-head"><p class="eyebrow">05</p><h2>How these records are made</h2></div>
+  <ul class="bullets"><li>Source: the live store database, read by <code><code>scripts/traction-export.ts</code></code> in the store's code. Nothing is typed in by hand.</li><li>Left out: requests paid in Stripe's sandbox, paid with a test code, or flagged by the team as a test. The number left out is shown, so nothing disappears silently.</li><li>Never written: names, emails, the child's name or details, messages, picture prompts, addresses, links or tokens.</li><li>Checked by tests: the export's first-stage count equals the dashboard's, and no personal detail reaches the file (<code><code>tests/traction.test.ts</code></code>).</li></ul>
+  <p class="muted"><a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/20" target="_blank" rel="noopener">The export's code and tests (pull request 20)</a></p>
+</section>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

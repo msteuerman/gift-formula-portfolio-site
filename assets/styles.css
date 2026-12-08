@@ -374,3 +374,37 @@ button.cal-cell:focus-visible { outline-offset: -3px; }
 .peek-head h2 { font-size: 1.5rem; }
 .tl-group > summary .tl-label > span { flex: none; overflow: visible; }
 .tl-group > summary .tl-label small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+
+/* investor memo: reads as a page on screen, prints on two Letter pages */
+.memo { max-width: 50rem; padding-top: clamp(1.5rem, 4vw, 3rem); padding-bottom: 2rem; }
+.memo-head h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 4vw, 2.6rem); letter-spacing: -0.02em; margin: 0.2rem 0 0.3rem; }
+.memo-from { color: var(--ink-600); margin: 0; }
+.memo-sec { border-top: 1px solid var(--paper-200); padding-top: 1rem; margin-top: 1.2rem; }
+.memo-sec h2 { font-family: var(--display); font-weight: 600; font-size: 1.3rem; margin: 0 0 0.5rem; }
+.memo-sec p { margin: 0.5rem 0; }
+.memo-src { font-size: 0.9rem; color: var(--ink-500); }
+.memo-src a { text-decoration: underline; text-underline-offset: 2px; }
+.memo-decision { font-weight: 600; font-size: 1.1rem; }
+.memo-list { margin: 0.4rem 0; }
+.memo-list div { display: grid; grid-template-columns: 6rem 1fr; gap: 0.8rem; padding: 0.3rem 0; }
+.memo-list dt { font-weight: 600; }
+.memo-list dd { margin: 0; }
+.memo .table-wrap { margin: 0.6rem 0; }
+@media print {
+  @page { size: letter; margin: 0.55in 0.6in; }
+  body:has(.memo) { font-size: 9.6pt; line-height: 1.38; }
+  body:has(.memo) .foot { display: none; }
+  .memo { max-width: none; padding: 0; }
+  .memo-head h1 { font-size: 20pt; margin: 0 0 2pt; }
+  .memo-head .eyebrow { margin: 0; }
+  .memo-sec { margin-top: 7pt; padding-top: 5pt; }
+  .memo-sec h2 { font-size: 12pt; margin-bottom: 2pt; }
+  .memo-sec p { margin: 3pt 0; }
+  .memo-src { font-size: 8.4pt; }
+  .memo .table-wrap { margin: 4pt 0; border: 0; }
+  .memo table { font-size: 9pt; }
+  .memo th, .memo td { padding: 2pt 6pt; }
+  .memo-list div { padding: 1pt 0; grid-template-columns: 4.5rem 1fr; }
+  .memo-sec { break-inside: auto; }
+  mark.ph { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
