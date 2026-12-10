@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your own picture on a gift, with content checks on everything · The Gift Formula</title>
-<meta name="description" content="Buyers can print their own photo or drawing, and every name, description, upload and AI picture is checked against published content guidelines before anything is made. Merged into main on Dec. 9; not on the live store until the next deploy.">
+<meta name="description" content="Buyers can print their own photo or drawing, and every name, description, upload and AI picture is checked against published content guidelines before anything is made. Merged into main on Dec. 9 and on the live store when checked on Dec. 10.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,9 +24,9 @@
 
 <article class="frame build">
   <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Your own picture on a gift, with content checks on everything</p>
-  <p class="eyebrow">Dec. 9, 2026 · merged, not live yet · Built by Matthew</p>
+  <p class="eyebrow">Dec. 9, 2026 · live by Dec. 10 · Built by Matthew</p>
   <h1>Your own picture on a gift, with content checks on everything</h1>
-  <p class="lead">Buyers can print their own photo or drawing, and every name, description, upload and AI picture is checked against published content guidelines before anything is made. Merged into main on Dec. 9; not on the live store until the next deploy.</p>
+  <p class="lead">Buyers can print their own photo or drawing, and every name, description, upload and AI picture is checked against published content guidelines before anything is made. Merged into main on Dec. 9 and on the live store when checked on Dec. 10.</p>
   <p class="chips"><span class="chip">Product</span><span class="chip">Operations</span><span class="chip">Customers</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">OpenAI moderation</span><span class="chip chip-quiet">sharp</span><span class="chip chip-quiet">SQLite</span><span class="chip chip-quiet">SVG</span></p>
   <p class="actions"><a class="btn" href="https://github.com/jamesrcoding5/birthday-quest/pull/23" target="_blank" rel="noopener">Read pull request 23<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
   <figure class="shot"><a href="https://github.com/jamesrcoding5/birthday-quest/pull/23" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/own-pictures-safety.webp" alt="The mug's product page running locally: a test drawing of a house and sun shown on the mug in the preview, the choice between We draw it and Use my own, and the uploaded file marked ready to print at 1,400 by 1,400 pixels." width="1600" height="1000"></a></figure>
@@ -37,7 +37,7 @@
     <section><h2>What changed</h2><p>Each was fixed before the pull request opened: new databases get the columns; masked spellings were added; the preview jumps to the picture side when a picture is chosen; own pictures get their own wording; the browser's copy is kept until the picture is replaced or removed; the test was updated. For speed, what changed is how soon the buyer sees something: the picture goes onto the gift as soon as it passes its check, before the product photos exist, and the page asks for progress every 1.5 seconds, down from 2.5.</p><p>One rule decided several details: nothing unchecked is ever shown. If the check can't be reached, an upload is refused, and a drawn picture waits while only the check is retried, so it is not drawn or paid for twice.</p></section>
     <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/contentSafety.test.ts</code> (15 tests): explicit, violent and hateful words are caught, also with swapped or spaced letters, while words like &quot;Sussex&quot; and &quot;class&quot; pass; a failing upload is refused before it is stored; with no check available an upload is refused; a held-back AI picture is never shown and the buyer is asked to describe it differently; a check that can't be made is retried without a second drawing; an own-picture order makes no AI call at all.</li><li>A new browser journey uploads a test drawing, sees it on the mug preview and places the order.</li><li>472 of 472 unit tests and 27 gift, holiday, season and home browser journeys passed, and again with the unpushed holiday trim merged in, so the two changes don't conflict.</li><li>Not verified: a real call to OpenAI's moderation service (the tests use a stand-in, and local runs use stand-in services), Printful's product photos made from an uploaded picture, and real phones. The limits for each category are our own choice and have not been tried on real uploads.</li></ul></section>
   </div>
-  <p class="muted small">Read pull request 23: the repo is private; merged on Dec. 9, not deployed yet</p>
+  <p class="muted small">Read pull request 23: the repo is private; merged on Dec. 9; on the live store when checked on Dec. 10</p>
   <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/23" target="_blank" rel="noopener">PR 23<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/20adc78" target="_blank" rel="noopener">20adc78<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
   <nav class="pager" aria-label="More builds">
     <a href="/gift-formula-portfolio-site/builds/size-charts/"><span class="muted">Previous</span>Size charts and dimensions on every gift</a>
