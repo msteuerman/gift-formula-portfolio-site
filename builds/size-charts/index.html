@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Size charts and dimensions on every gift · The Gift Formula</title>
-<meta name="description" content="Every gift page shows its size: a lettered drawing, the numbers in inches or centimeters, and a full youth size chart for the tee and hoodie. Open for review; not merged and not on the live store.">
+<meta name="description" content="Every gift page shows its size: a lettered drawing, the numbers in inches or centimeters, and a full youth size chart for the tee and hoodie. Merged into main on Dec. 9; not on the live store until the next deploy.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,9 +24,9 @@
 
 <article class="frame build">
   <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Size charts and dimensions on every gift</p>
-  <p class="eyebrow">Dec. 9, 2026 · open for review, not live · Built by Matthew</p>
+  <p class="eyebrow">Dec. 9, 2026 · merged, not live yet · Built by Matthew</p>
   <h1>Size charts and dimensions on every gift</h1>
-  <p class="lead">Every gift page shows its size: a lettered drawing, the numbers in inches or centimeters, and a full youth size chart for the tee and hoodie. Open for review; not merged and not on the live store.</p>
+  <p class="lead">Every gift page shows its size: a lettered drawing, the numbers in inches or centimeters, and a full youth size chart for the tee and hoodie. Merged into main on Dec. 9; not on the live store until the next deploy.</p>
   <p class="chips"><span class="chip">Product</span><span class="chip">Customers</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">Printful catalog API</span><span class="chip chip-quiet">SVG</span></p>
   <p class="actions"><a class="btn" href="https://github.com/jamesrcoding5/birthday-quest/pull/21" target="_blank" rel="noopener">Read pull request 21<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
   <figure class="shot"><a href="https://github.com/jamesrcoding5/birthday-quest/pull/21" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/size-charts.webp" alt="The hoodie's product page running locally: a youth size chart with chest, width, length and sleeve for five sizes, Youth M highlighted, and a lettered drawing with how each is measured." width="1600" height="1000"></a></figure>
@@ -37,7 +37,7 @@
     <section><h2>What changed</h2><p>The chart now runs the full width with shorter column names, and the drawing sits beside the &quot;how it's measured&quot; notes. Products without a size guide take their numbers from Printful's catalog description of the same product. The pillow shows the measured 15.75″ and says it is sold as 16″ × 16″ and may vary by up to 1″. The two tests were corrected and pass.</p></section>
     <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/productMeasurements.test.ts</code> (6 tests): every product has measurements; clothing charts list exactly the sizes on sale, with every column, growing with size; the numbers agree with the supplier facts already in the catalog; centimeters are worked out from inches.</li><li>Two new browser journeys: every product page shows its size in both units with no sideways overflow, and the home button is visible at phone width and leads home without carrying the private link.</li><li>457 of 457 unit tests passed on this branch, with the type check, lint and build clean; seven existing gift journeys still pass.</li><li>Not verified: a real phone or tablet, and the numbers against a product in hand. We have no delivered sample to measure.</li></ul></section>
   </div>
-  <p class="muted small">Read pull request 21: the repo is private; the pull request is open for review, not merged and not deployed</p>
+  <p class="muted small">Read pull request 21: the repo is private; merged on Dec. 9, not deployed yet</p>
   <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/21" target="_blank" rel="noopener">PR 21<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/95e2730" target="_blank" rel="noopener">95e2730<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/f218729" target="_blank" rel="noopener">f218729<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
   <nav class="pager" aria-label="More builds">
     <a href="/gift-formula-portfolio-site/builds/financial-model/"><span class="muted">Previous</span>Financial model, v2 to v10</a>
