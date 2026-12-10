@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Size charts and dimensions on every gift · The Gift Formula</title>
+<meta name="description" content="Every gift page shows its size: a lettered drawing, the numbers in inches or centimeters, and a full youth size chart for the tee and hoodie. Open for review; not merged and not on the live store.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/traction/">Traction</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / Size charts and dimensions on every gift</p>
+  <p class="eyebrow">Dec. 9, 2026 · open for review, not live · Built by Matthew</p>
+  <h1>Size charts and dimensions on every gift</h1>
+  <p class="lead">Every gift page shows its size: a lettered drawing, the numbers in inches or centimeters, and a full youth size chart for the tee and hoodie. Open for review; not merged and not on the live store.</p>
+  <p class="chips"><span class="chip">Product</span><span class="chip">Customers</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">Printful catalog API</span><span class="chip chip-quiet">SVG</span></p>
+  <p class="actions"><a class="btn" href="https://github.com/jamesrcoding5/birthday-quest/pull/21" target="_blank" rel="noopener">Read pull request 21<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://github.com/jamesrcoding5/birthday-quest/pull/21" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/size-charts.webp" alt="The hoodie's product page running locally: a youth size chart with chest, width, length and sleeve for five sizes, Youth M highlighted, and a lettered drawing with how each is measured." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>All seven products carry measurements read from Printful's own catalog on Dec. 9, and a test fails if a product ships without them or if the chart's sizes differ from the sizes on sale.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>Each product page opens with a &quot;Size and dimensions&quot; section (&quot;Size chart&quot; for clothing): a small outline of the product with each measurement lettered, the numbers beside it, and an Inches / Centimeters switch. The mug shows height, diameter and what it holds; the poster its size and paper; the pillow its width, height, depth and zipper; the two puzzles their finished size, thickness and piece count. The tee and hoodie get a youth chart with the chest range each size fits, the garment's width and length, and the hoodie's sleeve, each with how it is measured. The same chart sits under the size buttons with the chosen size highlighted, and on the buyer's design page. Separately, the design page now ends with &quot;Back to the shop home&quot; and &quot;See all gifts&quot; buttons, beside the header link from pull request 18.</p></section>
+    <section><h2>What broke</h2><p>On record from the build:</p><ul class="bullets"><li>The first layout put the drawing beside the table. In the product page's narrow right column the hoodie's five columns were squeezed and wrapped.</li><li>Printful has no size guide for the mug, the poster or the 2,000-piece puzzle (its sizes endpoint returns nothing for them), so one source couldn't cover every product.</li><li>The pillow is sold as 16″ × 16″, but Printful measures the finished case at 15.75″ laid flat.</li><li>Both new browser tests failed on their first run because of mistakes in the tests themselves: one resized to a phone before filling the form and timed out, and one counted the chart's columns wrong.</li></ul></section>
+    <section><h2>What changed</h2><p>The chart now runs the full width with shorter column names, and the drawing sits beside the &quot;how it's measured&quot; notes. Products without a size guide take their numbers from Printful's catalog description of the same product. The pillow shows the measured 15.75″ and says it is sold as 16″ × 16″ and may vary by up to 1″. The two tests were corrected and pass.</p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li><code>tests/productMeasurements.test.ts</code> (6 tests): every product has measurements; clothing charts list exactly the sizes on sale, with every column, growing with size; the numbers agree with the supplier facts already in the catalog; centimeters are worked out from inches.</li><li>Two new browser journeys: every product page shows its size in both units with no sideways overflow, and the home button is visible at phone width and leads home without carrying the private link.</li><li>457 of 457 unit tests passed on this branch, with the type check, lint and build clean; seven existing gift journeys still pass.</li><li>Not verified: a real phone or tablet, and the numbers against a product in hand. We have no delivered sample to measure.</li></ul></section>
+  </div>
+  <p class="muted small">Read pull request 21: the repo is private; the pull request is open for review, not merged and not deployed</p>
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/21" target="_blank" rel="noopener">PR 21<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/95e2730" target="_blank" rel="noopener">95e2730<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/f218729" target="_blank" rel="noopener">f218729<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/financial-model/"><span class="muted">Previous</span>Financial model, v2 to v10</a>
+    <a class="right" href="/gift-formula-portfolio-site/builds/own-pictures-safety/"><span class="muted">Next</span>Your own picture on a gift, with content checks on everything</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>
