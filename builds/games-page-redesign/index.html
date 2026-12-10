@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A step-by-step concept form, editions with pictures, a shorter footer · The Gift Formula</title>
+<meta name="description" content="Three changes Matthew asked for on the Video Games page: the long free-concept form becomes three short steps, the mostly-text &quot;Three editions&quot; section gets colour and each edition's example game, and the footer loses its empty space. Built and tested locally on the Midnight branch, not live.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/traction/">Traction</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / A step-by-step concept form, editions with pictures, a shorter footer</p>
+  <p class="eyebrow">Dec. 10, 2026 · built and tested locally, not live · Built by Matthew</p>
+  <h1>A step-by-step concept form, editions with pictures, a shorter footer</h1>
+  <p class="lead">Three changes Matthew asked for on the Video Games page: the long free-concept form becomes three short steps, the mostly-text &quot;Three editions&quot; section gets colour and each edition's example game, and the footer loses its empty space. Built and tested locally on the Midnight branch, not live.</p>
+  <p class="chips"><span class="chip">Product</span><span class="chip">Customers</span><span class="chip">Marketing</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">CSS</span></p>
+  <p class="actions"><span class="btn">Branch explore/year-round-looks</span></p>
+  <figure class="shot"><a href="null"><img src="/gift-formula-portfolio-site/assets/img/builds/games-page-redesign.webp" alt="The redesigned Video Games page running locally in the Midnight look: the free-concept form showing step 1 of 3, Who it's for, with a progress bar and a Next button, and below it the three editions on an indigo panel with each example game's title screen and price stickers of $4.99, $19.99 and $49.99." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>The Video Games page is shorter: 5,391 to 4,666 pixels tall on a desktop and 8,309 to 6,973 on a phone. The form takes 665 pixels instead of 1,363 on a desktop, and the footer 209 instead of 440.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>The form is one card with three steps (who it's for, how they'll play, edition and email), a progress bar and Back and Next buttons; it sends exactly the same information as the old one-screen form. The editions sit on a dark panel in the site's current colours (indigo in Midnight, evergreen at Christmas), each with its example game's title screen (Theo, Isla, Nadia), a price sticker, a short description and the build time, with what every edition includes listed once below. Prices and terms are unchanged. The footer is the wordmark and tagline beside two rows of links, with every link kept.</p></section>
+    <section><h2>What broke</h2><p>Nothing broke on record. One thing grew on purpose:</p><ul class="bullets"><li>The editions section is taller on a desktop (758 to 1,006 pixels) because it now shows a picture for each edition.</li></ul></section>
+    <section><h2>What changed</h2><p>The risk with a new form is losing an answer. The information sent was captured before and after the change and is byte for byte the same, and that check is now a permanent browser test.</p><p>Not checked yet: real phones and screen readers. The QA session's combined run is next.</p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li>482 of 482 unit tests pass at commit fe8937a (the build's own run).</li><li>54 of 54 browser journeys pass with Midnight on, and 54 of 54 with the Christmas theme on.</li><li>Page heights were measured before and after at desktop (1,440 pixels wide) and phone (375) sizes.</li></ul></section>
+  </div>
+  <p class="muted small">Branch explore/year-round-looks: commits ac84da4, ef369c8, c5a278f and fe8937a; not pushed, not merged, not live</p>
+  <p class="sources">Sources: <span class="link">commit ac84da4 (local, not pushed)</span>, <span class="link">commit ef369c8 (local, not pushed)</span>, <span class="link">commit c5a278f (local, not pushed)</span>, <span class="link">commit fe8937a (local, not pushed)</span></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/midnight-look/"><span class="muted">Previous</span>Midnight: the year-round look after Christmas</a>
+    <span></span>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>

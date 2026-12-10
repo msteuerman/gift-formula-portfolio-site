@@ -34,14 +34,14 @@
   <div class="cols">
     <section><h2>What we built</h2><p>Three year-round looks, Midnight, Wrapped and Lagoon, were built as prototypes. Midnight keeps the Christmas site's structure (coloured opening sections, a drawn edge, a coloured footer) in deep indigo with stars and yellow buttons. It shows whenever no season is on, so it takes over by itself on Dec. 26, 2026; a setting (SITE_LOOK) can turn it off for the plain white site.</p></section>
     <section><h2>What broke</h2><p>The QA session found the stars showing through the text. The fix (fadf4af) keeps them out of it. Not checked yet:</p><ul class="bullets"><li>Real phones.</li></ul></section>
-    <section><h2>What changed</h2><p>Matthew picked Midnight out of the three prototypes on Dec. 10.</p><p>Wrapped and Lagoon stay in the branch's history as the options that weren't chosen. In progress on the same branch (Matthew's requests, Dec. 10): the Video Games page's free-concept form becomes a short step-by-step form asking the same questions; the &quot;Three editions&quot; section gets colour and graphics with the same prices and facts; and the footer is condensed with every link kept.</p></section>
+    <section><h2>What changed</h2><p>Matthew picked Midnight out of the three prototypes on Dec. 10.</p><p>Wrapped and Lagoon stay in the branch's history as the options that weren't chosen. The same branch also carries the step-by-step concept form, the new editions panel and the shorter footer (see their own write-up).</p></section>
     <section><h2>How it's tested</h2><ul class="bullets"><li>482 of 482 unit tests pass at commit 6b172c6, including colour contrast and the Dec. 26 handover; the type check, lint and production build are clean.</li><li>52 of 52 browser journeys pass with Midnight on, and 52 of 52 with the Christmas theme on.</li><li>Those numbers are from 6b172c6, one commit before the stars fix, which only changed the star drawing and the edge height. After the fix, 52 of 52 browser journeys pass with Midnight on, and the look and season unit tests pass 15 of 15.</li><li>Not checked yet: phones.</li></ul></section>
   </div>
   <p class="muted small">Branch explore/year-round-looks: commit fadf4af, which includes main with pull requests 26 and 27; not pushed, not merged into main, not live</p>
   <p class="sources">Sources: <span class="link">commit 74839c8 (local, not pushed)</span>, <span class="link">commit a3e52d3 (local, not pushed)</span>, <span class="link">commit 6b172c6 (local, not pushed)</span>, <span class="link">commit fadf4af (local, not pushed)</span></p>
   <nav class="pager" aria-label="More builds">
     <a href="/gift-formula-portfolio-site/builds/shop-features/"><span class="muted">Previous</span>Back prints, a pocket tee, a picture editor and a cart</a>
-    <span></span>
+    <a class="right" href="/gift-formula-portfolio-site/builds/games-page-redesign/"><span class="muted">Next</span>A step-by-step concept form, editions with pictures, a shorter footer</a>
   </nav>
 </article>
 </main>
