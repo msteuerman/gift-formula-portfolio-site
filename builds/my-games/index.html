@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My games: every game a buyer ordered, on one page · The Gift Formula</title>
+<meta name="description" content="A proof of concept: one private page lists every game ordered with one email, with a Play button once a game is delivered and a kid view that shows only the ready games. It is built locally, not on the store: committed on Matthew's computer, not pushed, not merged and not live.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gift-formula-portfolio-site/assets/styles.css">
+<link rel="icon" href="/gift-formula-portfolio-site/assets/img/icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="frame top-inner">
+    <a class="brand" href="/gift-formula-portfolio-site/"><span class="brand-name">The Gift Formula</span><span class="brand-sub">Final Build Portfolio</span></a>
+    <nav aria-label="Portfolio"><a href="/gift-formula-portfolio-site/">Overview</a><a href="/gift-formula-portfolio-site/builds/" aria-current="page">Builds</a><a href="/gift-formula-portfolio-site/operations/">How it runs</a><a href="/gift-formula-portfolio-site/economics/">Economics</a><a href="/gift-formula-portfolio-site/traction/">Traction</a><a href="/gift-formula-portfolio-site/evidence/">Evidence</a><a href="/gift-formula-portfolio-site/log/">Log</a><a href="/gift-formula-portfolio-site/team/">Team</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="frame build">
+  <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / My games: every game a buyer ordered, on one page</p>
+  <p class="eyebrow">Dec. 10, 2026 · proof of concept, built locally, not on the store · Built by Matthew</p>
+  <h1>My games: every game a buyer ordered, on one page</h1>
+  <p class="lead">A proof of concept: one private page lists every game ordered with one email, with a Play button once a game is delivered and a kid view that shows only the ready games. It is built locally, not on the store: committed on Matthew's computer, not pushed, not merged and not live.</p>
+  <p class="chips"><span class="chip">Product</span><span class="chip">Customers</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">SQLite</span></p>
+  <p class="actions"><span class="btn">Branch feature/my-games-shelf</span></p>
+  <figure class="shot"><a href="null"><img src="/gift-formula-portfolio-site/assets/img/builds/my-games.webp" alt="The My games page running locally with four made-up games: Maya's game ready to play with a Play button, Theo's being built with a due date, Isla's concept ready to review, and Leo's concept being written, plus a Kid view button." width="1600" height="1000"></a></figure>
+  <div class="result"><p class="eyebrow">Result</p><p>A family that ordered several games can find them all in one place instead of digging through separate emails, and hand a tablet to a child without showing order details.</p></div>
+  <div class="cols">
+    <section><h2>What we built</h2><p>A page at /my-games that lists each game's title, who it is for and where it stands (concept being written, concept ready to review, being built with its due date, or ready to play), with a Play button once it is delivered and a link to its order. A &quot;Kid view&quot; shows only the ready games, with no order details. The Find my order email links to it when a buyer has two or more games. It is built from the private links the store already sends, so there are no accounts and no new database tables. The same change states that finished games are hosted with no end date.</p></section>
+    <section><h2>What broke</h2><p>Nothing broke on record; this is a first version. What it leaves out:</p><ul class="bullets"><li>Gifts are not on the page yet, only games.</li><li>It has not been checked with a real email, on phones, or in the browser journeys.</li></ul></section>
+    <section><h2>What changed</h2><p>Built with Matthew's decision of Dec. 10 that finished games are hosted with no end date, so the page can promise every game keeps working after its order link expires.</p><p>That promise needs someone to keep the hosting account running; who, and what happens if the business closes, is an open question on the Take it over page.</p></section>
+    <section><h2>How it's tested</h2><ul class="bullets"><li>477 of 477 unit tests pass, 5 of them new in <code>tests/gameShelf.test.ts</code>, and the types check.</li><li>Checked in a local browser on Dec. 10 with four made-up games.</li><li>Not checked: a real email, phones, browser journeys.</li></ul></section>
+  </div>
+  <p class="muted small">Branch feature/my-games-shelf: commit 53e3166 on main 677c3fb; not pushed, not merged, not live</p>
+  <p class="sources">Sources: <span class="link">commit 53e3166 (local, not pushed)</span></p>
+  <nav class="pager" aria-label="More builds">
+    <a href="/gift-formula-portfolio-site/builds/launch-checklist/"><span class="muted">Previous</span>A 25-point launch checklist on the live store</a>
+    <span></span>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <div class="frame foot-inner">
+    <p>BUS 3221: Managing AI · Prof. Jeff Schatten · Washington and Lee University · Fall 2026</p>
+    <p>Team: James, Megan and Matthew · As of December 7, 2026 · Results cover November 5 to December 2, 2026</p>
+    <p class="muted">Marked boxes are placeholders the team is still filling; nothing in them has been estimated.</p>
+  </div>
+</footer>
+</body>
+</html>
