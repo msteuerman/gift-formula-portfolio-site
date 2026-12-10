@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My games: every game a buyer ordered, on one page · The Gift Formula</title>
-<meta name="description" content="A proof of concept: one private page lists every game ordered with one email, with a Play button once a game is delivered and a kid view that shows only the ready games. It is built locally, not on the store: two commits on Matthew's computer, not pushed, not merged and not live.">
+<meta name="description" content="A proof of concept: one private page lists every game ordered with one email, with a Play button once a game is delivered and a kid view that shows only the ready games. It is open for review as pull request 28 (two commits), not merged and not on the store.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,12 +24,12 @@
 
 <article class="frame build">
   <p class="crumb"><a href="/gift-formula-portfolio-site/builds/">Builds</a> / My games: every game a buyer ordered, on one page</p>
-  <p class="eyebrow">Dec. 10, 2026 · proof of concept, built locally, not on the store · Built by Matthew</p>
+  <p class="eyebrow">Dec. 10, 2026 · proof of concept, open as pull request 28, not merged or live · Built by Matthew</p>
   <h1>My games: every game a buyer ordered, on one page</h1>
-  <p class="lead">A proof of concept: one private page lists every game ordered with one email, with a Play button once a game is delivered and a kid view that shows only the ready games. It is built locally, not on the store: two commits on Matthew's computer, not pushed, not merged and not live.</p>
+  <p class="lead">A proof of concept: one private page lists every game ordered with one email, with a Play button once a game is delivered and a kid view that shows only the ready games. It is open for review as pull request 28 (two commits), not merged and not on the store.</p>
   <p class="chips"><span class="chip">Product</span><span class="chip">Customers</span><span class="chip chip-quiet">Next.js</span><span class="chip chip-quiet">SQLite</span></p>
-  <p class="actions"><span class="btn">Branch feature/my-games-shelf</span></p>
-  <figure class="shot"><a href="null"><img src="/gift-formula-portfolio-site/assets/img/builds/my-games.webp" alt="The My games page running locally with four made-up games: Maya's game ready to play with a Play button, Theo's being built with a due date, Isla's concept ready to review, and Leo's concept being written, plus a Kid view button." width="1600" height="1000"></a></figure>
+  <p class="actions"><a class="btn" href="https://github.com/jamesrcoding5/birthday-quest/pull/28" target="_blank" rel="noopener">Read pull request 28<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
+  <figure class="shot"><a href="https://github.com/jamesrcoding5/birthday-quest/pull/28" target="_blank" rel="noopener"><img src="/gift-formula-portfolio-site/assets/img/builds/my-games.webp" alt="The My games page running locally with four made-up games: Maya's game ready to play with a Play button, Theo's being built with a due date, Isla's concept ready to review, and Leo's concept being written, plus a Kid view button." width="1600" height="1000"></a></figure>
   <div class="result"><p class="eyebrow">Result</p><p>A family that ordered several games can find them all in one place instead of digging through separate emails, and hand a tablet to a child without showing order details.</p></div>
   <div class="cols">
     <section><h2>What we built</h2><p>A page at /my-games that lists each game's title, who it is for and where it stands (concept being written, concept ready to review, being built with its due date, or ready to play), with a Play button once it is delivered and a link to its order. A &quot;Kid view&quot; shows only the ready games, with no order details. The Find my order email links to it when a buyer has two or more games. It is built from the private links the store already sends, so there are no accounts and no new database tables. The same change states that finished games are hosted with no end date.</p></section>
@@ -37,8 +37,8 @@
     <section><h2>What changed</h2><p>Fixed in 705e581: /my-games is now on the list of pages where ad tags never load and in the middleware's private-page rules, and the page and its data route send the private headers. Checked on the local copy, and a new unit test covers both.</p><p>Decided by Matthew on Dec. 10 (&quot;Keep as is&quot;): the kid view stays as built, as a tidy screen for a shared tablet, not a link to hand to a child, since order links stay in the address bar and browser history. A separate child-only link that lists and plays finished games with no access to orders is a possible later step, not built. Games are hosted with no end date (Matthew's decision, Dec. 10); who keeps that hosting running is an open question on the Take it over page. Gifts aren't on the page yet.</p></section>
     <section><h2>How it's tested</h2><ul class="bullets"><li>478 of 478 unit tests pass, 6 of them in <code>tests/gameShelf.test.ts</code> (one covers the private-page protections), and the types check.</li><li>A browser journey, &quot;my games&quot;, passed on the local copy on Dec. 10: a Play button only on the delivered game, and a kid view with no order links and no unfinished games.</li><li>Not checked: a real email, phones, gifts.</li></ul></section>
   </div>
-  <p class="muted small">Branch feature/my-games-shelf: commits 53e3166 and 705e581 on main 677c3fb; not pushed, not merged, not live</p>
-  <p class="sources">Sources: <span class="link">commit 53e3166 (local, not pushed)</span>, <span class="link">commit 705e581 (local, not pushed)</span></p>
+  <p class="muted small">Read pull request 28: the repo is private; commits 53e3166 and 705e581; not merged, not live</p>
+  <p class="sources">Sources: <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/pull/28" target="_blank" rel="noopener">PR 28<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/53e3166" target="_blank" rel="noopener">53e3166<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a>, <a class="link" href="https://github.com/jamesrcoding5/birthday-quest/commit/705e581" target="_blank" rel="noopener">705e581<span class="ext" aria-hidden="true">↗</span><span class="sr">(opens in a new tab)</span></a></p>
   <nav class="pager" aria-label="More builds">
     <a href="/gift-formula-portfolio-site/builds/launch-checklist/"><span class="muted">Previous</span>A 25-point launch checklist on the live store</a>
     <span></span>
