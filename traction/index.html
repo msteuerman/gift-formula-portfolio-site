@@ -24,11 +24,11 @@
 
 <section class="hero frame"><div class="sec-head"><p class="eyebrow">Traction</p><h2>Every request, order and campaign, on record</h2><p class="lead">Every request and order a real customer made, one row each, with no names: buyers are B-01, B-02 and so on, in the order they first asked. Team tests are left out by the same rule the store's dashboard uses, so the counts here match it.</p></div></section>
 <section class="frame band" id="summary">
-  <div class="sec-head"><p class="eyebrow">01</p><h2>Totals from the dashboard</h2><p class="lead">We report each stage separately, counting only real customers from launch on November 5 to December 2. Team tests are excluded. Source: the store's admin dashboard on December 2, as shown in the final slides.</p></div>
+  <div class="sec-head"><p class="eyebrow">01</p><h2>Totals from the dashboard</h2><p class="lead">We report each stage separately, counting only real customers from launch on November 5 to December 2. Team tests are excluded. Sources: requests and unpaid pilots from the traction export (Dec. 11), which uses the dashboard's own test rule; sales, revenue and fulfillment from the store's admin dashboard on December 2, as shown in the final slides.</p></div>
   <div class="table-wrap"><table>
 <thead><tr><th scope="col">Stage</th><th scope="col">Games</th><th scope="col">Gifts</th><th scope="col">Total</th></tr></thead>
-<tbody><tr><th scope="row">Real requests (asked for a concept or design)</th><td>Not split</td><td>Not split</td><td>11</td></tr>
-<tr><th scope="row">Unpaid pilots (concept approved, not paid)</th><td><mark class="ph"><span class="ph-tag">Placeholder · James</span></mark></td><td>Not applicable</td><td><mark class="ph"><span class="ph-tag">Placeholder · James</span></mark></td></tr>
+<tbody><tr><th scope="row">Real requests (asked for a concept or design)</th><td>5</td><td>19</td><td>24, from 9 buyers</td></tr>
+<tr><th scope="row">Unpaid pilots (approved, never paid; since Sept. 27)</th><td>1</td><td>3</td><td>4</td></tr>
 <tr><th scope="row">Sales</th><td>3</td><td>3 posters</td><td>6</td></tr>
 <tr><th scope="row">Revenue</th><td>$29.97</td><td>$56.31</td><td>$86.28</td></tr>
 <tr><th scope="row">Fulfilled (game delivered, gift shipped)</th><td>1</td><td>2</td><td>3</td></tr></tbody>
@@ -36,13 +36,144 @@
 </section>
 <section class="frame band" id="funnel">
   <div class="sec-head"><p class="eyebrow">02</p><h2>Conversion at each stage</h2><p class="lead">How many requests reached each step, games and gifts counted apart.</p></div>
-  <p><mark class="ph"><span class="ph-tag">Placeholder · James</span> run `npm run traction:export` in the Render Shell, where the live database is (pull request 20, live since Dec. 10), and send requests.csv and funnel.csv; they go in files/traction/ and this page fills in on the next build</mark></p>
+  <h3 class="sub">Games</h3>
+  <div class="charts"><figure class="chart-card"><figcaption><strong>Games: requests by the stage they reached</strong><span>Real customers only</span></figcaption>
+  <svg viewBox="0 0 520 290" role="img" aria-label="Bar chart of games by stage" class="chart">
+<line x1="150" y1="8" x2="150" y2="284" stroke="#dde1ea" stroke-width="1"/>
+<text x="138" y="27" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Requested</text>
+
+<path d="M150,12h296a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-296z" fill="#257de0"><title>Requested: 13</title></path>
+<text x="458" y="31" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">13</text>
+<text x="138" y="73" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Ready</text>
+
+<path d="M150,58h249.84615384615384a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-249.84615384615384z" fill="#257de0"><title>Ready: 11</title></path>
+<text x="411.8461538461538" y="77" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">11</text>
+<text x="138" y="119" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Approved</text>
+
+<path d="M150,104h88.3076923076923a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-88.3076923076923z" fill="#257de0"><title>Approved: 4</title></path>
+<text x="250.30769230769232" y="123" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">4</text>
+<text x="138" y="165" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Checkout</text>
+
+<path d="M150,150h88.3076923076923a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-88.3076923076923z" fill="#257de0"><title>Checkout: 4</title></path>
+<text x="250.30769230769232" y="169" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">4</text>
+<text x="138" y="211" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Paid</text>
+
+<path d="M150,196h65.23076923076924a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-65.23076923076924z" fill="#257de0"><title>Paid: 3</title></path>
+<text x="227.23076923076923" y="215" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">3</text>
+<text x="138" y="257" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Delivered</text>
+
+<path d="M150,242h19.076923076923077a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-19.076923076923077z" fill="#257de0"><title>Delivered: 1</title></path>
+<text x="181.07692307692307" y="261" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">1</text>
+</svg>
+  </figure></div>
+  <div class="table-wrap"><table class="num">
+<thead><tr><th scope="col">Stage</th><th scope="col">Requests</th><th scope="col">Share of all requests</th><th scope="col">Share of the stage before</th></tr></thead>
+<tbody><tr><th scope="row">Requested a concept</th><td>13</td><td>100%</td><td></td></tr>
+<tr><th scope="row">Concept ready to read</th><td>11</td><td>85%</td><td>85%</td></tr>
+<tr><th scope="row">Approved the concept</th><td>4</td><td>31%</td><td>36%</td></tr>
+<tr><th scope="row">Started checkout</th><td>4</td><td>31%</td><td>100%</td></tr>
+<tr><th scope="row">Paid</th><td>3</td><td>23%</td><td>75%</td></tr>
+<tr><th scope="row">Game delivered</th><td>1</td><td>8%</td><td>33%</td></tr></tbody>
+</table></div>
+<h3 class="sub">Gifts</h3>
+  <div class="charts"><figure class="chart-card"><figcaption><strong>Gifts: requests by the stage they reached</strong><span>Real customers only</span></figcaption>
+  <svg viewBox="0 0 520 290" role="img" aria-label="Bar chart of gifts by stage" class="chart">
+<line x1="150" y1="8" x2="150" y2="284" stroke="#dde1ea" stroke-width="1"/>
+<text x="138" y="27" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Requested</text>
+
+<path d="M150,12h296a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-296z" fill="#257de0"><title>Requested: 24</title></path>
+<text x="458" y="31" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">24</text>
+<text x="138" y="73" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Ready</text>
+
+<path d="M150,58h283.5a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-283.5z" fill="#257de0"><title>Ready: 23</title></path>
+<text x="445.5" y="77" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">23</text>
+<text x="138" y="119" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Approved</text>
+
+<path d="M150,104h71a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-71z" fill="#257de0"><title>Approved: 6</title></path>
+<text x="233" y="123" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">6</text>
+<text x="138" y="165" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Checkout</text>
+
+<path d="M150,150h33.5a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-33.5z" fill="#257de0"><title>Checkout: 3</title></path>
+<text x="195.5" y="169" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">3</text>
+<text x="138" y="211" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Paid</text>
+
+<path d="M150,196h33.5a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-33.5z" fill="#257de0"><title>Paid: 3</title></path>
+<text x="195.5" y="215" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">3</text>
+<text x="138" y="257" text-anchor="end" font-size="14" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">Shipped</text>
+
+<path d="M150,242h33.5a4,4 0 0 1 4,4v18a4,4 0 0 1 -4,4h-33.5z" fill="#257de0"><title>Shipped: 3</title></path>
+<text x="195.5" y="261" font-size="15" font-weight="600" fill="#171a23" font-family="Instrument Sans, system-ui, sans-serif">3</text>
+</svg>
+  </figure></div>
+  <div class="table-wrap"><table class="num">
+<thead><tr><th scope="col">Stage</th><th scope="col">Requests</th><th scope="col">Share of all requests</th><th scope="col">Share of the stage before</th></tr></thead>
+<tbody><tr><th scope="row">Started a design</th><td>24</td><td>100%</td><td></td></tr>
+<tr><th scope="row">Design ready to see</th><td>23</td><td>96%</td><td>96%</td></tr>
+<tr><th scope="row">Approved the design</th><td>6</td><td>25%</td><td>26%</td></tr>
+<tr><th scope="row">Started checkout</th><td>3</td><td>13%</td><td>50%</td></tr>
+<tr><th scope="row">Paid</th><td>3</td><td>13%</td><td>100%</td></tr>
+<tr><th scope="row">Shipped or in production</th><td>3</td><td>13%</td><td>100%</td></tr></tbody>
+</table></div><p class="actions"><a class="btn btn-secondary" href="/gift-formula-portfolio-site/files/traction/funnel.csv" download>Download funnel.csv</a></p>
 </section>
 <section class="frame band" id="log">
   <div class="sec-head"><p class="eyebrow">03</p><h2>Request and order log</h2><p class="lead">One row per real request, anonymized.</p></div>
-  <p><mark class="ph"><span class="ph-tag">Placeholder · James</span> run `npm run traction:export` in the Render Shell, where the live database is (pull request 20, live since Dec. 10), and send requests.csv and funnel.csv; they go in files/traction/ and this page fills in on the next build</mark></p>
-  <p>When it arrives, each row will have these columns, among others:</p>
-  <dl class="defs"><div><dt>Ref</dt><dd>The order's random reference. It opens nothing, but lets the team find the row in the dashboard or Stripe.</dd></div><div><dt>Buyer</dt><dd>B-01, B-02...: the same buyer keeps the same code, so repeat buyers show.</dd></div><div><dt>Stage reached</dt><dd>How far the request got: requested, ready to read or see, approved, checkout started, paid, delivered or shipped.</dd></div><div><dt>Paid</dt><dd>Live payments only, in dollars. Sandbox and test-code payments are not counted.</dd></div><div><dt>Fulfilled</dt><dd>Game link delivered, or gift shipped or in production at Printful.</dd></div><div><dt>Repeat of</dt><dd>For a buyer's later requests, the ref of their first one.</dd></div></dl>
+  <p>James ran the export on the live store on Dec. 11 (00:07 UTC). It lists 37 real requests (13 game concepts, 24 gift designs) from 11 buyers since Sept. 27; 6 were paid, for $94.55 collected ($77.94 for the items, $14.97 shipping, $1.64 tax), and 4 are fulfilled. Five test orders were left out by the dashboard's own rule. The $86.28 elsewhere in the portfolio is the dashboard's revenue figure on Dec. 2, the basis of the final slides and the financial model; it doesn't count all shipping and tax, and we haven't reconciled the two line by line.</p>
+  <div class="table-wrap"><table class="wide">
+<thead><tr><th scope="col">#</th><th scope="col">Ref</th><th scope="col">Kind</th><th scope="col">Product</th><th scope="col">Buyer</th><th scope="col">Requested</th><th scope="col">From</th><th scope="col">Stage reached</th><th scope="col">Paid</th><th scope="col">Fulfilled</th><th scope="col">Canceled or refunded</th><th scope="col">Repeat of</th></tr></thead>
+<tbody><tr><th scope="row">1</th><td>BQ-2026-ADCA2910</td><td>game</td><td>Game</td><td>B-01</td><td>2026-09-27</td><td>backfill</td><td>Checkout started</td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">2</th><td>BQ-2026-0653B9DB</td><td>game</td><td>Game</td><td>B-02</td><td>2026-09-29</td><td>backfill</td><td>Requested</td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">3</th><td>BQ-2026-9ACDD959</td><td>game</td><td>Game (core)</td><td>B-02</td><td>2026-10-05</td><td>backfill</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-0653B9DB</td></tr>
+<tr><th scope="row">4</th><td>BQ-2026-A2A0A0CF</td><td>game</td><td>Game (core)</td><td>B-01</td><td>2026-10-14</td><td>backfill</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-ADCA2910</td></tr>
+<tr><th scope="row">5</th><td>BQ-2026-27F9A845</td><td>game</td><td>Game (core)</td><td>B-03</td><td>2026-10-15</td><td>backfill</td><td>Requested</td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">6</th><td>BQ-2026-CADDDD51</td><td>game</td><td>Game (core)</td><td>B-04</td><td>2026-10-15</td><td>backfill</td><td>Preview ready</td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">7</th><td>BQ-2026-02AE5A1F</td><td>game</td><td>Game (premium)</td><td>B-04</td><td>2026-10-15</td><td>backfill</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-CADDDD51</td></tr>
+<tr><th scope="row">8</th><td>BQ-2026-26598223</td><td>game</td><td>Game (core)</td><td>B-05</td><td>2026-10-16</td><td>backfill</td><td>Preview ready</td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">9</th><td>MG-2026-420564FC</td><td>gift</td><td>Personalized Mug</td><td>B-06</td><td>2026-11-03</td><td>backfill</td><td>Preview ready</td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">10</th><td>MG-2026-B688B5DE</td><td>gift</td><td>Personalized Poster</td><td>B-02</td><td>2026-11-10</td><td>gift_request</td><td>Purchased</td><td>$22.88</td><td>shipped</td><td></td><td>BQ-2026-0653B9DB</td></tr>
+<tr><th scope="row">11</th><td>MG-2026-E911BCDF</td><td>gift</td><td>Personalized Poster</td><td>B-02</td><td>2026-11-10</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-0653B9DB</td></tr>
+<tr><th scope="row">12</th><td>MG-2026-08659A57</td><td>gift</td><td>Personalized Poster</td><td>B-06</td><td>2026-11-12</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>MG-2026-420564FC</td></tr>
+<tr><th scope="row">13</th><td>MG-2026-1B4E17A5</td><td>gift</td><td>Personalized T-Shirt</td><td>B-05</td><td>2026-11-13</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-26598223</td></tr>
+<tr><th scope="row">14</th><td>BQ-2026-6BF27929</td><td>game</td><td>Game (core)</td><td>B-05</td><td>2026-11-13</td><td>game_request</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-26598223</td></tr>
+<tr><th scope="row">15</th><td>MG-2026-DC4C8FEB</td><td>gift</td><td>Personalized Poster</td><td>B-02</td><td>2026-11-13</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-0653B9DB</td></tr>
+<tr><th scope="row">16</th><td>MG-2026-9BB2FBB5</td><td>gift</td><td>Personalized Mug</td><td>B-07</td><td>2026-11-24</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">17</th><td>MG-2026-AE7789B4</td><td>gift</td><td>Personalized Poster</td><td>B-05</td><td>2026-11-25</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-26598223</td></tr>
+<tr><th scope="row">18</th><td>MG-2026-CC24F1E2</td><td>gift</td><td>Personalized Poster</td><td>B-05</td><td>2026-11-25</td><td>gift_request</td><td>Approved</td><td></td><td></td><td></td><td>BQ-2026-26598223</td></tr>
+<tr><th scope="row">19</th><td>MG-2026-6C8B6311</td><td>gift</td><td>Personalized Pillow</td><td>B-05</td><td>2026-11-25</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-26598223</td></tr>
+<tr><th scope="row">20</th><td>BQ-2026-46C5242E</td><td>game</td><td>Game (core)</td><td>B-05</td><td>2026-11-25</td><td>game_request</td><td>Purchased</td><td>$19.99</td><td>delivered</td><td></td><td>BQ-2026-26598223</td></tr>
+<tr><th scope="row">21</th><td>MG-2026-B5E41D9A</td><td>gift</td><td>Personalized Mug</td><td>B-05</td><td>2026-11-25</td><td>gift_request</td><td>Approved</td><td></td><td></td><td></td><td>BQ-2026-26598223</td></tr>
+<tr><th scope="row">22</th><td>MG-2026-355995A9</td><td>gift</td><td>Personalized Poster</td><td>B-06</td><td>2026-11-26</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>MG-2026-420564FC</td></tr>
+<tr><th scope="row">23</th><td>MG-2026-0741F735</td><td>gift</td><td>Personalized Mug</td><td>B-05</td><td>2026-11-27</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-26598223</td></tr>
+<tr><th scope="row">24</th><td>MG-2026-5ED7F055</td><td>gift</td><td>Personalized Poster</td><td>B-05</td><td>2026-11-27</td><td>gift_request</td><td>Purchased</td><td>$21.98</td><td>shipped</td><td></td><td>BQ-2026-26598223</td></tr>
+<tr><th scope="row">25</th><td>MG-2026-37DC22E3</td><td>gift</td><td>Personalized Mug</td><td>B-05</td><td>2026-11-30</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-26598223</td></tr>
+<tr><th scope="row">26</th><td>BQ-2026-200BD71F</td><td>game</td><td>Game (core)</td><td>B-05</td><td>2026-12-02</td><td>game_request</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-26598223</td></tr>
+<tr><th scope="row">27</th><td>BQ-2026-7A4869C6</td><td>game</td><td>Game (core)</td><td>B-08</td><td>2026-12-02</td><td>game_request</td><td>Purchased</td><td>$4.99</td><td></td><td></td><td></td></tr>
+<tr><th scope="row">28</th><td>MG-2026-728B9AE6</td><td>gift</td><td>Personalized Pillow</td><td>B-09</td><td>2026-12-02</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">29</th><td>MG-2026-1AFA5E19</td><td>gift</td><td>Personalized Mug</td><td>B-10</td><td>2026-12-02</td><td>gift_request</td><td>Approved</td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">30</th><td>MG-2026-33987691</td><td>gift</td><td>Personalized Mug</td><td>B-10</td><td>2026-12-02</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>MG-2026-1AFA5E19</td></tr>
+<tr><th scope="row">31</th><td>BQ-2026-7F1F0730</td><td>game</td><td>Game (core)</td><td>B-11</td><td>2026-12-02</td><td>game_request</td><td>Purchased</td><td>$4.99</td><td></td><td></td><td></td></tr>
+<tr><th scope="row">32</th><td>MG-2026-1D98D565</td><td>gift</td><td>Personalized Puzzle</td><td>B-06</td><td>2026-12-02</td><td>gift_request</td><td>Requested</td><td></td><td></td><td></td><td>MG-2026-420564FC</td></tr>
+<tr><th scope="row">33</th><td>MG-2026-A4784614</td><td>gift</td><td>Personalized Poster</td><td>B-01</td><td>2026-12-02</td><td>gift_request</td><td>Purchased</td><td>$19.72</td><td>shipped</td><td></td><td>BQ-2026-ADCA2910</td></tr>
+<tr><th scope="row">34</th><td>MG-2026-1D083CBA</td><td>gift</td><td>Personalized Poster</td><td>B-03</td><td>2026-12-03</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>BQ-2026-27F9A845</td></tr>
+<tr><th scope="row">35</th><td>MG-2026-88C9B36E</td><td>gift</td><td>Personalized Mug</td><td>B-09</td><td>2026-12-07</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>MG-2026-728B9AE6</td></tr>
+<tr><th scope="row">36</th><td>MG-2026-9B04F1A4</td><td>gift</td><td>Personalized Mug</td><td>B-06</td><td>2026-12-10</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>MG-2026-420564FC</td></tr>
+<tr><th scope="row">37</th><td>MG-2026-6A8D1BFD</td><td>gift</td><td>Personalized Mug</td><td>B-06</td><td>2026-12-10</td><td>gift_request</td><td>Preview ready</td><td></td><td></td><td></td><td>MG-2026-420564FC</td></tr></tbody>
+</table></div>
+  <p class="actions"><a class="btn btn-secondary" href="/gift-formula-portfolio-site/files/traction/requests.csv" download>Download requests.csv (37 rows)</a></p>
+  <h3 class="sub" id="customers">Customers</h3>
+  <div class="table-wrap"><table class="num">
+<thead><tr><th scope="col">Buyer</th><th scope="col">First request</th><th scope="col">Requests</th><th scope="col">Paid orders</th><th scope="col">Paid in total</th></tr></thead>
+<tbody><tr><th scope="row">B-01</th><td>2026-09-27</td><td>3</td><td>1</td><td>$19.72</td></tr>
+<tr><th scope="row">B-02</th><td>2026-09-29</td><td>5</td><td>1</td><td>$22.88</td></tr>
+<tr><th scope="row">B-03</th><td>2026-10-15</td><td>2</td><td>0</td><td></td></tr>
+<tr><th scope="row">B-04</th><td>2026-10-15</td><td>2</td><td>0</td><td></td></tr>
+<tr><th scope="row">B-05</th><td>2026-10-16</td><td>12</td><td>2</td><td>$41.97</td></tr>
+<tr><th scope="row">B-06</th><td>2026-11-03</td><td>6</td><td>0</td><td></td></tr>
+<tr><th scope="row">B-07</th><td>2026-11-24</td><td>1</td><td>0</td><td></td></tr>
+<tr><th scope="row">B-08</th><td>2026-12-02</td><td>1</td><td>1</td><td>$4.99</td></tr>
+<tr><th scope="row">B-09</th><td>2026-12-02</td><td>2</td><td>0</td><td></td></tr>
+<tr><th scope="row">B-10</th><td>2026-12-02</td><td>2</td><td>0</td><td></td></tr>
+<tr><th scope="row">B-11</th><td>2026-12-02</td><td>1</td><td>1</td><td>$4.99</td></tr></tbody>
+</table></div>
 </section>
 <section class="frame band" id="campaigns">
   <div class="sec-head"><p class="eyebrow">04</p><h2>Campaign data</h2><p class="lead">Two Google Ads campaigns: $205.92, 228 clicks, no recorded requests, no purchases.</p></div>
